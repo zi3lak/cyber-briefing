@@ -22,6 +22,8 @@ import os
 import re
 import ssl
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -38,6 +40,18 @@ CTX.verify_mode = ssl.CERT_NONE
 NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = NOW.strftime("%Y-%m-%d")
 STALE_LIMIT = int(os.environ.get("BRIEFING_MAX_AGE_H", "96"))
+
+# Feed/API failures are recorded here as well as printed to stderr. Every
+# collector swallows its own exception and returns [], so the outer except
+# blocks in main() never fire and state.json's "errors" used to stay empty
+# even when a feed was dead.
+ERRORS: list[str] = []
+
+
+def note_error(msg: str) -> None:
+    """Record a feed/API failure for state.json and echo it to stderr."""
+    ERRORS.append(msg)
+    print(f"  ! {msg}", file=sys.stderr)
 
 # ---------------------------------------------------------------- categories
 CATEGORIES = [
@@ -108,7 +122,7 @@ def categorise(text: str, fallback: str = "redteam") -> str:
 
 
 # ---------------------------------------------------------------- helpers
-def fetch(url: str, timeout: int = 25, headers: dict | None = None) -> bytes:
+def fetch(url: str, timeout: int = 25, headers: dict | None = None, retries: int = 3) -> bytes:
     hdrs = {
         "User-Agent": UA,
         "Accept": "application/rss+xml, application/xml, text/xml, application/atom+xml, */*",
@@ -116,9 +130,27 @@ def fetch(url: str, timeout: int = 25, headers: dict | None = None) -> bytes:
     }
     if headers:
         hdrs.update(headers)
-    req = urllib.request.Request(url, headers=hdrs)
-    with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
-        return r.read()
+    last: Exception | None = None
+    for attempt in range(retries):
+        req = urllib.request.Request(url, headers=hdrs)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            # 429 = rate limited (Google News), 5xx = transient. Both clear up
+            # after a short backoff, so retry instead of dropping the feed.
+            last = e
+            if e.code != 429 and not (500 <= e.code < 600):
+                raise
+            if attempt == retries - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
+        except Exception as e:
+            last = e
+            if attempt == retries - 1:
+                raise
+            time.sleep(1 * (attempt + 1))
+    raise last if last else RuntimeError(f"fetch failed: {url}")
 
 
 def clean(text: str | None, limit: int = 400) -> str:
@@ -203,12 +235,12 @@ def rss_items(url: str, source: str, default_cat: str | None = None) -> list[dic
     try:
         raw = fetch(url)
     except Exception as e:
-        print(f"  ! {source}: {type(e).__name__} {e}", file=sys.stderr)
+        note_error(f"{source}: {type(e).__name__} {e}")
         return []
     try:
         root = parse_xml(raw)
     except ET.ParseError as e:
-        print(f"  ! {source}: bad xml {e}", file=sys.stderr)
+        note_error(f"{source}: bad xml {e}")
         return []
 
     out: list[dict] = []
@@ -254,11 +286,12 @@ def google_news(query: str, source: str, default_cat: str) -> list[dict]:
     try:
         raw = fetch(url)
     except Exception as e:
-        print(f"  ! {source}: {type(e).__name__} {e}", file=sys.stderr)
+        note_error(f"{source}: {type(e).__name__} {e}")
         return []
     try:
         root = parse_xml(raw)
-    except ET.ParseError:
+    except ET.ParseError as e:
+        note_error(f"{source}: bad xml {e}")
         return []
     out = []
     for n in root.findall(".//item"):
@@ -288,7 +321,7 @@ def api_kev() -> list[dict]:
     try:
         data = json.loads(fetch(url, timeout=30))
     except Exception as e:
-        print(f"  ! KEV: {e}", file=sys.stderr)
+        note_error(f"KEV: {e}")
         return []
     out = []
     for v in data.get("vulnerabilities", []):
@@ -321,7 +354,7 @@ def api_ghsa() -> list[dict]:
     try:
         data = json.loads(fetch(url, timeout=30, headers={"Accept": "application/vnd.github+json"}))
     except Exception as e:
-        print(f"  ! GHSA: {e}", file=sys.stderr)
+        note_error(f"GHSA: {e}")
         return []
     out = []
     for a in data:
@@ -355,7 +388,7 @@ def api_nvd() -> list[dict]:
     try:
         data = json.loads(fetch(url, timeout=40))
     except Exception as e:
-        print(f"  ! NVD: {e}", file=sys.stderr)
+        note_error(f"NVD: {e}")
         return []
     out = []
     for v in data.get("vulnerabilities", []):
@@ -387,7 +420,7 @@ def api_ransomware_live() -> list[dict]:
     try:
         data = json.loads(fetch(url, timeout=30))
     except Exception as e:
-        print(f"  ! ransomware.live: {e}", file=sys.stderr)
+        note_error(f"ransomware.live: {e}")
         return []
     if not isinstance(data, list):
         return []
@@ -421,7 +454,7 @@ def api_exploitdb() -> list[dict]:
     try:
         raw = fetch(url, timeout=30)
     except Exception as e:
-        print(f"  ! Exploit-DB: {e}", file=sys.stderr)
+        note_error(f"Exploit-DB: {e}")
         return []
     try:
         root = ET.fromstring(raw)
@@ -493,14 +526,14 @@ def main() -> int:
     ARCHIVE.mkdir(parents=True, exist_ok=True)
 
     items: list[dict] = []
-    errors: list[str] = []
+    errors: list[str] = ERRORS  # shared with note_error() inside the collectors
 
     def run_feed(args):
         url, source, cat = args
         try:
             return rss_items(url, source, cat)
         except Exception as e:
-            errors.append(f"{source}: {e}")
+            note_error(f"{source}: {type(e).__name__} {e}")
             return []
 
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
@@ -512,7 +545,7 @@ def main() -> int:
         try:
             return google_news(q, source, cat)
         except Exception as e:
-            errors.append(f"{source}: {e}")
+            note_error(f"{source}: {type(e).__name__} {e}")
             return []
 
     with cf.ThreadPoolExecutor(max_workers=8) as ex:
@@ -523,7 +556,7 @@ def main() -> int:
         try:
             return fn()
         except Exception as e:
-            errors.append(f"{fn.__name__}: {e}")
+            note_error(f"{fn.__name__}: {type(e).__name__} {e}")
             return []
 
     with cf.ThreadPoolExecutor(max_workers=6) as ex:
