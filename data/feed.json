@@ -1,8 +1,432 @@
 {
- "generated": "2026-11-29T08:01:04.267626+00:00",
- "date": "2026-11-29",
+ "generated": "2026-11-30T08:01:04.465230+00:00",
+ "date": "2026-11-30",
  "buckets": {
   "ransomware": [
+   {
+    "title": "Hackers Steal Fingerprints, KRA PINs of 32 Million Kenyans in eCitizen Data Breach - Money254",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUktSbGg3TzROdHlrdXpWU0U2NnctQTFBaXBNX2hmaWVxX2ZtemU1WnFKaUZ1UG1nWGtKV2g2T1NIeUpnMHRkX1lxRmZOTzdlTk5NQXFYeFNPZnJlN0toOC1QbEpVTlN2RGhQaXVrNTdTYWczdFR4TG5TX25wRjc3cGZQaThVcGpWWVV0NEIwNWgtTkVJbHRWR1dJeUNnSEdYdk0tOFZ2d0VyZDFNaHVqNVJqNFdTYlV6clE?oc=5",
+    "summary": "Hackers Steal Fingerprints, KRA PINs of 32 Million Kenyans in eCitizen Data Breach Money254",
+    "source": "GNews: darkweb",
+    "published": "2026-11-30T06:06:43+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "5f4aa697b3442f72",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Hackers Target Rajya Sabha, Assam Rifles and GAIL in Alleged Data Breach - Sakshi Post",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVMak1Qb1l0WFMtdXNHRk84c0o1eUdfLUtzaEVNN1hYNThfWlpfZUc5emxVdjNQWDRqWVBiUjZGbWlTa3hVWk9RM1RZOXcyTFJzcTBnZjJVRGMxY0JHQkExczR5LUdLa2hqYjhMemlDYkVxNUNMdmhucXQzOHJ5V2tUUWJJSnJvUEFoZXNhMC1yMEdwaW5TSVlPeFdEVDZmTFVfTExEWU51VDd6NTRJLUdoRnpmTmIxd0E?oc=5",
+    "summary": "Hackers Target Rajya Sabha, Assam Rifles and GAIL in Alleged Data Breach Sakshi Post",
+    "source": "GNews: darkweb",
+    "published": "2026-11-30T06:00:45+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "40155342ab7bb6f2",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Rajya Sabha Data Breach: Hacker Group Claims MPs Health Cards, Tax Records & Confidential Papers Allegedly - Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaWc5UmJhNTVPV0p1amJpMUw1SWczaXBFenRfeENBMllsSXpjMm9JRUFjNlJ1ZTBoUUs2R242UjNoT2xSRHhSdVVKNTB3cWVKdS1zWGtyVWh4cVZpb0tGbWFNNlNsZU15N0gxOUprNmY5ZjY0cTVaa0d0a2RaNHExNjdUSl93WjNlaTNvQWZiN002dW5POEhtWThUYXBfN180RVdnaV9NODJfX1g3Z0kzbFVVeUxoMHIzSFBzaEoxaUNGc01SR3JyNFU2VTRzUnJ6bkU1U3VFTHNnaFlZMXg40gHkAUFVX3lxTE1LZFpjeVJWV2VfVGZhblFpV1NWU2VBZVg2RmlsRGNVV0NwWTBBTnZzdHJ5X09Bb0lsVy1DZHkyTHI2czF2WGVDelcxUjZuc3R6RGZUOUhqSWl3QkVHQnh0NzFuQy12YW9wenFZaVZab2NsYmRDNVdOWU1wdzRVVjhCSWd3d2xXdUpTUVUtUTI1QnJLeWxYSmNnbVd1VUNXQUFPczdUbEo0aGN5b3puQ1dza1FkbC1lcVJPcU5hTU1XUDBlR2NrR2hIRmdkdUZ0alhRM1JzS1FCc1FNQ2xwTHhCOEtFSg?oc=5",
+    "summary": "Rajya Sabha Data Breach: Hacker Group Claims MPs Health Cards, Tax Records & Confidential Papers Allegedly Free Press Journal",
+    "source": "GNews: darkweb",
+    "published": "2026-11-30T05:44:43+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "dd21e0e74843d042",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Ransomware Attacks Double in Philippines as Hackers Turn to AI - The420",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWURtbHVST0RaVWZvb3Y4V3B1bllyRzRLcGVGbWwzQWZsSjFfRUZ5YmZubkozT1hRY0kydVZvbmdfMFdTS1k1SmxDODR1ZkVodWkxUTV3Vmt0NV8yUEszTnduaWlsbmNSUVFDM3VxeGU?oc=5",
+    "summary": "Ransomware Attacks Double in Philippines as Hackers Turn to AI The420",
+    "source": "GNews: ransomware",
+    "published": "2026-11-30T02:44:59+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "2a6bc00d0eff44e7",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: needthese.com (US) claimed by INCRANSOM",
+    "url": "https://www.ransomware.live/id/TmVlZFRoZXNlQGluY3JhbnNvbQ==",
+    "summary": "NeedThese is a technology systems integrator specializing in providing innovative technology solutions to school districts across the nation for over 25 years. They offer a wide range of products and services, including hardware, software, professional development, and AI-driven solutions, aimed at enhancing the educational experience. Their expertise in seamless integration with platforms like Google and Microsoft, along with E-rate consultation services… | data: size unknown | discovered 2026-11-30 00:56 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-30T00:56:10.849048+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "INCRANSOM",
+     "country": "US"
+    },
+    "hash": "730089128c098a86",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: unknown victim (JP) claimed by INCRANSOM",
+    "url": "https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t",
+    "summary": "\"Koba Kensetsu\" (Koba Construction; in Japanese: 株式会社コバ建設) is a Japanese general contractor based in Tokyo—a family-owned business. It was founded in March 1975 as a private firm called \"Kobayashi Kensetsu.\" The legal entity was incorporated in June 1978. | data: size unknown | discovered 2026-11-30 00:55 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-30T00:55:51.696935+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "INCRANSOM",
+     "country": "JP"
+    },
+    "hash": "e9097bcb5b5ee59e",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: mspccpa.com (US) claimed by INCRANSOM",
+    "url": "https://www.ransomware.live/id/TXlsZXIgJiBTemN6eXBrYUBpbmNyYW5zb20=",
+    "summary": "With over 25 years experience, we can help you with all your accounting needs. We are excited to announce that we have opened an additional office in Downtown Northville, and moved our Ann Arbor office to a different suite within Domino's Farms. Please refer to the Contacts page for our new addresses. Feel free to contact us if you have any questions. Our emails and phone numbers have remained the same. We appreciate your patience during this transition!… | data: size unknown | discovered 2026-11-30 00:55 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-30T00:55:32.433053+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "INCRANSOM",
+     "country": "US"
+    },
+    "hash": "0f1a8e84e1998a9b",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: unknown victim (JP) claimed by INCRANSOM",
+    "url": "https://www.ransomware.live/id/U2FrdXJhaSBUcmFkaW5nIENvLiwgTHRkLkBpbmNyYW5zb20=",
+    "summary": "株式会社 桜井製作所 specializes in precision parts processing and machine tool development, aiming to contribute to a prosperous society. They offer a range of products including multi-head 3D printers and custom modeling services, catering to diverse client needs. Their machine tools division develops innovative products suitable for both standalone machines and automated production lines. The company is committed to sustainability and advancing technology to cre… | data: size unknown | discovered 2026-11-30 00:55 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-30T00:55:13.419935+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "INCRANSOM",
+     "country": "JP"
+    },
+    "hash": "ad5a6f58b082ce45",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: unknown victim (JP) claimed by INCRANSOM",
+    "url": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20=",
+    "summary": "Arrows Corporation began its operations in July 2006 as an insurance business. Since then, we have expanded our business to include solar power generation, energy storage systems, Home Energy Management Systems (HEMS), all-electric home solutions, and home renovation services. In response to changing times, we take a comprehensive approach to providing solutions that meet our customers’ needs and enhance their overall satisfaction. Throughout our history,… | data: size unknown | discovered 2026-11-30 00:54 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-30T00:54:54.164708+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "INCRANSOM",
+     "country": "JP"
+    },
+    "hash": "64e9dd3a724ebbbd",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Phl ransomware attacks more than double in 2026 - Daily Tribune",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeGprSGxsTzJoYjFzNTBuMkZESHBjWG53b19WS29KTjVLS3Bmbkl0SFAzR1l2dGJCemxkT29PUUdINnM0eV9yVFlVZFJlbEpjd0pnaXNVaElVSDBOUXVSVExienhTLW9vckxHbzdPcDBxTmJQcTdwV216Nk10aGNUQ1NZaml4ME9WS3ZlWFNSejF0UWNzXzRkUEdzal9WTWw0MEdqbGNtTWhmeUhkYlVv?oc=5",
+    "summary": "Phl ransomware attacks more than double in 2026 Daily Tribune",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T22:54:50+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "8e9d9c57eb99db82",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Phl ransomware attacks more than double in 2026 - Daily Tribune",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWXRfaWJheEtTeGtfY3MxTm8yRE9GVEpfTVlubTZfZHo2dzNOQTVTc0Q5cEIxdFJZVWxhejl4aWYxbjZmQV9JcHpyYTdHUllHMnNUUlYwY2t1Z0lXWTFDVHRxSW9qUzNkVE1ja1ppcTVFdXZwczk4Rmd1eUJCSDlLbVowYTJfRWFq?oc=5",
+    "summary": "Phl ransomware attacks more than double in 2026 Daily Tribune",
+    "source": "GNews: ransomware",
+    "published": "2026-11-29T22:54:49+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "669be2eb517dc89b",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Caught in 4K: The Rhysida Files - CloudSEK",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pNjFOU1JtU2d1bDJYYTNiNnpyVEhXWnNFZWl0WlFCQkVOWDIxNXBZRmswY08tamxmWElXdEdYNlM0RmZaOFFCRmJxako0R19EOUxJQi1iYUJOOTNzTkM3QWNrdldOdzZseTN5ZnE5c21xTm5HXzJVZHlQeTlNQQ?oc=5",
+    "summary": "Caught in 4K: The Rhysida Files CloudSEK",
+    "source": "GNews: ransomware",
+    "published": "2026-11-29T21:49:17+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "79755abe998fbd76",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: www.laalaalkuwait.com (KW) claimed by ECLIPSE",
+    "url": "http://yecdjimqiaekprxza6wkqecma4bwt757qiyfjngsaxg7rkjv4xukpwad.onion/data/www.laalaalkuwait.com/",
+    "summary": "[AI generated] N/A I do not have reliable, verifiable information about a company associated with this specific website domain. Without confirmed details about its business activities, industry classification, or operational history, I cannot provide an accurate factual description. Providing speculative information about an unverified entity would risk generating inaccurate threat intelligence, which could be misleading if used for analysis or decision-m… | data: size unknown | discovered 2026-11-29 19:51 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T19:51:32.812125+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "ECLIPSE",
+     "country": "KW"
+    },
+    "hash": "ffde12536bb2b8b8",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: www.linkedin.com/company/high-rise-financial (US) claimed by QILIN",
+    "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=3c3660b1-3cdd-4e62-ac62-b457f1ee21e4",
+    "summary": "N/A | data: size unknown | discovered 2026-11-29 19:21 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T19:21:42.937824+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "QILIN",
+     "country": "US"
+    },
+    "hash": "18a95f8457beff26",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: dss.es (ES) claimed by QILIN",
+    "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=5dacd25f-99d5-4a58-9804-13deb78fbce4",
+    "summary": "N/A | data: size unknown | discovered 2026-11-29 19:21 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T19:21:03.285803+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "QILIN",
+     "country": "ES"
+    },
+    "hash": "41442c54c43c8a5e",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: www.illinoistelephone.com (US) claimed by QILIN",
+    "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=4a23a225-2b80-48cd-bc45-0ff0fdb11424",
+    "summary": "N/A | data: size unknown | discovered 2026-11-29 16:52 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T16:52:59.645435+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "QILIN",
+     "country": "US"
+    },
+    "hash": "45cdb2fa63378fb9",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: cfm.com.mx (MX) claimed by ECLIPSE",
+    "url": "http://yecdjimqiaekprxza6wkqecma4bwt757qiyfjngsaxg7rkjv4xukpwad.onion/data/cfm.com.mx/",
+    "summary": "[AI generated] N/A | data: size unknown | discovered 2026-11-29 16:21 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T16:21:34.819132+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "ECLIPSE",
+     "country": "MX"
+    },
+    "hash": "417534f24d7efcca",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+    "source": "BleepingComputer",
+    "published": "2026-11-29T15:16:42+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "eb621f722cb8b9cb",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Colombian Accused in the US of Scamming Victims of Ransomware Attacks - ColombiaOne.com",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWt3dlJDR29lV29Nano0S0x5R2NZejhNRURUbDZEcTdrMTdJUXd6M3FDRUJkTUhSRnV2UkFtVTJtVl9yTEdMMTNaN1RQc00zSDFuZlloOHJtZlROSDVJekxWZGxPZFB2TklXM3VsTmtFbnhMWjZqMGoyYzhtMWk0UFpybFBKZlVVNUt4aWZreHJUaGpOcjd0Zk5KWS1tVE5faXJKdkNMOXo1VjdEdHdyRmRzUHlzc1k?oc=5",
+    "summary": "Colombian Accused in the US of Scamming Victims of Ransomware Attacks ColombiaOne.com",
+    "source": "GNews: ransomware",
+    "published": "2026-11-29T15:00:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "20b66e171fc1d194",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: www.gcaa.com.gh (GH) claimed by ECLIPSE",
+    "url": "http://eclipse4g5kxfwsvpu4qx5sdcnrji6gxl5gt67bucjlgt35g7akvjoid.onion/place/k2z6d9uhcoqhxter/",
+    "summary": "Established in 1986, the Ghana Civil Aviation Authority (GCAA) is the regulatory agency for air transport in Ghana. We license air transport operations, maintain oversight of aviation safety and security, as well as provide air navigation services within the Accra Flight Information Region (FIR), which comprises the airspace of Ghana and a large area over the Atlantic Ocean in the Gulf of Guinea. We are also responsible for consumer protection and the pro… | data: size unknown | discovered 2026-11-29 13:51 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T13:51:51.704443+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "ECLIPSE",
+     "country": "GH"
+    },
+    "hash": "e1b9dc4548789240",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "KEPCO Data Breach: 1.52M Hit, $400 Dark Web Listing - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM05TaWl0ZFQ4Vjh1M19zalMtX2ZVZkNydzFyeUJJNG4waVp4eFpPcXFpVDhDZ1dHSVRHQ2Y3OHZjU01aTDBxZ1ZXN3ZJQkVOMkVJMWhUd2w4LTQyTzNVemNPU3l3UEp2Q0xvYkZYZGtVNXdwUUM0a0pNYTJidzFjb0tCQVk?oc=5",
+    "summary": "KEPCO Data Breach: 1.52M Hit, $400 Dark Web Listing shattered.io",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T13:40:09+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "61831bacc0b55a9f",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: unknown victim (US) claimed by RHYSIDA",
+    "url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=324",
+    "summary": "Garcia Law, LLC 504,228 files, 669.4 GB- Grand jury subpoena returns: bank statements, checks, SSNs, 30+ full cards.- DEA and Homeland Security files: marijuana grows, leases, interviews.- Indictments, trial binders, inmate psychosocial assessments.- Internal affairs files of 30+ police officers.- Sealed grand-jury material More | data: size unknown | discovered 2026-11-29 13:19 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T13:19:04.030289+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "RHYSIDA",
+     "country": "US"
+    },
+    "hash": "d85348f0ea7bd87c",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: www.legacygroupholdings.com (AU) claimed by QILIN",
+    "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=bf680e32-9b54-4e4a-b070-4a78dc9e90c8",
+    "summary": "N/A | data: size unknown | discovered 2026-11-29 13:16 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T13:16:14.976412+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "QILIN",
+     "country": "AU"
+    },
+    "hash": "47b8b5cc09e0c3f8",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: www.wrldcapitalholdings.com (US) claimed by QILIN",
+    "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=15b08bad-aafc-4ec5-a5bd-f70c0a6e2009",
+    "summary": "N/A | data: size unknown | discovered 2026-11-29 13:15 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T13:15:44.954647+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "QILIN",
+     "country": "US"
+    },
+    "hash": "09e5dc7e17cd4b24",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: unknown victim (??) claimed by WHITEARMOR",
+    "url": "http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion",
+    "summary": "Greetings, Foxconn (Hon Hai Precision Industry) is the world's largest contract electronics manufacturer, assembling devices for Apple and others, and a major AI server maker. Its 2025 annual revenue was approximately NT$8.1 trillion (about US$257.2 billion). We hold Foxconn's HR and recruitment backbone: 205,512 candidate records with Chinese national IDs (身份证号), 1,546 full employee identities (empNo, name, ID card, phone, unit, role), 19,734 supplier ro… | data: size unknown | discovered 2026-11-29 12:58 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T12:58:39.651647+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "WHITEARMOR",
+     "country": "??"
+    },
+    "hash": "777904ac21e595cb",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "LEAK SITE: unknown victim (GB) claimed by RHYSIDA",
+    "url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=323",
+    "summary": "GMG Group Grupo G.M.G. is a diversified Spanish holding based in M�laga, comprising ten companies operating in urban furniture, construction aggregates, IT and GIS, healthcare and telemedicine, waste treatment and renewable energy. More | data: size unknown | discovered 2026-11-29 10:26 UTC",
+    "source": "ransomware.live",
+    "published": "2026-11-29T10:26:36.356266+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "RHYSIDA",
+     "country": "GB"
+    },
+    "hash": "2368ba5eae21dd65",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "On Nov. 23, the day after Korea Electric Power Corp. (KEPCO) reported a personal data breach affecti.. - 매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xUkNvZ1hKSHkzelBuQ0tjblNObmVBQk1QMER2ZTZlM1laOUEwb3R0NE9xdVplV2tRczlxSVFiM24tN3g2ekRBNVpTaXZFUlU?oc=5",
+    "summary": "On Nov. 23, the day after Korea Electric Power Corp. (KEPCO) reported a personal data breach affecti.. 매일경제",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T10:26:10+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "47850e820e47da5e",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Wake-Up Call: Unreported Ransomware Is Surging - GovTech",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3VjMWk5SzRLUW1uQXhGYm9yLWI0VDk1VmM1WDUxR1NYbG1peklobUdmNnNKelBLZUp3ZlNmS0gzRjhaTDhGb1hvYUpzVDFfRlZfNklBNnU3UGpJaEk4RUdTYTItNDFNd0hLb21VaC1xZUdzck1Hdy1mUk1UWDhWNDF4UW1pRjZvaTU2OW1ZalJYeEM1YmVsWTQtRGcwLW9ITEVj?oc=5",
+    "summary": "Wake-Up Call: Unreported Ransomware Is Surging GovTech",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T10:02:06+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "59e86d3ac0a652e4",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400 - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14bjJKeFM5Zzh1M0oyeUhIdGx2dkIybG82TVYta0RmRDFla0lITWxBbXo4QjV3RG9UU1FNTWtWVjdHQTg1b1UyeEd5OUhoajgtdml3b0NBVF9tdlVXZGhoZDlKUDJPdkhsU2xUVmN1eEQtWjBMd1E?oc=5",
+    "summary": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400 BigGo Finance",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T09:25:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "6a7737254d5f51e1",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Pear Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9paldRT0ZJeVVnNF90ZVdUWkI4MkplY2paLVRiY0NlSVFnNkVTeTR1MGxlWDJRakF6VVVER1hzSjdGblQxSGZINjZ4LUkxTVV0WjI0NU94Z01UVjUtelFlcFpsV09DVXFNTFN6VzZjY2ZMWmdT?oc=5",
+    "summary": "Pear Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T08:53:36+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "3603574c8f28e694",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
    {
     "title": "Ransomware Attacks Surge as Hackers Target South Korea - 조선일보",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGZ4OHlWeUtYV0M4VjRKQk1haVAyVFluQ1BMOTl3dlpOWUhIM1hoTS1BV2xLOGpxMlY5MWgzRzhtb2RjVjJuTHlxQ1VUY3RFbU03UlRXZmd0bmR2cjFkWVJUdDRabk5mYXpfclI0X3ppakdCR3JNeGJQRWpKT280MjVVWFdiSnpo?oc=5",
@@ -13,7 +437,7 @@
     "origin": "feed",
     "hash": "4a59f08034e396ad",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Xpl0itrs Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
@@ -25,30 +449,18 @@
     "origin": "feed",
     "hash": "c0c33b60e1cd357b",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
-    "title": "Bic Camera Data Breach: Intruder Reached System Holding 154,034 Customer Records - Homeland411",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOHFFYnJ5M3l0bm5RcklWNnJPNkI1ejNLeUpNMDQ2RWc0dGxjOWpDLTZmdS03dkwtVEtaV3JhMlpadGtBMUhlR0djNmRNUlF2aENCSVpTY0RZRUw0b05CcVFwMEtQTnI2QUJuODZwSDAzckF3TFY2UVVnOC12ZDQtQzRn?oc=5",
-    "summary": "Bic Camera Data Breach: Intruder Reached System Holding 154,034 Customer Records Homeland411",
+    "title": "Vexy Ransomware Strikes Unidentified Bulgarian Organization - DeXpose",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZnh3ZnpwZVpLTXJwbmhaQjVFZS1HVDJidkI5dldZRTh2OTY0QUxSWC16Y3ZfRElzYTZlbXFuSkhRNDFzclI1S0JCWFhHRlZRWC1uQ18xdl9wZUFxRUczU1dkR3lRQXBxam41ZGR4d3J0eV9XakZ5Z3Zrek40SWV3LWcxVlVwUEVoYlNn?oc=5",
+    "summary": "Vexy Ransomware Strikes Unidentified Bulgarian Organization DeXpose",
     "source": "GNews: darkweb",
-    "published": "2026-11-29T02:12:47+00:00",
+    "published": "2026-11-29T00:00:00+00:00",
     "category": "ransomware",
     "origin": "feed",
-    "hash": "a1dbc5022652083e",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Colombian Man Indicted for Allegedly Posing As Ransomware Fixer While Secretly Paying Hackers - Townhall",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZG9oNXBua3ZwTE5CT2ZaSDlhTDNXYnNYcnAtYnR4RTFuOFZoMHJtdlZJaTctQlhYLWRJdncwUmJjVEx4SWNVZU9CV2dLS0QzaFI0OHZmUkRKTTVJcThvejB3dmx6N2tfTEtDRTNUVkFOUFNfNU45Y05pTVVoQ0Q3T3lYUWkzd2JYd3p6QndaYzFpQWp5NjF2TVRJZk5na2dSRng5a3M5b201dE9Hc2twdV91VGdiYWtwdnJJSmhxbV9BYnRKQlBPNlZoeGFBVlduOTZVZEJYaEJfRkhjbzNBaVRWMG5id3BXUnU4?oc=5",
-    "summary": "Colombian Man Indicted for Allegedly Posing As Ransomware Fixer While Secretly Paying Hackers Townhall",
-    "source": "GNews: ransomware",
-    "published": "2026-11-28T23:00:00+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "6690b7064fa7cca7",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
+    "hash": "7315f113d2a2ce77",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
     "age_days": 0.0
    },
    {
@@ -65,19 +477,7 @@
     },
     "hash": "49d566ecc8f5dfa0",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Ransomware Victims List | RansomwareRadar - SOCRadar",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
-    "summary": "Ransomware Victims List | RansomwareRadar SOCRadar",
-    "source": "GNews: darkweb",
-    "published": "2026-11-28T20:41:29+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "bcca6a77b6cbf85d",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 1.0
    },
    {
     "title": "College Board confirms data breach after unauthorized password changes",
@@ -89,7 +489,7 @@
     "origin": "feed",
     "hash": "913af9bc3629a632",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: netprevencion.app (AR) claimed by PUPPETEER",
@@ -105,7 +505,7 @@
     },
     "hash": "e02b5027d7463a17",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by RHYSIDA",
@@ -121,7 +521,7 @@
     },
     "hash": "0cc75dfa9e432be1",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: www.decor-rest.com (CA) claimed by QILIN",
@@ -137,19 +537,7 @@
     },
     "hash": "43574237b8d18085",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Timeline of Major 2026 Cyberattacks As Threats Surge - Newsweek",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRE5rRHdYZHV4MlV6a1pNUDVOQnlDaUJpa2JaRUtwSkRROGVIT1I5bFBDbzNzbnM4eUtNZGc3bS10ejM5TGQ0SkkteFBDbUR2a2gxQUJpTWlRd0x6X3YwMFBEZUh3MlJlT1B6RHVRRjU4WjJLVXZsemhlLVJVZWI5Mmtrdw?oc=5",
-    "summary": "Timeline of Major 2026 Cyberattacks As Threats Surge Newsweek",
-    "source": "GNews: ransomware",
-    "published": "2026-11-28T15:55:00+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "3a4be91db7808fdf",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -161,7 +549,7 @@
     "origin": "feed",
     "hash": "5f5c026b791f3aa1",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: imigrasi.go.id (ID) claimed by HYFLOCK",
@@ -177,7 +565,7 @@
     },
     "hash": "5ece7ba3a46a0701",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "The New Rules of Ransomware: 6 Predictions for 2027 - Cybersecurity Insiders",
@@ -189,7 +577,7 @@
     "origin": "feed",
     "hash": "0346c5e897767931",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: unknown victim (MX) claimed by RHYSIDA",
@@ -205,7 +593,7 @@
     },
     "hash": "4185dc40c2412068",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: unknown victim (IT) claimed by PAYLOAD",
@@ -221,7 +609,7 @@
     },
     "hash": "5fa2aa348a56c502",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
@@ -233,55 +621,7 @@
     "origin": "feed",
     "hash": "aec4aa0adfa4549e",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "LEAK SITE: mariettaderm.com (US) claimed by PEAR",
-    "url": "http://peargxn3oki34c4savcbcfqofjjwjnnyrlrbszfv6ujlx36mhrh57did.onion/Companies/mariettaderm",
-    "summary": "Leading dermatology provider in Northwest Georgia | data: size unknown | discovered 2026-11-28 09:51 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-28T09:51:37.365281+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "PEAR",
-     "country": "US"
-    },
-    "hash": "2733084a0af98b6e",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "LEAK SITE: konicom.com (US) claimed by PEAR",
-    "url": "http://peargxn3oki34c4savcbcfqofjjwjnnyrlrbszfv6ujlx36mhrh57did.onion/Companies/konicom",
-    "summary": "Specializing in a wide range of computer services, including data recovery, networking solutions, and remote backup services | data: size unknown | discovered 2026-11-28 09:51 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-28T09:51:04.204030+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "PEAR",
-     "country": "US"
-    },
-    "hash": "fdef829ac0b33584",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "LEAK SITE: mcglynnandmcglynn.com (US) claimed by PEAR",
-    "url": "http://peargxn3oki34c4savcbcfqofjjwjnnyrlrbszfv6ujlx36mhrh57did.onion/Companies/mcglynnandmcglynn",
-    "summary": "Personal Injuries, Worker's Compensation, Civil Rights, Products Liability, Appellate Practice | data: size unknown | discovered 2026-11-28 09:50 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-28T09:50:31.225145+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "PEAR",
-     "country": "US"
-    },
-    "hash": "ca853c2cd7405207",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "HYFLOCK Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
@@ -293,7 +633,7 @@
     "origin": "feed",
     "hash": "de4b1ea516e59a0e",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Kenya eCitizen Data Breach - Hackers Reportedly Leak Identity Records of 32 Million Kenyans - CyberSecurityNews",
@@ -305,7 +645,7 @@
     "origin": "feed",
     "hash": "a326926477bb4035",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: unknown victim (ZA) claimed by RHYSIDA",
@@ -321,19 +661,7 @@
     },
     "hash": "c9cb7b0e01a2b001",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OYW51S09fQlZfSGdBVWFNd1c4Y2VSVHI4cGktR1U1ZEkwZ0NHTE5KUXFhV0dIUDVESEprZVVjWmQwT0xUY1NBc0MyTFZzMGdIbUtBWlZVcjRyWHphUlZPZVc4bjA2QWNVTzc4SzdjdW9YdE15cGc?oc=5",
-    "summary": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
-    "source": "GNews: darkweb",
-    "published": "2026-11-28T04:40:34+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "ffa4d9e9ee530bc8",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: www.thomasmore.be (BE) claimed by QILIN",
@@ -349,7 +677,7 @@
     },
     "hash": "bfd7eb7d2fc019d7",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Fake Government App Exposes Italy’s Expanding Spyware Surveillance Industry",
@@ -361,7 +689,7 @@
     "origin": "feed",
     "hash": "7cb6cb86b9217078",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM",
@@ -377,7 +705,7 @@
     },
     "hash": "6f238e271e754f00",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (IT) claimed by INCRANSOM",
@@ -393,7 +721,7 @@
     },
     "hash": "f0971e3adef63e39",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "New Boston Scientific data breach exposes personal, medical info",
@@ -405,7 +733,7 @@
     "origin": "feed",
     "hash": "92608e919543f5b6",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: britinsurance.com (GB) claimed by INCRANSOM",
@@ -421,7 +749,7 @@
     },
     "hash": "e01de80a8f7139a8",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (CA) claimed by IAH6477",
@@ -437,7 +765,7 @@
     },
     "hash": "4cd9fc1e3dcb140e",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by IAH6477",
@@ -453,7 +781,7 @@
     },
     "hash": "d71d6efa0f2494df",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by IAH6477",
@@ -469,7 +797,7 @@
     },
     "hash": "e91f376fbfdbc752",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: ferrometalco.com (CO) claimed by SOULGROUP",
@@ -485,7 +813,7 @@
     },
     "hash": "65898d9a78bc7449",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by SOULGROUP",
@@ -501,19 +829,7 @@
     },
     "hash": "9117bbe035c736e4",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Black Friday Ransomware Risk: 50% Higher, 43% Insured - shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1Q2RXR2S3hNX1k0a1dfeC1YOVpPRWZ4czkxbUNZODhTRDZGUTFESHI1M3hRZnYwQUxwdGdlRVMxN3BncDRBcW14UlJUX0E3d2xIVlNYZ2JOekhLSFVyaGJmb0RkYVowQlV4ZVIySkNCT184SUpMampPTzZmNmdPRFhrWWQ5WE5CZkY3LUEwYVMxb084Y0oxNkJfT1ZHcno4?oc=5",
-    "summary": "Black Friday Ransomware Risk: 50% Higher, 43% Insured shattered.io",
-    "source": "GNews: ransomware",
-    "published": "2026-11-27T14:30:19+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "f81b4677a3ab15bf",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 2.0
    },
    {
     "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
@@ -525,7 +841,7 @@
     "origin": "feed",
     "hash": "6e5448657b366f14",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by IAH6477",
@@ -541,7 +857,7 @@
     },
     "hash": "d2242eb9c4f3483f",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by IAH6477",
@@ -557,7 +873,7 @@
     },
     "hash": "6acd99960be00ab0",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by BARRACUDA",
@@ -573,7 +889,7 @@
     },
     "hash": "31681f8a88f7938f",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: unknown victim (IN) claimed by RHYSIDA",
@@ -589,19 +905,7 @@
     },
     "hash": "aabe920cd2ed44ca",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "FIFA Confirms Cyber-Attack, Personal and Business Information Compromised - Infosecurity Magazine",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xSzJidV8xSTBrdmpOeklyOURnZWJCbE1nOTNYNXBrdmNpVmNmNWhGdmFRRlpSQW5mcEl3V244Um9aNU1GUlYxMmhMSVk5S0pJQ0tjR2xKcmM3TFVtU3NFTGl0SVNsdXJaNG5KMTNSOEtCZWc1TURvRw?oc=5",
-    "summary": "FIFA Confirms Cyber-Attack, Personal and Business Information Compromised Infosecurity Magazine",
-    "source": "GNews: ransomware",
-    "published": "2026-11-27T10:30:00+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "7640d18edbbcb792",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 2.0
    },
    {
     "title": "SAP confirms security incident after suspicious GitHub activity",
@@ -613,19 +917,7 @@
     "origin": "feed",
     "hash": "5970025390c750cc",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "FIFA Confirms a Cyberattack, Hackers Claim 12 GB of Internal Files - Security Affairs",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzV2azZiT0hXSnpTb25uWFVOc0pmeDRrS0VjZWhrMlBsS0FSRHMzZW5KUnl3Z213bGVYN2JjWU5SbGNZdGJDMDQ0U0p6M0dzUllUaVdFdUcya0lkU25Cd3RoendMaFNSVG5NQUcwY0FuX2Q5V2NVa0UwVmdOaXhsUjl1b1BRSUg1X0lWdmhFMGtCejhxb3VfV292dW43VlNiR1NidUZtaHpnWEpEdHU3cGtOdXhTTmY00gG-AUFVX3lxTE5peEUtbVJuLXVldlIxcjFHMThhR1JoVmZCSUMwZWRTWXBWX2VmT0VxMXpkSlhrUEdMWFRLRnp5NUdhVVBVMlU5Mko0REpfdDRmN1BBR1NSUWNGRTY4RzVQb0hrRzB4ZVFjNUZVNkVfYzhHZjZfbG03cVZUaEV4clJOc1RvaEhjejlITzZza0ttS0NDOXItdlNwQ0liM1hSbjNNZkFOYVlvUFVPVUEyV0RySUJ3NE1ORUZTZHdmZXc?oc=5",
-    "summary": "FIFA Confirms a Cyberattack, Hackers Claim 12 GB of Internal Files Security Affairs",
-    "source": "GNews: ransomware",
-    "published": "2026-11-27T09:38:23+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "89941af768d1a448",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 2.0
    },
    {
     "title": "Flight Centre Travel Group warns of customer data breach involving some passport details",
@@ -637,31 +929,7 @@
     "origin": "feed",
     "hash": "fb137b04ebc6d723",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Ransomware Attacks Target Koh Young and Pamtek - THE ELEC, Korea Electronics Industry Media",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90dWVXMHN4dF84Qi1NZUFSZXFTcVdYSnFYWTVibkloa3NwNUZlVjI4OWpRelN6bk9wcXNjOTBuMEV2RnVINjNFZVg0UFhBSTNIdFBsTG5zU18ybURuSVdWVkh6a25iaE0?oc=5",
-    "summary": "Ransomware Attacks Target Koh Young and Pamtek THE ELEC, Korea Electronics Industry Media",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T09:03:33+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "181e8bb7fd68b15f",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
     "age_days": 2.0
-   },
-   {
-    "title": "FIFA Confirms a Cyberattack, Hackers Claim 12 GB of Internal Files",
-    "url": "https://securityaffairs.com/204100/data-breach/fifa-confirms-a-cyberattack-hackers-claim-12-gb-of-internal-files.html",
-    "summary": "FIFA confirms a cyberattack exposing personal and business data, while the Handsome Boy Hacking Club claims responsibility for the breach. FIFA confirmed it was the victim of a cyberattack, threat actors gained access to what soccer’s world governing body describes as a “limited set of personal and business information.” The organization told The Associated Press [&#8230;]",
-    "source": "Security Affairs",
-    "published": "2026-11-27T08:48:03+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "c9a6f7ad6aafc33b",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by IAH6477",
@@ -677,7 +945,7 @@
     },
     "hash": "c7a80bc09bff6777",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: dygav.es (ES) claimed by PUPPETEER",
@@ -693,7 +961,7 @@
     },
     "hash": "b7f8b4c1dfabf412",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: signaturelex.com (US) claimed by PUPPETEER",
@@ -709,7 +977,7 @@
     },
     "hash": "afb94f84c5df7d08",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "LEAK SITE: www.thomasmore.edu (BE) claimed by QILIN",
@@ -725,7 +993,7 @@
     },
     "hash": "ea5bc39d0ae06a65",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
@@ -737,7 +1005,7 @@
     "origin": "feed",
     "hash": "299a0638f3ae98fa",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: www.sternklinik.net (DE) claimed by SPACEBEARS",
@@ -753,7 +1021,7 @@
     },
     "hash": "475e0f92e0178ea9",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: wolterskluwer.com (NL) claimed by DIREWOLF",
@@ -769,7 +1037,7 @@
     },
     "hash": "3f57ba1f9680c8fa",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: elektro-ruppen.ch (CH) claimed by BRAVOX",
@@ -785,7 +1053,7 @@
     },
     "hash": "1a425710e4b8ea52",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by WHITEARMOR",
@@ -801,7 +1069,7 @@
     },
     "hash": "de18c14e95cb84c7",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: mps.com (US) claimed by PIXELLEAKS",
@@ -817,7 +1085,7 @@
     },
     "hash": "7e1901da82548e72",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by PIXELLEAKS",
@@ -833,7 +1101,7 @@
     },
     "hash": "4a0e672e4c8c9bcd",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (CA) claimed by PIXELLEAKS",
@@ -849,7 +1117,7 @@
     },
     "hash": "31e12c3c4383a0ef",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by PIXELLEAKS",
@@ -865,7 +1133,7 @@
     },
     "hash": "80daa74242700e25",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by PIXELLEAKS",
@@ -881,7 +1149,7 @@
     },
     "hash": "67e56d440316713e",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by MEDUSALOCKER",
@@ -897,7 +1165,7 @@
     },
     "hash": "bd12b4ef38113947",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by ANUBIS",
@@ -913,19 +1181,7 @@
     },
     "hash": "36ec1d2f58b0741d",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-    "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-    "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-    "source": "BleepingComputer",
-    "published": "2026-11-26T21:06:22+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "ffadd62f67652d1e",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION",
@@ -941,19 +1197,7 @@
     },
     "hash": "3c86beb825107d4a",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-    "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-    "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-    "source": "BleepingComputer",
-    "published": "2026-11-26T17:58:42+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "414c20407474efd1",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: www.sweetdarling.com (US) claimed by QILIN",
@@ -969,7 +1213,7 @@
     },
     "hash": "4a9710d7e26ea4f9",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: Arlberger Bergbahnen AG (AT) claimed by AURORA",
@@ -985,7 +1229,7 @@
     },
     "hash": "3f4dd4a7a42cffe2",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: AIM Consulting SA (??) claimed by AURORA",
@@ -1001,7 +1245,7 @@
     },
     "hash": "a75ce12355afaa98",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION",
@@ -1017,7 +1261,7 @@
     },
     "hash": "685527f334a00706",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION",
@@ -1033,7 +1277,7 @@
     },
     "hash": "6d5162d44cdf1364",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION",
@@ -1049,7 +1293,7 @@
     },
     "hash": "f45934a9cf6fca3a",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION",
@@ -1065,7 +1309,7 @@
     },
     "hash": "327a31ed663e0782",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: www.ehc24.com (US) claimed by METAENCRYPTOR",
@@ -1081,19 +1325,7 @@
     },
     "hash": "31f2c9dbd75170c6",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Linux/EasyShell: MalwareMustDie Identifies One of the Earliest Publicly Documented RATs Built for LoongArch Linux",
-    "url": "https://securityaffairs.com/204067/malware/linux-easyshell-malwaremustdie-identifies-one-of-the-earliest-publicly-documented-rats-built-for-loongarch-linux.html",
-    "summary": "MalwareMustDie analyzes Linux/EasyShell, a Rust implant targeting Linux and macOS, with LoongArch support and stealth features to evade detection. This case began with a shell script found on a victim&#8217;s node, which the author credits to 0xrb. MalwareMustDie&#8217;s researcher first read it as one more Chinese miner-style uninstaller or downloader. It wasn&#8217;t. The script installs [&#8230;]",
-    "source": "Security Affairs",
-    "published": "2026-11-26T14:42:59+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "c8ae296c888efba6",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: tacorp.com.vn (VN) claimed by OROVA",
@@ -1109,7 +1341,7 @@
     },
     "hash": "dabcfe80317ad8bb",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: exing.com.sg (SG) claimed by OROVA",
@@ -1125,7 +1357,7 @@
     },
     "hash": "40ee07fca22d233e",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: healthmetrics.com (IN) claimed by OROVA",
@@ -1141,7 +1373,7 @@
     },
     "hash": "c9d6ee1ff159f777",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: www.nelson-jewellery.com (HK) claimed by OROVA",
@@ -1157,7 +1389,7 @@
     },
     "hash": "716dc0428bd3057f",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: healthmetrics.com (ID) claimed by OROVA",
@@ -1173,7 +1405,7 @@
     },
     "hash": "981f7ad4ffc16372",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (GP) claimed by RHYSIDA",
@@ -1189,7 +1421,7 @@
     },
     "hash": "6695716514d65b32",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (US) claimed by RHYSIDA",
@@ -1205,19 +1437,7 @@
     },
     "hash": "dcf0c18399e55c73",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Australia’s Flight Centre Data Breach Exposes Customer Records and Passport Details",
-    "url": "https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html",
-    "summary": "Australia&#8217;s Flight Centre is investigating a third-party breach that exposed customer travel records and limited passport details. Australia’s Flight Centre Travel Group is investigating a cyber incident involving a third-party accommodation booking system that may have exposed a significant number of customer records. The company disclosed the incident on November 26, saying it had detected [&#8230;]",
-    "source": "Security Affairs",
-    "published": "2026-11-26T11:51:11+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "cf8e06f05af7b65d",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: w**.a****.c**.u* (??) claimed by NETRUNNER",
@@ -1233,19 +1453,7 @@
     },
     "hash": "d62e6d656d29befc",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Data recovery firm co-founder accused of cashing in on ransomware victims",
-    "url": "https://www.helpnetsecurity.com/2026/11/26/ransomware-recovery-fraud-florida-firm-co-founder-charged/",
-    "summary": "The co-founder of a Florida data recovery firm has been indicted on charges that he secretly paid ransomware gangs while telling victims his company never did. Juan Ricardo Palacio Escobar, a 52-year-old Colombian national, was arrested in Las Vegas on October 22 and has been charged by a federal grand jury in the District of Rhode Island with three counts of wire fraud, each carrying a maximum of 20 years in prison, the US Department &#8230; More &#8594;…",
-    "source": "Help Net Security",
-    "published": "2026-11-26T09:59:07+00:00",
-    "category": "ransomware",
-    "origin": "feed",
-    "hash": "47d783d38e6ac867",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by RHYSIDA",
@@ -1261,7 +1469,7 @@
     },
     "hash": "f66c09a232e14d81",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: unknown victim (??) claimed by RHYSIDA",
@@ -1277,7 +1485,7 @@
     },
     "hash": "f22c272469a46103",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "LEAK SITE: imigrasi.go.id (ID) claimed by HYFLOCK",
@@ -1293,410 +1501,142 @@
     },
     "hash": "70e9664a151fda75",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (KR) claimed by EVEREST",
-    "url": "http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/news/koh-young-technology",
-    "summary": "[AI generated] Koh Young Technology is a South Korean company specializing in 3D inspection and measurement solutions for the electronics manufacturing industry. Founded in 2002 and headquartered in Seoul, South Korea, it is known for developing Solder Paste Inspection (SPI) and Automated Optical Inspection (AOI) systems used in surface mount technology (SMT) production lines. The company also expands into medical robotics, serving semiconductor and elect… | data: size unknown | discovered 2026-11-26 02:06 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-26T02:06:32.189620+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "EVEREST",
-     "country": "KR"
-    },
-    "hash": "3eb27de5a612c405",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: nucleon-security.com (??) claimed by EVEREST",
-    "url": "http://everestndkvzcibcje2cqxhre2hmmybl3rn2gwzwsblz7gx6uryn5rad.onion/news/nucleon-edr",
-    "summary": "Nucleon Smart Endpoint, AI and Zero-trust powered EDR (Endpoint Detection and Response) platform. Cloud native EDR (SaaS) with hardening capabilities. | data: size unknown | discovered 2026-11-26 02:05 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-26T02:05:56.634300+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "EVEREST",
-     "country": "??"
-    },
-    "hash": "c1f544b95e2a5be8",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (CA) claimed by INCEPTION",
-    "url": "https://www.ransomware.live/id/UmVzdGF1cmFudCBCcmFuZHMgSW50ZXJuYXRpb25hbCwgSW5jLkBJbmNlcHRpb24=",
-    "summary": "Contact us via Tox within 48 hours or your data will be available for download. 126,038 unique Burger King US customers, extracted live from the BK Guest Support Tool GraphQL API (names, contact, DOB, partial card data). 216,156 ServiceNow incident folders (RBI Guest Care). Each contains attachments (screenshots, emails, order data). Includes customer complaint records with order/payment details. Content shows guest-care cases across BK/Tims/Popeyes/Fireh… | data: size unknown | discovered 2026-11-26 01:52 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-26T01:52:28.011805+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "INCEPTION",
-     "country": "CA"
-    },
-    "hash": "80d72eb8a3c35da8",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: tessilopera.it (IT) claimed by MEDUSALOCKER",
-    "url": "http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/company/bafauah/",
-    "summary": "Organization with 3 emails extracted. Domain: tessilopera.it | data: size unknown | discovered 2026-11-25 23:03 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T23:03:35.969840+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "MEDUSALOCKER",
-     "country": "IT"
-    },
-    "hash": "161847ecff2d56fd",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (PS) claimed by PIXELLEAKS",
-    "url": "https://www.ransomware.live/id/UmVmbGV4IEVsZWN0cm9tZWNoYW5pY2FsICYgVHJhZGUgQ28uIEx0ZC4gKE5hYmx1cyBwdW1wcyBhbmQgZWxldmF0b3JzIGVuZ2luZWVyaW5nIGhvdXNlKUBQaXhlbExlYWtz",
-    "summary": "This disclosure concerns a verified set of records from an organization in the engineering and trading sector. The material scheduled for publication comprises business records, including financial, client, contract, and operational material. Deadline: 2026-11-29 22:41 UTC | data: size unknown | discovered 2026-11-25 22:46 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T22:46:48.793839+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "PIXELLEAKS",
-     "country": "PS"
-    },
-    "hash": "f251e7f189737435",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (US) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-signetpacific",
-    "summary": "insurance brokerage · United States | The customer database of an insurance agency: 95,817 distinct correspondent addresses read from the agency's GoldMine database, with client policy and claims correspondence; The group benefits working tree: 8,851 files of client employee censuses, quotes and renewal records, 2002 to 2019; The agency's QuickBooks company backups 2018 to 2022 and scanned financial statements | [NOT PAID — EXPOSED] | data: size unknown | discovered 2026-11-25 22:36 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T22:36:21.718672+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "US"
-    },
-    "hash": "1a56fd08d6499b70",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: clearpathwealth.com (CA) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-capriwealth",
-    "summary": "wealth management · Canada | Client records of a Canadian wealth management practice: account forms, tax slips and client financial records recorded in its relationship database at acquisition; The practice's received server backup volumes, held encrypted as received, with the remainder of the set still transferring | [NOT PAID — EXPOSED] | data: size unknown | discovered 2026-11-25 22:25 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T22:25:52.015032+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "CA"
-    },
-    "hash": "7333c6bbc7955cd3",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: atlantisfinancial.ca (CA) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion#v-atlantis",
-    "summary": "financial planning and insurance · Canada | The client database of a Canadian financial planning and insurance practice: 113,978 distinct email addresses and 6,457 telephone numbers recovered, with client financial correspondence naming clients and their registered plan, net worth and insurance coverage details; Life insurance client tables: named policyholders with street addresses, family relationships and policy references; The client questionnaire and… | data: size unknown | discovered 2026-11-25 22:24 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T22:24:37.383288+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "CA"
-    },
-    "hash": "57750d4f011baa21",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: pumptechnw.com (US) claimed by DARK PROJECT",
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=pumptech",
-    "summary": "About Pumptech PumpTech, headquartered in Bellevue, Washington, is a premier distributor of high-quality pumping products and systems in the Pacific Northwest. As a result of the attack on The Pumptech, more than 150 GB of confidential data was stolen. This data includes more than 158,000 files containing property and maintenance documentation, documents related to owners and tenants - including personal data-financial reports, banking information, and ot… | data: size unknown | discovered 2026-11-25 22:21 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T22:21:54.438125+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "DARK PROJECT",
-     "country": "US"
-    },
-    "hash": "a8124d6341e56f8d",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: pacific-orient.com (MY) claimed by BRAINCIPHER",
-    "url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/pacific-orient-com",
-    "summary": "Pacific & Orient started as a private limited company in 1994. It acquired Pacific & Orient Insurance (P&O Insurance), one of the largest Malaysian general insurers, and then went on to be listed on the Main Market of the Bursa Malaysia Securities Berhad in 1995. | data: size unknown | discovered 2026-11-25 22:21 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T22:21:01.526123+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "BRAINCIPHER",
-     "country": "MY"
-    },
-    "hash": "66c2f6b313f8f785",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: npschools.us (US) claimed by INTERLOCK",
-    "url": "http://newplymouthschooldistrict.ebhmkoohccl45qesdbvrjqtyro2hmhkmh6vkyfyjjzfllm3ix72aqaid.onion/",
-    "summary": "New Plymouth School District (District 372) is a small public school district in Payette County, Idaho. It serves approximately 1000 students in three schools. Due to a security breach, educational records (grades, attendance, disciplinary records), personal information (names, addresses, Social Security numbers) of students and staff, and medical/health records were compromised and are being disclosed. | data: size unknown | discovered 2026-11-25 20:45 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T20:45:02.920082+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "INTERLOCK",
-     "country": "US"
-    },
-    "hash": "8c464404ebb29618",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: norrismclaughlin.com (US) claimed by SILENTRANSOMGROUP",
-    "url": "https://www.ransomware.live/id/Tm9ycmlzIE1jTGF1Z2hsaW5AU2lsZW50UmFuc29tR3JvdXA=",
-    "summary": "Once a humble two-man practice, Norris McLaughlin has remained a firm committed to serving their clien… | data: size unknown | discovered 2026-11-25 20:33 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T20:33:22.635996+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "SILENTRANSOMGROUP",
-     "country": "US"
-    },
-    "hash": "0be96519cf1cf260",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: hydrocision.com (US) claimed by ANUBIS",
-    "url": "http://anubisyfkh5rixydjpoo3jqucauajz2juybrbtuglcppjj2y3eg3y6ad.onion/r/AxnlWIH+tUINxVDS3YtEeZRl40L2ZMbaO6Uve4lAEtpG5Zj8uS0zgbjXtOuC8qpF25hOD8mpUSjVtnXZcJ+MkwwWWpqZWtX",
-    "summary": "More than a product presentation. | data: size unknown | discovered 2026-11-25 18:31 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T18:31:40.176115+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "ANUBIS",
-     "country": "US"
-    },
-    "hash": "b4c862462cb0665f",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: liverpool.ac.uk (GB) claimed by SCARLETTGROUP",
-    "url": "http://scarlettgutttdlyxz6rdqfslpdvdqnnzuxvzfsqavys2hvtnd3aidyd.onion/?open=f58d1afc8079fa6a92",
-    "summary": "The University of Liverpool is a leading Russell Group university in the UK, renowned for academic excellence, innovative research, and global education. | data: size unknown | discovered 2026-11-25 18:30 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T18:30:00.358942+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "SCARLETTGROUP",
-     "country": "GB"
-    },
-    "hash": "e05823d1465186a8",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: KSI Auto Parts (??) claimed by AURORA",
-    "url": "http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/ksi-auto-parts-c2da0514",
-    "summary": "[distribution] KSI Auto Parts — a PE-backed aftermarket auto body parts distributor with 24 locations across 16 US states, ~$369M annualised revenue, and $307M in TwinBrook Capital PE debt — suffered a data exfiltration from six internal servers totalling approximately 345 GB. The exposed material includes: Complete financial records: consolidated P&L, balance sheets, cash flow statements (2025–2026), TwinBrook $307M loan summaries, Credit Agreement with… | data: size unknown | discovered 2026-11-25 17:35 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T17:35:58.900916+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "AURORA",
-     "country": "??"
-    },
-    "hash": "cb908215939e5252",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (US) claimed by SILENTRANSOMGROUP",
-    "url": "https://www.ransomware.live/id/SG9uaWdtYW4gTExQQFNpbGVudFJhbnNvbUdyb3Vw",
-    "summary": "Honigman Miller Schwartz & Cohn was founded in 1948. This company provides legal services in areas inc… | data: size unknown | discovered 2026-11-25 17:33 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T17:33:49.947790+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "SILENTRANSOMGROUP",
-     "country": "US"
-    },
-    "hash": "ddb5c58257375062",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (DE) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "industrial display systems manufacturing · Germany | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 17:23 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T17:23:28.259757+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "DE"
-    },
-    "hash": "e046375c312dd9e8",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: minichiinc.com (JP) claimed by DARK PROJECT",
-    "url": "http://darkprn3d3udnhpuxknsrhft3376lrz5tenhgkrxge5hxqe46pkbrwid.onion/article?slug=minichi-inc",
-    "summary": "About Minichi Inc Minichi Inc is a certified woman-owned business with 30 years of experience in the heavy highway industry, primarily focused on bridge construction and rehabilitation. The company has successfully completed over $140 million in construction work to rebuild and repair roads and bridges in Pennsylvania. Their services include bridge construction, guide rails and road safety, and road signs. Minichi Inc aims to provide pride and excellence… | data: size unknown | discovered 2026-11-25 14:51 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T14:51:13.638625+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "DARK PROJECT",
-     "country": "JP"
-    },
-    "hash": "df150c3d5062d849",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (US) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "tax and accounting services · United States | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 13:56 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T13:56:40.783956+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "US"
-    },
-    "hash": "4e5c816005e42b68",
-    "first_seen": "2026-11-09T16:12:53.633241+00:00",
-    "age_days": 19.7
-   },
-   {
-    "title": "LEAK SITE: unknown victim (IT) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "municipal government · Italy | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 13:55 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T13:55:30.915798+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "IT"
-    },
-    "hash": "f8ecfd2e911391a0",
-    "first_seen": "2026-11-09T16:37:25.812244+00:00",
-    "age_days": 19.6
-   },
-   {
-    "title": "LEAK SITE: unknown victim (NO) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "renewable energy and fiber infrastructure · Norway | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 13:53 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T13:53:34.715533+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "NO"
-    },
-    "hash": "5d06ead593bca279",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (BJ) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "internet service provider · Benin | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 09:59 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T09:59:57.914471+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "BJ"
-    },
-    "hash": "03025c187c27d7ec",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "LEAK SITE: unknown victim (??) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "cable television and internet services · Bonaire | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 09:58 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T09:58:37.399897+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "??"
-    },
-    "hash": "b2a825414e8034b2",
-    "first_seen": "2026-11-09T16:12:53.633241+00:00",
-    "age_days": 19.7
-   },
-   {
-    "title": "LEAK SITE: unknown victim (CA) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "food service packaging distribution · Canada | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 09:54 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T09:54:12.575281+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "CA"
-    },
-    "hash": "aef1210247f4e9d6",
-    "first_seen": "2026-11-09T16:12:53.633241+00:00",
-    "age_days": 19.7
-   },
-   {
-    "title": "LEAK SITE: unknown victim (ID) claimed by N0N",
-    "url": "http://nongzecboljwv3yfndkggsybsglfrkffw7bvk2zemuteoxe6etpusnad.onion",
-    "summary": "online gaming deposit and settlement · Indonesia | [PENDING EXPOSURE] | data: size unknown | discovered 2026-11-25 08:52 UTC",
-    "source": "ransomware.live",
-    "published": "2026-11-25T08:52:24.685771+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "N0N",
-     "country": "ID"
-    },
-    "hash": "ce8e9d90749e59d8",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    }
   ],
   "darkweb": [
+   {
+    "title": "Hackers Begin Leaking Personal Data of 32 Million Kenyans on Dark Web After eCitizen Breach - Mwakilishi.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeTlhb3QySTlYOUdiOEVnN3pFaU9lbkhpMVBWSjZjSDVvNW8tazNneW0wOEUyT1MteHZQQWNhd2Y4R0RNaE9QWlVZa0hzekprQ1RHSjBSRWxnbU11YS1Db3I2VnJJZlJHQ21PNjVjLTljTEkta0MxdVpncUxCLVFLcUNVOTVKY1Eyb1FtZndQT2VOc0owdXYySXN1S3luOWFyME05ZUEwaTJNNXY5ZkJJajhoSk4?oc=5",
+    "summary": "Hackers Begin Leaking Personal Data of 32 Million Kenyans on Dark Web After eCitizen Breach Mwakilishi.com",
+    "source": "GNews: darkweb",
+    "published": "2026-11-30T00:26:06+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "b8c13c7d6976a01b",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Hackers Claim Breach of Ghana’s Aviation Regulator - Tech Labari",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mUk14SkJiRFhLTE80SUhDZGNLdTZBd0xSeElNaWM3dUtaS0RDRGh6SHdxNWwtV1JLd2hrcWczQmIzSUw1dTRFZzdnT3V1XzFCS3g4NG9UdWI1LWhCRVZTb0w0X0FDWWFYWWdSVUFFTTBjbFNlZW85MlE4d0kyUQ?oc=5",
+    "summary": "Hackers Claim Breach of Ghana’s Aviation Regulator Tech Labari",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T22:32:47+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "1ca1fb418679460c",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Where husbands recruit men to rape their ‘sleeping’ wives - The Times",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMDMzc2lZczBLYno2ZHNuVXpwUmltQWlzR0tSVVlZSWd6R3RUTkw4SF9YUUFEV3dfX2xIeEFZbUZ4NXRCWjBNTnRxc3B0dEFKLTlBR1pMNDVkYTlNODVRQkNJcWNaSm1LUFdmTWNxZjZWY1NHOUJtTTVBTXc2ekdVNjFPZWNsbnd0NjFRaHBPaTdVTjd4eHBsdGQydUZpQUJu?oc=5",
+    "summary": "Where husbands recruit men to rape their ‘sleeping’ wives The Times",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T20:00:00+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "ff29ca00a7464562",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 124",
+    "url": "https://securityaffairs.com/204244/malware/security-affairs-malware-newsletter-round-124.html",
+    "summary": "Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter BADBOX 3.0 Hides the Largest Ad Fraud Operation Ever Disclosed Inside Infected TV Boxes&#160;&#160; Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices Remus Stealer Uses a Fake Google Sheets [&#8230;]",
+    "source": "Security Affairs",
+    "published": "2026-11-29T14:50:46+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "e288ce25cfd4e2fa",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Webz.io launches self-service cyber APIs with free monthly credits - Mezha.net",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN3FDbllnVTFQOFlvVmRGYWloUG9CdmZwWGJxWHZYU21vN1RXbmlJZzdCdmV3Um9KSGtYaFAtNjhnQ3FQVEhFbVRzUHZUOEFOd29Ic0lDQ0JfeWpkcG5FUURWVVJWcTRVb1BxaWM5VHA4ZWhnOFJWOFdfREtxWmJZd0k5TWQwNXE1NXRmMVpCaTNKZw?oc=5",
+    "summary": "Webz.io launches self-service cyber APIs with free monthly credits Mezha.net",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T14:28:06+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "c42be4ae8f41ad49",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+    "source": "BleepingComputer",
+    "published": "2026-11-29T14:20:29+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "73a2bb99dbc11ba6",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits - BleepingComputer",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzEyYWpYWUc0NnNyRVBVc3Q3TGlKNnpKS2txYW5Xc05nQW9HbzJZY29xMUtGNjJkU2xuM0pNVkZtcnAwd2VzOWpManFqRTd5WEhxbXZMaHp6Q2UtYlk4eG1lZklBQ216d3B1YjNIVmJSdXFLZkg4M1llYU01NXpWOUNhTl9vUndtVldodGVHdWliQjVkU3huS29YQUxqNFBUODhVWFNWaUNVZjRWdXpaaVp3ekQyVWM?oc=5",
+    "summary": "Webz.io launches self-service dark web APIs with free monthly credits BleepingComputer",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T14:20:00+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "dd9078f270bcdc6c",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "RF Test Equipment Market to Hit $8.18B by 2035 - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGJGTWJlZkVoTHB5SVV1VndKbGJXNnhlYldCUTUxZE1UT0dKaGtJNElsNUo2RWRVcldzNlYyaG9mSHhBcEZCLVI4ZnNTZG0wQWxFZ1VyeVQ2Skx6TzlYUm96dUQ3UzZhZzM3ZDhfdkxOVzViRV9ZUmxvbEN2bTk3MVNGNTJHaDRWd2poUUxrNm5BU3c?oc=5",
+    "summary": "RF Test Equipment Market to Hit $8.18B by 2035 shattered.io",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T11:30:09+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "6456be7250cd01cf",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Host your website for life with a single $130 payment - Mashable",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZV93Tm1fN2RpcHdoWjRzZS1fa1UweGVWVnR2RENxRHJ5cEF3bWU4ejJHY2xyT194V2xYLTBmS0xhQTFKdUJFRFhiY1gzdXhsd2FRWEhVay1CZ2E4SXpEZUFtUTVkTHB6djlSLTZNeVBqcHRYZVFjUkZpX24yelprUmNQNTk?oc=5",
+    "summary": "Host your website for life with a single $130 payment Mashable",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T09:00:00+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "b711e23f167d4737",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "In the black market where international hackers operate, the number of takeover information targetin.. - 매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1b2ZnWE5nYmJBbVNCUm5aUk96R25mcFRCblhJdThhaVMwRjMxeUE2MlFUSWZfY0tST3BacTFxdDRLMHJFcE1peWhpYw?oc=5",
+    "summary": "In the black market where international hackers operate, the number of takeover information targetin.. 매일경제",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T08:44:02+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "2bd08adee6e74090",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Everything Coming To HBO Max in December 2026 - Hypebeast",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRlB6RE9MN0g4VmZnbFVsTVljUUN2R0lrQ0VtZ2hzWjlwQVpWLUdHUTh4WkdjeVlSN08tQmhoQlFsWHRGWlRyeUd1bE01LWFIOHIxaU8wbkw3Y0IwR1I1bFlEUV90dktmZzNnZ2tzTmRqTUtRcjR4Q0pOblphaDlNVnFMZndFVzRyVE1mWnhYRGg4WkU?oc=5",
+    "summary": "Everything Coming To HBO Max in December 2026 Hypebeast",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T04:30:32+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "0b62f99c2558e5a5",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
    {
     "title": "Want to scrub your home address off data broker sites? These two top-tier Black Friday VPN bundles automate it for you - TechRadar",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTVNhTXNyeHdCazF6a1phLUJBMDh4YVF0V3lOLXZtSDJ5WWZNUGlTcFlxVWRDY2NZcTNHc3NFTllDVWZUc2NZMzZUM3lWVHdoMEFJUFd6WDVHSnEwWnNOU3k3bWk3MmZOVkJEdTlCMlJyem5vU3c2bUpzZXlNTm5FaU1XcXlWREtTQTI3eTZramNlRGM5QWpmOXVPUWJXR0ktNGFhQlNGV25fVDY1MU1jeUFWUmMxNTBkOWF6MUE3NUM1M2dhZ1ZBMUtwVWR2eTJDU3lsTnh5djlWd05uMWprVjdSOWRieVEySkxJeGc1RFBoQQ?oc=5",
@@ -1707,19 +1647,7 @@
     "origin": "feed",
     "hash": "d5fe38f911768f37",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "ByteToBreach Dark Web Leak Targets Kenyan eCitizen Identity Records as Founders Face KYC Spoofing Risks + Video - Howl.Link",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0R1FhRWhBTTNCcGdmOWlkbE1HdlM1NnY3WWJWWVk2Skl2RFNmMUR0QTJtWHRsdEVfZGQ0?oc=5",
-    "summary": "ByteToBreach Dark Web Leak Targets Kenyan eCitizen Identity Records as Founders Face KYC Spoofing Risks + Video Howl.Link",
-    "source": "GNews: darkweb",
-    "published": "2026-11-28T19:59:31+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "2d723958bf29dea9",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "ISIS supporters launch Manjaniq social network on the dark web — Jerusalem Post - UA.NEWS",
@@ -1731,7 +1659,7 @@
     "origin": "feed",
     "hash": "aa0f2287ddd8f9e4",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "ISIS supporters build X-style platform on dark web to evade counterterrorism - The Jerusalem Post",
@@ -1743,30 +1671,18 @@
     "origin": "feed",
     "hash": "00c31963c48b5e98",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
-    "title": "I swapped Portainer for Dockhand on my homelab, and I'm keeping it - How-To Geek",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQk5rR0dCV3J2TkIzWVNhenM3ckdVdFJuQnZIbGswZmVJdWJ3MFE3YUpQa3c1U0RvUW5TNTdfTjJ5a0NJWFpXZ0QtMXdwc2MtVlQwU2p0bzJ4amk1Wm02MkFnNTJOVkkyRXh2MzFOM2dIVW9NeFBHSExzdDFWbGo3UFRuSUxhTnN2aWl1RTIzWF9kMEZTUTBqeWY2NA?oc=5",
-    "summary": "I swapped Portainer for Dockhand on my homelab, and I'm keeping it How-To Geek",
+    "title": "Incogni review 2026: plans, prices, coverage and what it can’t remove - The Next Web",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ySVBqWml4dU1VT1FvQmJ5VTN1TzNzeC1XR0pzbmR3ZEsxRDNNekFzd2hvNDFZcEVSWnVhdDRBVEhwaWo3Vy1nbEJLR3gxQ2RqYTItajlyLXl0cmNPT0FINkFhbVhHVlUxczlFNnBPLXUyRHRqdUtFdg?oc=5",
+    "summary": "Incogni review 2026: plans, prices, coverage and what it can’t remove The Next Web",
     "source": "GNews: darkweb",
-    "published": "2026-11-28T13:00:15+00:00",
+    "published": "2026-11-28T12:58:40+00:00",
     "category": "darkweb",
     "origin": "feed",
-    "hash": "cf64b8ec1d70ef36",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "GUY ADAMS finds the man whose firm hosted a website that led to murder - Daily Mail",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ0dQaUJmYTlvSXpGeTBxaktpSHdiSWZORUJWUlNJdy1EcFZKRXE3TzgzLW00QktVb21jSUxmZVdBeHZoUWw5VG93a0lILTZFSlUtd1VrSXViSG5rNDFIT0RCRlN0RkFZdzVvdFJYbTdORUpKQVBUVk1HNks3TkNlYzhVTThoYmlGQXVnM3NORUhIOW1TeXVYTnhoZkFGWkxLVWZkcUNMZk5nUFNwWXFXUU9vT2F0VUptMGZ6UUF6elVvOW9WeW16Ug?oc=5",
-    "summary": "GUY ADAMS finds the man whose firm hosted a website that led to murder Daily Mail",
-    "source": "GNews: darkweb",
-    "published": "2026-11-28T12:10:00+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "9ab64e44574451e7",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
+    "hash": "bf5a24f2d9d5fed7",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
     "age_days": 0.0
    },
    {
@@ -1779,43 +1695,7 @@
     "origin": "feed",
     "hash": "0ee97913857d658f",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "eCitizen hackers begin leaking data of 32 million Kenyans on dark web - Daily Nation",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2JlclAwZ21kU3YwNnhiOGNtd2JPSkJCNldEVllfSVhjbC1vWUZrelhPcjdXMWVWYzlWd1FQV0lCanpCYldyN3Z3Y0d3d0tjcG04N0U1cjZqeE4zdlc1QXVTam1mOTBzZlEzTzBwQlMta3NaUG5TeDNubllIRGtZU241cjBrbGFOYmkxU0txa05qcm9hOVk0RGwzQXJYRHJZRjhYWmY1X0RaMHRlMG5N?oc=5",
-    "summary": "eCitizen hackers begin leaking data of 32 million Kenyans on dark web Daily Nation",
-    "source": "GNews: darkweb",
-    "published": "2026-11-28T03:00:00+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "4e09e2c3cc2dfa66",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
     "age_days": 1.0
-   },
-   {
-    "title": "Cyber incident disrupting services for Pacific Blue Cross members - CBC",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWDRzdnppeWFsTXFjNlJ5MGpCT3VMc1FHNmRmcnFlMjVBdG5VNnNabXd3ZzlzZHZjbTJ2QkhsVFllSkxpUzFaSTBlNE40SGdhTjhWMjV6Z0Y3SVlZSHFKS3VkSHlUanZaRFFncWtKZ3pmWU1KUnVfNTliaG5Cd0F0X2ZYWEZIejU2djZFUGxYZWZhOHZqZGc?oc=5",
-    "summary": "Cyber incident disrupting services for Pacific Blue Cross members CBC",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T21:02:00+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "e773a28fb160f3a7",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Mum ‘haunted’ after friend, 40, edited images of her child for sex abuse material on dark web, Cork court hears - The Irish Sun",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmM3hobHJJV1NZX0tya3B3UUdNNnl1Q2JzTWlpOERCRXdGS0JXcnBKaHB2SVlYQmthQndLTlNkSm96NUNfcDFwcXVnYnRPT0hQOGJsZHZLcUdSMWE2MktnVEd0MnFDU0FERmtoeFUyRG9rcV81QUlkZ25B?oc=5",
-    "summary": "Mum ‘haunted’ after friend, 40, edited images of her child for sex abuse material on dark web, Cork court hears The Irish Sun",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T19:58:42+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "ee31dfc17cc23b22",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
    },
    {
     "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -1827,79 +1707,7 @@
     "origin": "feed",
     "hash": "9cf1972aff1db126",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Suspected dark web drug dealer arrested - Regional Organised Crime Units",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWJMbWgtNEZ4VE9makdHazhQR3Z6bXhpYzlRLWVOc1BCYUNUZ3lmQ0E3M1dWWXJBT2FBNDZ5RER2dHRxVzJRazNkWGJMeGhBSEZsMzZOa3V6V0RNbVVDSGlKRUV5ZE8xaWlqbEZyZnpTWC1wYVBycUVWU0gwSFZFdHdRMzB6SXEzUmpBTHhVVzQwZV9JcTluTk9FTXgxQQ?oc=5",
-    "summary": "Suspected dark web drug dealer arrested Regional Organised Crime Units",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T18:01:15+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "0547c34227a5f94a",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Crypto Market Makers Face Shakeout as Margins Collapse and Firms Exit - The Crypto Times",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUi1vaUMydURfQzluZEJLbXRmNXlKUHNtRWVnd3YyYjM4Y3NHOXhDc1hpdE1CTHZfX2pKTGpobjNFSjdFNEpBdjBZRDdNSEpXQnFPZmplS3F2QjV3Qm1KM0NGclh0NjRJU2JZNEozWXYyMXRoTDRuWU84OVhTOVZyQ0ctWFE1cUtyYXZfYnlnUlIzUzI2ZEtQN2QyV2lLa0F6MktOeE9TZEV4dTlx?oc=5",
-    "summary": "Crypto Market Makers Face Shakeout as Margins Collapse and Firms Exit The Crypto Times",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T13:32:25+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "b08076630b879cd8",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "McDonald’s Amazon servers attacked, hackers say they stole customer data - Cybernews",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xODA3eDAwRExzeXJkVTJXSkdaSkIxRGFDWVZ4NEd1dzRDT1Z3bUFzZUhFa3F4WUJKLW80WWlUQjhJMWFYMHVsODE0UGxmQld0Zzd6anBoaGhpNUMwREhLZ3A4bHNBcUN2alAyUjFsdWJpOWpVQXQ0?oc=5",
-    "summary": "McDonald’s Amazon servers attacked, hackers say they stole customer data Cybernews",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T12:19:18+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "2402a2df03620b3b",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Air Creebec warns of cyber attack that compromised personal information of passengers, customers, employees - CBC",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNmF1cWdfelVXSHRhUGVYZkpVMEE3VDhRb0FlR3UxMmJxMnJKaENSbzAxVExGM2RCY19HMEliaXlnTVU2VHFLOGNBY25sZGRrWElUQzI1SC0zYURVOF91V2NEeGRLeGctMTRwUUFyNV9iM0lfR1diRThGam4zaGYwYTc1aHIyZVNzQWhTQ3FtaU80QzVBbDZtcXp5WFl4YVo5U0VwTTU0SGFSTnFGaTgtUDQ0QU5lbVZSOFc0cEw2dHBWVkFBbnFtaEd1VFRVVHly?oc=5",
-    "summary": "Air Creebec warns of cyber attack that compromised personal information of passengers, customers, employees CBC",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T11:17:09+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "6347ca5d3981c820",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Universal Credit website hit as DWP issues warning following cyber incident - InYourArea",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOVh5NHZZNTJqLU1yVm1MQ2xiUTBCZFZxVW5UQVFXRHJqanVkWWJfUUNQd0NwZHcya2JmRE1mVF92dS1INU05V2ItZDVEakFsTkZvb0Q1YUhZcTZqbTYtdUd6dlltMXViWkJfSnBDWXlhazZuOW9iejQxQnhxZFV6Y1VpeXpmXzdxVmxJTnFXZ0VVdTlpWnBNWWI1cE5mY3R5Q1BPWlBLb3NkcFBoV3c?oc=5",
-    "summary": "Universal Credit website hit as DWP issues warning following cyber incident InYourArea",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T10:04:36+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "207dae49b0c0809e",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "BabidiGhost Metabase Takeovers: Inside the Actor’s Second Server - SOCRadar",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CNjhBSHhlZDNpMG03U0NsWFo4YjNTamhfaGxLWmdzMHFSLXBCUWY4LXVGLWkySmlmenRFZFR3eUUzQnhrT3dEb25SUkt3ZDlYZTNUUEMzZWJKM05rd2tfc3JwYU93elE?oc=5",
-    "summary": "BabidiGhost Metabase Takeovers: Inside the Actor’s Second Server SOCRadar",
-    "source": "GNews: ransomware",
-    "published": "2026-11-27T09:08:35+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "b578699c6db1bd01",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 2.0
    },
    {
     "title": "Product showcase: Norton helps Claude users uncover the telltale signs of fraud",
@@ -1911,10 +1719,130 @@
     "origin": "feed",
     "hash": "fa30d0f9e7133fd1",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    }
   ],
   "exploits": [
+   {
+    "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
+    "url": "https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html",
+    "summary": "Hex.pm patched a CVSS 10 RCE dating to 2016 after attackers breached six servers. Data theft remains possible; users must reset passwords. Attackers ran commands on six Hex.pm web servers on November 23. Hex, the package registry for Elixir and Erlang, says it blocked the traffic and deployed a fix within 20 minutes. The attacker [&#8230;]",
+    "source": "Security Affairs",
+    "published": "2026-11-30T06:52:33+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "0add383eb02d3561",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Why the current security turmoil is CISOs’ best opportunity in years",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
+    "summary": "Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open to us: 1) We can despair and question our choice of career and why we didn’t pick something less stressful like lion taming, or 2) We &#823…",
+    "source": "Help Net Security",
+    "published": "2026-11-30T06:00:43+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "1c442654e64956bb",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+    "source": "The Hacker News",
+    "published": "2026-11-30T05:46:07+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "897957b490f8082a",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10",
+    "url": "https://securityaffairs.com/204269/ai/security-affairs-ai-cybersecurity-newsletter-round-10.html",
+    "summary": "Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders. AI agents can automate tasks, analyze large amounts of data, discover vulnerabilities and accelerate offensive operations. At [&#8230;]",
+    "source": "Security Affairs",
+    "published": "2026-11-29T16:30:40+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "31308484c71fe2a2",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Security Affairs newsletter Round 606 by Pierluigi Paganini – INTERNATIONAL EDITION",
+    "url": "https://securityaffairs.com/204231/security/security-affairs-newsletter-round-606-by-pierluigi-paganini-international-edition.html",
+    "summary": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. U.S. CISA adds Drupal Core and GeoServer&#160;flaws to its Known Exploited Vulnerabilities catalog Booba Ransomware Attack on [&#8230;]",
+    "source": "Security Affairs",
+    "published": "2026-11-29T13:33:48+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "811d3ef5bc2a5cd6",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root",
+    "url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+    "summary": "A 12-year-old Linux NFS flaw lets unauthenticated attackers gain root remotely. CVE-2026-99362 affects exposed NFS servers. A critical flaw in the Linux kernel&#8217;s NFS server, tracked as CVE-2026-99362 (CVSS score of 9.8) and called NFS2ROOT, lets remote attackers gain root without a password, account or user click. The vulnerability dates to 2014. According to OpenSec, [&#8230;]",
+    "source": "Security Affairs",
+    "published": "2026-11-29T10:01:16+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "52640c0b01b7f3c2",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised - Help Net Security",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONlBxYmZTZVJ0akxnYnBENE9vT25rYUJZTlJFWjljcTlaMmU5ZDU3VGtldmNTeUlZWjRFZmZOQ1VweWpDUlJsOHZiVm9YWHlnMndsbkNkR1lGdS16OWJnaGxVbW53WWZKSUFweWdwTVJ3eF9DXzVNaTBycms3SDJrdWdoaVVWSHhRY0xXQTA2VXd5Q3U0WnMwSHJJRE94Tm9hRHNRN1dGTmdOdmZ5OWcyTEJHM2ZraVB1c1JLNzJaUVFUckp1aUFzbGt3?oc=5",
+    "summary": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised Help Net Security",
+    "source": "GNews: ransomware",
+    "published": "2026-11-29T09:00:10+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "f5c6194bb84dbfd8",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Contact Form Entries: XSS vulnerability fixed in 1.5.7 - SecNews.gr",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52VlpIeUR3STRwcmlGcTRSUWZHNXRLVGxWbUlPM0hxV1dMU1NmSnhqZmgxRDJsYzhNelVyTDlpY1FxZU1SUndIMnFXMFJVazV3Wll4a045N2NHVjIwWW5vVkdQTFMyRm9zSXFXUE1LWU1CMHVmcjQw?oc=5",
+    "summary": "Contact Form Entries: XSS vulnerability fixed in 1.5.7 SecNews.gr",
+    "source": "GNews: exploits",
+    "published": "2026-11-28T22:55:34+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "3ff55635cbf023de",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Hackers Steal Military Files and 19GB of Government Documents in Southeast Asia - GBHackers News",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5URzAzOGVNd1dDdjRnS1pSNmtqTVoxcGlGVnZhdmpxTEdtQjB2THVydW52SDFmSGhQLWR1bDZVcGJ1S3lLeGZ0Nk8ycGpsNjd1SXZjTlpiZTfSAV5BVV95cUxNUm8zRHBjd1RjeFhuakxHRFVzQ0wtQ09ubGxQaFh2bThsS0dqTzdwNmd2Mkd5Z2RXWG1kNzhxM1kyS2x1UnZ1cWpBcHNjUzZKcVJ3UEl1TC1zaTVsWTd3?oc=5",
+    "summary": "Hackers Steal Military Files and 19GB of Government Documents in Southeast Asia GBHackers News",
+    "source": "GNews: exploits",
+    "published": "2026-11-28T21:48:53+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "56460395c291cda8",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "CISO Daily Briefing – 2026-11-28 - Cloud Security Alliance (CSA)",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNelFLZHlmSFlEZmVKa3Q1d3ZUNkNlUGhncWpNVlNfcVZHb1E0alhKQkxzdmRycndvOWdIYVRoVm1qY1FEV2Vzek1pU3FCUm96UUg5TVJ0RTk4cUVlYkdYTFN0UkhwVjdLMmU4eVJ4bjJVVGd5X01TTmhnQWdkOGg2eWo2UQ?oc=5",
+    "summary": "CISO Daily Briefing – 2026-11-28 Cloud Security Alliance (CSA)",
+    "source": "GNews: exploits",
+    "published": "2026-11-28T19:07:04+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "42a9706e13347007",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
    {
     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog - Security Affairs",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTlp1QzdsVF9LMDItdU5Pc0NhenBkbEF3UjJqdWNzSmZaOFNxUkhCMzhGSk9BSVFESXNiV3R2NFpiblptRENiWF91VkZXOTFOYm9DY0o1cU1hRGNpRV9mZkxhV3pWcHV2ZUczUlFqUVRfdmNiRFE5OWJza0VqNHFTUVl4elpvbWFqX3laNEhoUXEwc1M2QmdvOG1BQ0ltdDkxVHJCcFZQZ1N6cThTaDBhWWRBWmFnOEoybDIwZklaV3U1RFlCVWZEczlabk11RHBFZjJwWDZJd9IB3AFBVV95cUxNdjRRak43cEZmWkJnUThXZ2dXTU9XNlg2SkRxZk5yc21xdDJJMWhmckN1bHNVTFFiSXoycGxnS2hxM1lhSW1yNDhDTUdYU0J4UFBCT1loejBHUlplMmY4QjNZci0yUjNkRXl2dG5lbmlsS0x1ajh4cS12azRzek5kRWg3Yjd5X1FWQWctU2cxaWhXT21VUHNfZ3JXYWUtcXh3dndwQnBlNjNOOTl6ZnpYekNXRnFRTmtzU2VzTFdGaFE2V05xSzJYTVY1N2Y4MmpibkQ1RDZZUS1zV295?oc=5",
@@ -1925,7 +1853,7 @@
     "origin": "feed",
     "hash": "9544482e1f1b722d",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
@@ -1937,42 +1865,30 @@
     "origin": "feed",
     "hash": "b1f4aa6f6425993d",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
+    "age_days": 1.0
+   },
+   {
+    "title": "Plex Media Server Malware and Exploitation: Check and Fix - 2-Spyware",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzI3Y25ycVkxcV9SNjFiU2lDS1Fub2dFRFQyR2NOeFhiTWFSeWRxMGFHdWVMbC1GZjA2Q0xvZnphQVc2QldpQ3Nzb0RHSkxwczEtQmtKTTg0WW9VTFNkV3JNUjl6SDk5ZFRyMS1rRzA1V1ItWlJTM2lUM3JSSU54cm9R?oc=5",
+    "summary": "Plex Media Server Malware and Exploitation: Check and Fix 2-Spyware",
+    "source": "GNews: exploits",
+    "published": "2026-11-28T16:58:36+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "04c20c8f8365eedb",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
     "age_days": 0.0
    },
    {
-    "title": "Cacti 4HTTP2ROOT Zero-Day Enables RCE via Guest Access - Cyber Kendra",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zZGNZZHNsRVYzXy1wV1ZHanhEc05vdFluSnI4R1YtZFp2VGs3VnUzZ1EyNXdudkRXcUVkTHM5V2V1Zm40ZzVNaWlMYk1MTnVFZDNEVzdxX2M2ekNXRGtJX2ZuckdMRC1OemJobE0ySHZ6UU5TSFE3UFJn?oc=5",
-    "summary": "Cacti 4HTTP2ROOT Zero-Day Enables RCE via Guest Access Cyber Kendra",
+    "title": "Laravel bug let a single zero log you into someone else's account - Pasquale Pillitteri",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ0RtWDJQZFVkVGZfZkFoVS01V0xFWnJTdmFIbmtFOUFzVHVud0N4VWJPNng4U3RMYUY1WEJzLXF6Mzc1Qi1MTFEyRXV0SndNVExfZ2tCNGx3bjB3ZGF0a1NVaVN2aWF0MFlkbXgzUVNsVXdRRkRhcjRYQ2taMkd3LUdROFlkWlo3ZXdZY2ZQTmRCcGV3ZkdZ?oc=5",
+    "summary": "Laravel bug let a single zero log you into someone else's account Pasquale Pillitteri",
     "source": "GNews: exploits",
-    "published": "2026-11-28T02:06:44+00:00",
+    "published": "2026-11-28T15:15:23+00:00",
     "category": "exploits",
     "origin": "feed",
-    "hash": "8b70caa272b50647",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Fragnesia CVE-2026-46300, Palo Alto confirms attacks on its firewalls - Pasquale Pillitteri",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FSSlN6NjZrbi1MclpPSk9ZaTZFLWFiUGVLUkJJMURzOU1FZjAzeXdyRk9jbnFDbHN2NjVHQUw3a2ctWUlVVGcxdC1MM1ZxOVRLcnFHbm9EVmRxc3lHajZLdVdqVmFpWHBKNHl1R1dZcmY5OFFpNUhFdl85OXZqSjZ5SktyMUpQMDVXaXlwaHhZN2NDaWxLaDBXZw?oc=5",
-    "summary": "Fragnesia CVE-2026-46300, Palo Alto confirms attacks on its firewalls Pasquale Pillitteri",
-    "source": "GNews: exploits",
-    "published": "2026-11-27T21:13:08+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "68a54c62c6436256",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "WP Rocket CVE-2026-125812 Unauthenticated RCE Under Active Attack: Update to 3.24.2 Now - Rescana",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUdnUmowbmM2T3BqUkJGT3djVzA5R3VBR1NIYVhQTU42SldrUmhkLS03R3RzRU82cjRQTkFyNVpVcF91S0JaaVJfdHpmYmVJTmwyNzR2bUhVb2RLRkRoZWZGMkh3OVdwc3lKT1l6ZHZoV2haQXBXcTFIZ0p6T1p6OGNMZWdrblE0VkM3Mi0yeG9sS1V2Q3NMcGlpOEFmZVNhZWZBVDI5MW9tSVpsZU90RWUwNHI2UQ?oc=5",
-    "summary": "WP Rocket CVE-2026-125812 Unauthenticated RCE Under Active Attack: Update to 3.24.2 Now Rescana",
-    "source": "GNews: exploits",
-    "published": "2026-11-27T17:23:38+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "945f7631cfb4c76a",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
+    "hash": "4af7a4c3d87988f8",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
     "age_days": 0.0
    },
    {
@@ -1985,19 +1901,7 @@
     "origin": "feed",
     "hash": "c8833f35fae5fa13",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Budibase Patches 12 Flaws, Three Rated Critical - Wisevoter",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZklGX0tXWUVNZGF5eW1XMnBsQ1p5YUh6SEU4OXcwOHhUSTRSXzJoZVBEeXFoUnBtMko0QkxhUklRTG1ZcjB1el8ySkVvMWhTdjlSd2Y5MzlxX3NBMGpRQVpCSVYxeGVIWHozVzlsSGNuZ241cHcxRkIya3ZRT0hjWnV3MA?oc=5",
-    "summary": "Budibase Patches 12 Flaws, Three Rated Critical Wisevoter",
-    "source": "GNews: exploits",
-    "published": "2026-11-27T16:20:19+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "edf3c0f9b68fe152",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 2.0
    },
    {
     "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
@@ -2009,7 +1913,7 @@
     "origin": "feed",
     "hash": "db03e9c92ebe5d83",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Air Force Cloud One Breach: Updates Blocked, Migration Paused, Scope Unknown",
@@ -2021,7 +1925,7 @@
     "origin": "feed",
     "hash": "1a30a507928d56d1",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
@@ -2033,19 +1937,7 @@
     "origin": "feed",
     "hash": "92afd7e75902a8b0",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Mitel OpenScape 4000 CVE-2026-137724 and CVE-2026-137721: Unauthenticated Access and Command Injection, Upgrade Now - Rescana",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM1QxWndPeHowVDVhUEhvUl9EQzRFLWlsUGRYRVc3XzhnQXhtMm5fNjlYNDV5YTh6X0tSZTBBelpwUzY1dlVfSU4tb1FIWDFIODdtdUozM1ZmaTZ6eUZzb1k3d2dxanFrVm9na29CNEt5Zk9UZk9SVENXLTliT3JwZjhYNGdqQW00SHByX252a0VRZGRHZEdiRDMxODM3N1FCRjZ4eGhZMHdMbXpNaU5WWG5pT3A3YTJxUVl3cTdKOUlPRkR4QWxFTUMxeGoxemM5WnU3WmlQRUxRZw?oc=5",
-    "summary": "Mitel OpenScape 4000 CVE-2026-137724 and CVE-2026-137721: Unauthenticated Access and Command Injection, Upgrade Now Rescana",
-    "source": "GNews: exploits",
-    "published": "2026-11-27T14:32:04+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "42dc45fa7cc3357d",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 2.0
    },
    {
     "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
@@ -2057,31 +1949,7 @@
     "origin": "feed",
     "hash": "df13f310158a0ccd",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "CVE-2026-132165: Drupal Fail2Install RCE Exploited in the Wild - SOC Prime",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0diMEp5cVl4Q0hXUWx5ZW1sYmNTekVaZHdYa21kaW1oT3pFSWlVTkpNS1EzcTlRazF2cVYzZnRhX2NfMjNsQU9NMFB0ZVEwaHJySF9XTng0X2lsb2R5VEM1QjlFWWlLenplOUxDYlFSLTVONlFQSjFZekZyTWNaeHZVQUpvZXowVFdRZ3hZWTI4QQ?oc=5",
-    "summary": "CVE-2026-132165: Drupal Fail2Install RCE Exploited in the Wild SOC Prime",
-    "source": "GNews: exploits",
-    "published": "2026-11-27T13:52:19+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "3f13a1de5b330167",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Hackers breach Cloud One, the US Air Force cloud platform supporting 171 mission systems - Escudo Digital",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUV9CbDlLWTROd1pWQ1ZOcTdKa3VBWUIwNUpYX2QxMHRrblVjN2x0Z1h2b0VWaEVmZFhCRjV5YkQtTE9WdW1KSWdKSEw0NXhleXlha0NyVWRSM0JLT2tkS3BGMzRIVkpBQ2Y2c3pweDI1bFdlZmpuUm1pY3VkcUN1UUd2WHV0SXJ4TXo0WGp2a3hNTWJZdVRjTFVIWk5acEo0RVlFRFQ2Q25mbXgxVHJNWTlxZG5UbUdVa3czTnlNM1YtcXVCT0ZVeF9pT1RkS3NtSThuU0Jn?oc=5",
-    "summary": "Hackers breach Cloud One, the US Air Force cloud platform supporting 171 mission systems Escudo Digital",
-    "source": "GNews: ransomware",
-    "published": "2026-11-27T13:47:53+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "1464d9fffb7ab153",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 3.0
    },
    {
     "title": "FIFA hacked, cybercriminals claim access to sensitive internal records",
@@ -2093,7 +1961,7 @@
     "origin": "feed",
     "hash": "4d1395fe46b8ea06",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
@@ -2105,19 +1973,19 @@
     "origin": "feed",
     "hash": "c6e82a32f0354178",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "CVE-2026-104286: FortiMail RCE Exploited - SOC Prime",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk8wZHRMTTJxYVBUSi1WaGg2bUw3aUJ0eUt3VXdJc194aDVXdzFHVEhfczZMTy1DMk1BR2ZxeTlFU1puanpfSjl5eWg5akxRXzlFQjNuUVo4a3FURlBzXzlBSmN3VzdxdkxGakRad0VKY19tempRNUt0a213YzUtUVlzWVl6cDdDbHRHS24wRjZZTmh2RWVMU1I4QTg5X0k?oc=5",
     "summary": "CVE-2026-104286: FortiMail RCE Exploited SOC Prime",
-    "source": "GNews: exploits",
+    "source": "GNews: defense",
     "published": "2026-11-27T12:06:22+00:00",
     "category": "exploits",
     "origin": "feed",
     "hash": "1fbb3f9c09ee0cc0",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -2129,31 +1997,7 @@
     "origin": "feed",
     "hash": "e84b0b7f9828c0b3",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Drupal admins, don't close that patch ticket yet - Digg",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tNUhBY05lcDU3NkhiSzJPdzVUUGIxUFhNZXRaQ29HUmlJd1lHZE5Zamt6UEVBZlNjVkV4WHBlTDJncEZ0?oc=5",
-    "summary": "Drupal admins, don't close that patch ticket yet Digg",
-    "source": "GNews: exploits",
-    "published": "2026-11-27T11:19:45+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "44d5e9207bd2506d",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Drupal says attackers are exploiting a second critical installer flaw - MLQ.ai",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMkkwRExHaHBDT3hmX0JmOXpicE5BT01aZXRYYXpHczJ5YWxuRXlsS2JLOWRrTGpGbkNPNmc4aFV2NHkyTTEzMVNEMG1GNE5YQlA4OW1sYUJJTlhMYmhUWWVXeTVTTEljaFpTWGRocUM4Sktkbkxod05CN3lEUU1fTVJxNmhtbml2bVpEMzMzQVFVTEpS?oc=5",
-    "summary": "Drupal says attackers are exploiting a second critical installer flaw MLQ.ai",
-    "source": "GNews: exploits",
-    "published": "2026-11-27T11:04:47+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "b1e159fd9c97539c",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 2.0
    },
    {
     "title": "Drupal warns of new site takeover flaw exploited in attacks",
@@ -2165,7 +2009,7 @@
     "origin": "feed",
     "hash": "9540e4ee793196ff",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
@@ -2177,7 +2021,7 @@
     "origin": "feed",
     "hash": "5610bba272c6dea0",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "In 2027, “the agent did it” stops being an excuse",
@@ -2189,7 +2033,7 @@
     "origin": "feed",
     "hash": "66c41263241e059f",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
@@ -2201,19 +2045,7 @@
     "origin": "feed",
     "hash": "f210b2a1422affad",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "US seizes nearly $17 billion in global war on scam rings",
-    "url": "https://www.helpnetsecurity.com/2026/11/27/doj-scam-crackdown-800-scammers/",
-    "summary": "The US government has gone after more than 800 alleged scammers in what it calls its largest-ever crackdown on scams targeting Americans. The Department of Justice announced that the effort covers more than 400 cases in 85 federal districts, including new charges, guilty verdicts and sentences, and 30 defendants were extradited to the United States. American prosecutors and agents joined police in more than 10 countries to raid scam call centers and compo…",
-    "source": "Help Net Security",
-    "published": "2026-11-27T05:30:28+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "0708c8a69bebfbc7",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "KEV: CVE-2026-120705 — OSGeo GeoServer",
@@ -2229,7 +2061,7 @@
     },
     "hash": "efaa212a74116387",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "KEV: CVE-2026-129243 — OSGeo GeoServer",
@@ -2245,7 +2077,7 @@
     },
     "hash": "2c1a63d2fd45d409",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "KEV: CVE-2026-136716 — Drupal Core",
@@ -2261,18 +2093,6 @@
     },
     "hash": "1003eca77db64c3d",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Drupal Warns of New Critical Flaw Exploited in the Wild",
-    "url": "https://securityaffairs.com/204085/security/drupal-warns-of-new-critical-flaw-exploited-in-the-wild.html",
-    "summary": "Drupal fixes a critical flaw exploited in the wild that could let attackers take over vulnerable websites. Drupal has warned of a new highly critical vulnerability in Drupal Core that attackers are actively exploiting to take over vulnerable websites. Tracked as CVE-2026-136716, the flaw is related to improper handling of unusual or incomplete installation states. [&#8230;]",
-    "source": "Security Affairs",
-    "published": "2026-11-26T19:45:57+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "127ad2b536a14db5",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
     "age_days": 2.0
    },
    {
@@ -2285,258 +2105,46 @@
     "origin": "feed",
     "hash": "9b48a6feeb2417a1",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-    "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
-    "source": "The Hacker News",
-    "published": "2026-11-26T07:02:34+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "f7172f40173b1f00",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and",
-    "source": "The Hacker News",
-    "published": "2026-11-26T06:44:46+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "e9a2624417b79bf6",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-rj59-9f77-mvg5: TastyIgniter permits Path Traversal in Media Upload",
-    "url": "https://github.com/advisories/GHSA-rj59-9f77-mvg5",
-    "summary": "### Summary Arbitrary file write outside `media/uploads/` ### Details It is possible to perform Path Traversal in Media Manager file upload function as admin. ### PoC - login as admin - upload a image but in the request, change the path from `/` to `/../../`. Request ```http POST /admin/media_manager HTTP/1.1 Host: localhost:8888 Content-Length: 302 sec-ch-ua-platform: \"Linux\" X-CSRF-TOKEN: 2vv3ZKpvfj2SkbbJzqmf8G053mNXqPLktxqd5eMx Cache-Control: no-cache…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T22:54:30+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "high",
-     "cve": "CVE-2026-69181"
-    },
-    "hash": "4298684602b17c10",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-7wwv-x6mc-pxqx: TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager",
-    "url": "https://github.com/advisories/GHSA-7wwv-x6mc-pxqx",
-    "summary": "### Summary Media manager accepts `.htaccess` file which can be used to perform RCE. ### Details The file upload functionality from media manager somehow accepts `.htaccess` file. This file could be used to allow any extension to run PHP command. By doing so, it is possible to perform RCE. ### PoC - Login as Admin - Create a `.htaccess` file with the following code. ``` SetHandler application/x-httpd-php ``` - Upload the `.htaccess` file via the Media Man…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T22:24:36+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "critical",
-     "cve": "CVE-2026-69179"
-    },
-    "hash": "43db3709f91827d3",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-743w-g9pf-8p94: TastyIgniter mail template editor allows remote code execution via server-side template injection",
-    "url": "https://github.com/advisories/GHSA-743w-g9pf-8p94",
-    "summary": "### Summary **Where:** `POST /admin/mail_templates/edit/{id}` → body field **Who can trigger:** Any admin user with `Admin.MailTemplates` permission **Impact:** Arbitrary PHP execution on the server — full RCE ### Details The Mail templates is vulnerable to SSTI and did not perform an validation and sanitization. ### PoC - login as admin - create new mail template with following command ``` @php echo shell_exec('echo \"RCE Executed\";id'); @endphp ``` - sav…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T22:24:13+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "critical",
-     "cve": "CVE-2026-69178"
-    },
-    "hash": "94142a8a450c48ef",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "CVE-2026-123890 | VMware vCenter Directory Service Authentication Bypass Vulnerability",
-    "url": "https://horizon3.ai/attack-research/vulnerabilities/cve-2026-123890/",
-    "summary": "CVE-2026-123890 is a critical VMware vCenter authentication bypass that lets an attacker with network access and no credentials obtain administrator access. It has been exploited in the wild.",
-    "source": "Horizon3",
-    "published": "2026-11-25T22:09:46+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "9b51b4ee40dd47ec",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-mqg7-fw3f-mhp7: TastyIgniter allows stored XSS via file upload",
-    "url": "https://github.com/advisories/GHSA-mqg7-fw3f-mhp7",
-    "summary": "### Summary Stored XSS via uploading SVG files ### Details It is possible to upload SVG files that contains XSS. ### PoC - login as admin - create the following SVG file ``` alert(1); ``` - upload the SVG file in media manager ``` POST /admin/media_manager HTTP/1.1 Host: localhost:8888 Content-Length: 514 sec-ch-ua-platform: \"Linux\" X-CSRF-TOKEN: 2vv3ZKpvfj2SkbbJzqmf8G053mNXqPLktxqd5eMx Cache-Control: no-cache Accept-Language: en-US,en;q=0.9 sec-ch-ua: \"N…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T21:52:15+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "medium",
-     "cve": "CVE-2026-69177"
-    },
-    "hash": "b3cb4b029c868c86",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-vw2v-g4x7-xcqg: fulgur allows Unbounded string-set value accumulation causes memory/CPU exhaustion (denial of service)",
-    "url": "https://github.com/advisories/GHSA-vw2v-g4x7-xcqg",
-    "summary": "`fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.4.4 up to (but not including) the patched release, the CSS `string-set` named-string values resolved from a document were accumulated per element with no memory budget, letting a small crafted document amplify into large retained memory (and the CPU to copy it) — a denial of service. A `string-set` value is attacker-control…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T19:46:45+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "high",
-     "cve": "CVE-2026-68539"
-    },
-    "hash": "3a9e873c2b391e2c",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-7fgc-3h6c-698r: livewire-powergrid: SQL injection via sortDirection in naturalSort queries",
-    "url": "https://github.com/advisories/GHSA-7fgc-3h6c-698r",
-    "summary": "## [Description] The public Livewire property `sortDirection` is interpolated **verbatim** into a raw SQL `ORDER BY` clause and is not restricted to `asc`/`desc`, allowing arbitrary SQL injection through `POST /livewire/update`. **Data flow** - **Source** — `src/Concerns/Sorting.php`: `public string $sortDirection;` is a Livewire-bound property with no whitelist/validation (it is only assigned and flipped by `reverseSort()`), so it is fully attacker-contr…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T19:44:57+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "high",
-     "cve": "CVE-2026-65971"
-    },
-    "hash": "52001283caa833b3",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-h746-qpxh-ph7g: laradocs Command injection via unescaped Node.js binary path in KaTeX SSR",
-    "url": "https://github.com/advisories/GHSA-h746-qpxh-ph7g",
-    "summary": "### Summary Local command injection (CWE-78) in server-side KaTeX rendering via an unescaped Node.js binary path in a `proc_open()` command string. ### Affected versions >= 0.4.0, = 1.0.0 (fixed in commit `100cb1e`) ### Impact When rendering KaTeX math **server-side**, Laradocs invoked Node via `proc_open()` with a command string in which the Node binary argument was not passed through `escapeshellarg()`. `MarkdownPipelineFactory` constructs `KatexExtensi…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T19:41:53+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "medium",
-     "cve": "CVE-2026-65973"
-    },
-    "hash": "e1810f2026f6442f",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "GHSA GHSA-crj3-q72p-ggqm: @waline/client vulnerable to stored XSS through unsanitized comment edit previews",
-    "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm",
-    "summary": "### Summary `@waline/client` renders the comment editor's live preview with `marked` and no sanitizer (`utils/markdown.ts`), and the preview is injected with `v-html`. When a comment is edited, the editor is seeded with the comment's raw, un-sanitized body (`orig`). Only administrators and the comment owner can edit. So an administrator who clicks Edit on an attacker's comment renders that attacker's raw HTML in their own session: an unauthenticated comme…",
-    "source": "GitHub Advisories",
-    "published": "2026-11-25T15:26:23+00:00",
-    "category": "exploits",
-    "origin": "api",
-    "extra": {
-     "severity": "critical",
-     "cve": "CVE-2026-64670"
-    },
-    "hash": "9dc033f67780f559",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-    "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
-    "source": "The Hacker News",
-    "published": "2026-11-25T12:48:54+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "2cfd50751b51ae71",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
-    "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
-    "summary": "Overview On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903 , a critical authentication bypass in the VMware Directory Service component of vCenter. Broadcom assigned it a CVSSv3.1 score of 9.8 Critical . An attacker who can reach an affected vCenter’s VMware Directory Service (vmdir) over the network can gain access without authenticating. Broadcom's supplement…",
-    "source": "Rapid7",
-    "published": "2026-11-25T12:19:20+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "7e2182cd1dc39d06",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability CVE-2025-41450 Danfoss AK-SM 800A Series Improper Authentication Vulnerability CVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session S…",
-    "source": "CISA Advisories",
-    "published": "2026-11-25T12:00:00+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "0bce7f9968a5f452",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
-    "source": "The Hacker News",
-    "published": "2026-11-25T11:23:26+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "6abc694597ccd413",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "The Great Escape: Tradecraft insights from an agentic swarm",
-    "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
-    "summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.",
-    "source": "Cisco Talos",
-    "published": "2026-11-25T11:00:00+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "2c2b0cd27c1a8ff8",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Securing Grandma's groceries with Pierre Cadieux",
-    "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
-    "summary": "Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the curiosity that eventually led him to security.",
-    "source": "Cisco Talos",
-    "published": "2026-11-25T11:00:00+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "f9ef80ed187bb578",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-    "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request. Checks",
-    "source": "The Hacker News",
-    "published": "2026-11-25T09:06:59+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "371c8dfa288c4d3b",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    }
   ],
   "redteam": [
+   {
+    "title": "Google Threat Group Says AI Can Weaponize Patched Bugs Within Hours - www.tokenpost.com",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14V1F1SWdnLXIwMkRSYXhhVFFueEUyUWFqa09qYVZodTJzdms1cmdDaXFFWnlyeUE3ZmdzVlV2SVQ3R2IxZGh4MkFQcGJZR1FCdlpCRkxrTkRzbFE?oc=5",
+    "summary": "Google Threat Group Says AI Can Weaponize Patched Bugs Within Hours www.tokenpost.com",
+    "source": "GNews: exploits",
+    "published": "2026-11-29T18:10:25+00:00",
+    "category": "redteam",
+    "origin": "feed",
+    "hash": "f70004d3a136a4c1",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Symmetries Could Cut Costs For Loading Data Into Quantum Computers - Quantum Zeitgeist",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY3JzSE54QlJVMmtoMGlPRGlfYWdoU25UcHZKdzJvZDFFVjNHbDN3SWNUQW9VU2QzVXBzUFVzbVJTOWhGellVbUZURXpZQXF1RzllcTFlWGVwVkNfOTRLbXdZSVZzN2IxdzdCc3ZIclNQMFNiNTdvSk5Ta24zczhoYVJIZGVVbUJmUWJ1RjF3?oc=5",
+    "summary": "Symmetries Could Cut Costs For Loading Data Into Quantum Computers Quantum Zeitgeist",
+    "source": "GNews: redteam",
+    "published": "2026-11-29T10:05:33+00:00",
+    "category": "redteam",
+    "origin": "feed",
+    "hash": "3af56c1fee33d6ec",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "UNSW Sydney with Fire and Rescue NSW unveil world-first ‘megafire’ simulation technology - Clarence Valley Independent",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTG01cXlkaFV1LUhscEpDZ1ZhU1VZRWlfemhXX2ZUc3BmX2p0Y0hmWmdDaGFqY3lLd3BFMWRiV2FjaE5DLTItSVJfQThaT1FwdklnWEdOU0VTX1dVc0tYWjFaMXg2aHc4TExrdVlIMlI4NF90UkJaYmFDRFF1ZUJ5MFh4Rmp4elI0Y3JQZnJUemFTNWV3ejhGLXoxRWJSTndrMnhZOHp4Zk5nZENkWGc?oc=5",
+    "summary": "UNSW Sydney with Fire and Rescue NSW unveil world-first ‘megafire’ simulation technology Clarence Valley Independent",
+    "source": "GNews: redteam",
+    "published": "2026-11-29T07:00:00+00:00",
+    "category": "redteam",
+    "origin": "feed",
+    "hash": "033326f6b621fc18",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
    {
     "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -2547,42 +2155,6 @@
     "origin": "feed",
     "hash": "bc653fda6dcf29bb",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "This VPN is the best choice to stop you from falling for scam websites this Black Friday – it blocked over 98% of phishing URLs - TechRadar",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3ppWnpSMEo3VUhrZU43T1Jvam9jb2czdlFla010dV9weE96RzhlcV9EM1ZfOHlxQURqLTlNdC02bjJnRndLOVJmazhkQmdmMk1WOTBJd2xCemh6cktSdWZCUWwyN1RmaHpVT0JNMi1qbm5TODRlTlpXVWtELWtrb2JxM05LQVNHSEVrWUZzMlJQUFMtTnZodVRLVEZ5U2hoVWxWckU3RQ?oc=5",
-    "summary": "This VPN is the best choice to stop you from falling for scam websites this Black Friday – it blocked over 98% of phishing URLs TechRadar",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T23:00:00+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "73aa61fba1b9d4ad",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Black Friday is your opportunity to protect yourself from black ops with cyber protection - New York Post",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWRUQXVYUWZWaGVWMXlnSUtWSHlYcTdsbHlocmItR1JGVTBsTU4wWFNxN0ZSODdERGtvM1Jhb2JPRWRxWGhKQVhIUkRPU3FmNnpncWxvWHhIT3l4NFptbUIzTUZ5UFlrellLWTAwR0RvU3ZQdVNPWldQODU3bUVBZWRBazROWUNmY1BvalVtaHRXd2w3OFVFbzVvNGtsQ3lkcEUwenN6SQ?oc=5",
-    "summary": "Black Friday is your opportunity to protect yourself from black ops with cyber protection New York Post",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T20:04:00+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "7926f268483bd009",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Hackers post alleged GoDaddy data leak, including hours of internal meeting videos - Cybernews",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96bl9rc3lJdjgxU0pjWG9nTVpqdHVrUVVaS3AzeWpEcld4d1RPUVY4c3pkSTVVbjBaVkh0TzJ1Y3R3d2pTNloxNzR3SzF5Y05ZVG84VHMycy1Vd3pqZ2ptQ0ZaQlNqQUx5YlUwNk9HaXJVT2xYemJieF93?oc=5",
-    "summary": "Hackers post alleged GoDaddy data leak, including hours of internal meeting videos Cybernews",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T16:36:28+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "d12026dacabacaa0",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
     "age_days": 1.0
    },
    {
@@ -2595,19 +2167,7 @@
     "origin": "feed",
     "hash": "0c348e38d11f8077",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "NordVPN's next-gen antivirus blocks 92% of phishing websites across 2026 - StreetInsider",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVjQtX0d6SjRaZzd5b0xvcEdRazRLYTVLMTl0Mm8zOFY4eHlabF91eWlhV1F4VHFIbkpYd1lPWWZXSERtYVdaT2ROckNPYUJMTFkwdHRzY1ZoZmpLdVFRQjNZU0ZFaE9teWFwTDQyYkhhTWV3Z0NOcmpVYUh0TVhoSjdqYjZaYXlTU1Y4LVFFU2NVQ2tmc2NZNEF6bXF0WGVXMmNLdWhib3NvT3gxNXA4aWVDNmh2b0VzS2NZVF9majZQNHhIaUxNLWhWQW4?oc=5",
-    "summary": "NordVPN's next-gen antivirus blocks 92% of phishing websites across 2026 StreetInsider",
-    "source": "GNews: darkweb",
-    "published": "2026-11-27T14:56:20+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "6b11057b70ddd140",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
@@ -2619,7 +2179,7 @@
     "origin": "feed",
     "hash": "eb898b5b750cc3b7",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
@@ -2631,18 +2191,6 @@
     "origin": "feed",
     "hash": "cee561670308fc33",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "AI raises new questions about what penetration testing proves",
-    "url": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/",
-    "summary": "AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST. The study, AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance, draws on responses from 26 providers and insights from two industry roundtables involving cybersecurity professionals and institutional stakeholders, with a focus o…",
-    "source": "Help Net Security",
-    "published": "2026-11-27T05:00:32+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "3ab0f4e75790bf59",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
     "age_days": 2.0
    },
    {
@@ -2655,31 +2203,7 @@
     "origin": "feed",
     "hash": "e6ab47b14f6cc117",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Preinstalled Keenadu malware turns up on 220,000+ Android devices",
-    "url": "https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/",
-    "summary": "A new Android phone can come out of the box with malware already in its firmware, and the number of such devices detected each month has grown more than 2.5 times over the past year, according to Kaspersky. Keenadu, one of the two families behind most of these infections, landed on more than 220,000 devices in the first ten months of 2026. Together with the older Triada family, it turned up on 88% of devices &#8230; More &#8594; The post Preinstalled Keen…",
-    "source": "Help Net Security",
-    "published": "2026-11-26T12:57:58+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "e0cbf8512cea25ae",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "New Method Certifies Qubit Measurements Without Random Number Inputs - Quantum Zeitgeist",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXZhR2ZxNmlPRTVoMmFHZE9oSmxFQWtBLUhPaklEemZaaFJHamV6MnZZMk1IS0g3RkRSbEFjM2U0WjdHZnBienJPLThaNURBUTdLckFFVHNPdWJDS3JfMEp0TVJ4T1lEY3lBX0RHMXFlcHdPYk44NFAzWUtHLXkwYjNKUWRHME0?oc=5",
-    "summary": "New Method Certifies Qubit Measurements Without Random Number Inputs Quantum Zeitgeist",
-    "source": "GNews: redteam",
-    "published": "2026-11-26T12:04:37+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "40df863a2e236fc5",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    },
    {
     "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
@@ -2691,91 +2215,7 @@
     "origin": "feed",
     "hash": "70aec3652919226c",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "1Password Hacked: Customer Names and Emails Copied, Vaults Untouched",
-    "url": "https://securityaffairs.com/204031/cyber-crime/1password-hacked-customer-names-and-emails-copied-vaults-untouched.html",
-    "summary": "1Password says an attacker stole customer names and emails through an employee&#8217;s GitHub account, but vaults and passwords remained safe. 1Password has disclosed that an attacker got into some of its backend systems. The company posted its update on November 25 and says customer vaults weren&#8217;t affected. It also says some customer account data was [&#8230;]",
-    "source": "Security Affairs",
-    "published": "2026-11-26T09:42:47+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "a7a4bd278722a8fc",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "What Two Million Canary Prompts Reveal About AI Supply Chain Security",
-    "url": "https://blog.qualys.com/product-tech/2026/11/25/ai-prompt-leaks-dragos-canary-study-ai-supply-chain",
-    "summary": "Executive Summary To evaluate the security of the AI supply chain, Dragos seeded approximately two million AI prompts with canary URLs and credentials. The investigation revealed that prompt data was stolen from at least three AI hosting providers and from the system of a Chinese AI lab, which accessed secret URLs from prompts marked for [&#8230;]",
-    "source": "Qualys",
-    "published": "2026-11-26T05:33:42+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "564cc6d2ba71501e",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-    "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-    "summary": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher Kush Pandya said in a technical write-up. \"In the versions we analyzed, building or running a",
-    "source": "The Hacker News",
-    "published": "2026-11-26T03:48:52+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "d34ffa589b10cd52",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "The Architecture of Self-Defending Systems",
-    "url": "https://horizon3.ai/intelligence/blogs/architecture-of-self-defending-systemsm/",
-    "summary": "Self-defending systems sense, decide, and act close to the workload instead of waiting for a ticket. See the five pieces they require and how proven attack paths can drive safe, reversible action.",
-    "source": "Horizon3",
-    "published": "2026-11-25T22:30:21+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "454c1b8e25072c46",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "AI Is Exposing Problems Security Has Lived With for Years",
-    "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-    "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-    "source": "Dark Reading",
-    "published": "2026-11-25T14:06:06+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "9fb929cafe755290",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-    "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-    "source": "Dark Reading",
-    "published": "2026-11-25T14:00:00+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "3bc3c165fd294f97",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-    "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-    "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
-    "source": "The Hacker News",
-    "published": "2026-11-25T11:51:48+00:00",
-    "category": "redteam",
-    "origin": "feed",
-    "hash": "e38bcc5a453b58ab",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    }
   ],
   "actors": [
@@ -2789,7 +2229,7 @@
     "origin": "feed",
     "hash": "1c345b57e5ba89a8",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
@@ -2801,7 +2241,7 @@
     "origin": "feed",
     "hash": "858810c1f90f1507",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign - The Hacker News",
@@ -2813,7 +2253,7 @@
     "origin": "feed",
     "hash": "3f127abafdaf36d1",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Japan’s education ministry discloses breach of government procurement system",
@@ -2825,7 +2265,19 @@
     "origin": "feed",
     "hash": "cdd2a7b7f5a6df1c",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
+   },
+   {
+    "title": "CrowdStrike Ties ARTEX AI Agent to Korea Bank Hack [2026] - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wRzU3dG1yUXlPRFBKdmg3SnVtcVNmeVVKNWdZNTR0Y1pZZHJMdV8wZ1kzR0lOU0NUdTJ2SExRZ2RLOHcxbkV6bkVVWXdRTEdMaDhrSTRMY3pHMXVLU0VxaHdEYi1NNnN1cnVlek9kMzlRUUFkTldoNw?oc=5",
+    "summary": "CrowdStrike Ties ARTEX AI Agent to Korea Bank Hack [2026] shattered.io",
+    "source": "GNews: actors",
+    "published": "2026-11-27T13:08:22+00:00",
+    "category": "actors",
+    "origin": "feed",
+    "hash": "1c336fc9ee32cd99",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
    },
    {
     "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
@@ -2837,7 +2289,7 @@
     "origin": "feed",
     "hash": "8f985d4ae2e6beb7",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "British government takes services offline following ‘cyber incident’",
@@ -2849,82 +2301,70 @@
     "origin": "feed",
     "hash": "70ac7ed837d4486b",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence - SOCRadar",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fNzFMMmcyTmM0aTZpVVhlN2owMUFreFI0MjhXT3JZZUlURUd1bnZUaWgtRjZaT3lacGdsdFRNblZoR0h3SThfQ0s4TWZnSHdpZUVUNjVXOUJaQTFEQ1g3SUZ6OWc5V20wdWxWbHpWNFZDb3hnbFhEeVJRMA?oc=5",
-    "summary": "RedOps: WeaveLotus Targets Southeast Asian Governments for South China Sea Intelligence SOCRadar",
-    "source": "GNews: actors",
-    "published": "2026-11-26T13:00:00+00:00",
-    "category": "actors",
-    "origin": "feed",
-    "hash": "e4ec49c6a6a08daa",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-    "summary": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
-    "source": "Dark Reading",
-    "published": "2026-11-26T08:00:00+00:00",
-    "category": "actors",
-    "origin": "feed",
-    "hash": "950709836c2fb551",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "UK’s long-awaited National Cyber Action Plan delayed until December",
-    "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-    "summary": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.",
-    "source": "The Record",
-    "published": "2026-11-26T00:00:00+00:00",
-    "category": "actors",
-    "origin": "feed",
-    "hash": "2dd9fdd5331c8833",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
-    "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-    "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
-    "source": "Cisco Talos",
-    "published": "2026-11-25T19:00:00+00:00",
-    "category": "actors",
-    "origin": "feed",
-    "hash": "145fdab366db069a",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-    "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-    "summary": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
-    "source": "Dark Reading",
-    "published": "2026-11-25T15:48:04+00:00",
-    "category": "actors",
-    "origin": "feed",
-    "hash": "2efcedfdce152b5c",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "How to protect against preinstalled Android malware",
-    "url": "https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/",
-    "summary": "We look at Trojans in the firmware of Android devices, share some statistics, and discuss the risks to corporate users and ways to counter the threat with Kaspersky Next.",
-    "source": "Kaspersky Securelist",
-    "published": "2026-11-25T09:00:35+00:00",
-    "category": "actors",
-    "origin": "feed",
-    "hash": "03bcf723fd27ee24",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
     "age_days": 2.0
    }
   ],
   "defense": [
+   {
+    "title": "Building a SOC team that stays means giving analysts a career path",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
+    "summary": "In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management. Davidson describes three stages. First, in traditional SOCs, give people a career path with routes into threat hunting, detection engineering, DFIR, and consulting. CyberProof sees attrition of 8% to…",
+    "source": "Help Net Security",
+    "published": "2026-11-30T05:30:22+00:00",
+    "category": "defense",
+    "origin": "feed",
+    "hash": "025e1039d3320258",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support - Cleveland Clinic",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN19HaE1TZ09DcFlUVDV2eHFiWU92b1MwWHRteEVGc3dRNFlQcFVzUVcwUUVoUDlObTkwY0RiNmpXbV9HNVdGSXE2M19qR2NackV5VElXdHBROWFJZGlNQWx6M0Q3d0ZNcVhTT2lxelFWX0tySjBqOVRGUVJaMml6bUM4QWk3LUotcUVjS0ZrSGVLRGR4a3c?oc=5",
+    "summary": "3 Ways AI Promises to Redefine Neuroendovascular Workflow and Decision Support Cleveland Clinic",
+    "source": "GNews: defense",
+    "published": "2026-11-30T05:06:53+00:00",
+    "category": "defense",
+    "origin": "feed",
+    "hash": "edb47f01679703c0",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Canon Brings Endpoint Detection And Response To Office Printers In Oceania - SMBtech",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOam93QkpxLVZKbVM0eUY3Q2JxZ2V1Zl9VbDY1TUlqVWw3b25tVlpFTlZNRHppbTZSWHhQTm1EcEI5Z3F1QnlIcnI5SmRIdllEdmh5LVlOM1RPNFNRZzdNV0ZwdXVsWWlmWm5zSUtrUHZQZUN3VkRPNGJLSUg1M0VoUnYzNXBXbm9PaTdhb1FVaWpnVnlma0JnaS1fWFQxQ0lt?oc=5",
+    "summary": "Canon Brings Endpoint Detection And Response To Office Printers In Oceania SMBtech",
+    "source": "GNews: defense",
+    "published": "2026-11-30T03:08:53+00:00",
+    "category": "defense",
+    "origin": "feed",
+    "hash": "b78e284cecea49ec",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Review Finds Artificial Intelligence Surpasses Ninety Percent Accuracy in Microstructure Analysis - Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlRGdDZkRlVPSDA2U3U4YXBIREJwVmt1RENqNTNQYnFTV2JsdmExclBIdW1yY0xCekZvYURRd21KMi1KRlFFUzhrN1pnYkQxclBWUVpNTkhJZXJDMDQ2U3dQRkg4dElwc2hieXRMY1RqaEhfcjQtaTJsY3JXbUpibWR5Qi1aVmszaHNiekk1R3NabWJDNG1wdlNwOFlTWTFUR2ZnZ2hmX3dWZTNFX1JNdDJZSXp4eVRmWElHaDVsOA?oc=5",
+    "summary": "Review Finds Artificial Intelligence Surpasses Ninety Percent Accuracy in Microstructure Analysis Bioengineer.org",
+    "source": "GNews: defense",
+    "published": "2026-11-29T18:17:56+00:00",
+    "category": "defense",
+    "origin": "feed",
+    "hash": "8d3d8ba7eda27846",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Silesian University of Technology | Seminar: Mariusz Frąckiewicz - Politechnika Śląska",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJa1AySEZSRW1KU3JES3dSNjc5SEtQN1lwd05wMG5CUDhRaFQxcjNtOHltNFFZa3dvZUdCT2ZtQUxlWFk3VUxJT1F2bUo1S1ZhaTlWNTdKLXd4eFFsRDlqR20yMDY1bWs1enMyRjNYdDRDemE1X1lGb0wydmZIS0E?oc=5",
+    "summary": "Silesian University of Technology | Seminar: Mariusz Frąckiewicz Politechnika Śląska",
+    "source": "GNews: defense",
+    "published": "2026-11-29T13:14:06+00:00",
+    "category": "defense",
+    "origin": "feed",
+    "hash": "31c02cde3d5a80f5",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
    {
     "title": "Cisco Expressway CVSS 9.8 Flaw Added to CISA KEV - shattered.io",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHZrSGxMcEJ1VjhLRk5QdDI1d3ZqUWdvMUkxQ29iSGhQZC1OQzB6dUNnVzJuX3pmR3BYYjdkQk5OUzJzVUV0TGZYQWFPbVdFYVpkRHRQTVlkMWFpMVlyWVo1cTRFQ0JJTmRCQVBsNTYySnBMZGFKakVxQWhZaGZ5VW1mVXFLTlhDd1E?oc=5",
@@ -2935,7 +2375,7 @@
     "origin": "feed",
     "hash": "4548cc00fa1daf92",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Signal Overlay Design and Detection for Satellite Communication Channels - ESA",
@@ -2947,19 +2387,7 @@
     "origin": "feed",
     "hash": "3310ceb6097e5758",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Autonomous AI Agents Breach Four of Five Swiss Targets Including Critical Infrastructure—Are Your Defenses Built for Machine Speed? + Video - Howl.Link",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBrVzZLV3lVLVIzVGs0NzlhZnVfUmNrSWJwTklpaEFYWEZkZ0t1Q3lZVDJ2bS1rRzhuRmR3?oc=5",
-    "summary": "Autonomous AI Agents Breach Four of Five Swiss Targets Including Critical Infrastructure—Are Your Defenses Built for Machine Speed? + Video Howl.Link",
-    "source": "GNews: defense",
-    "published": "2026-11-29T01:09:04+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "e08d0187c6cb0150",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Wearable Sensors for Cattle Reproduction Face Severe Practical On-Farm Engineering Bottlenecks - Bioengineer.org",
@@ -2971,7 +2399,7 @@
     "origin": "feed",
     "hash": "af6b3cb46fc64288",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Photonic Crystal Hybrid Enhances Fluorescence Detection for Smartphone Sensors - Bioengineer.org",
@@ -2983,7 +2411,7 @@
     "origin": "feed",
     "hash": "f28f466fa8498620",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Decade Review Synthesizes Sentiment Analysis Progress and Persistent Open Technical Challenges - Bioengineer.org",
@@ -2995,7 +2423,7 @@
     "origin": "feed",
     "hash": "e4ecef5acb93ec74",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Helping AI Text Detectors Keep up With Changing Conditions - The Good Men Project",
@@ -3007,19 +2435,7 @@
     "origin": "feed",
     "hash": "453a41332acadc7e",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Radiomics Enhances Detection of Bone Tumors, Study Shows - Udaipur Kiran",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3EwU3EyUlRGNVFQZjY2dTd6bFF3STNfeHFQSktOQkJZRUNJRHplNUNIT1RkRXdXS1VYYl9ZOTZIcDVCbXlXb2dDUHdORWVjZGREZXVWTTlrRVpjYVF0bWZQMFBzSnJ3VFBCWC1QSGgzZVJzOC1KRFdRMnlpM3RfaWJUbk5CWW90?oc=5",
-    "summary": "Radiomics Enhances Detection of Bone Tumors, Study Shows Udaipur Kiran",
-    "source": "GNews: defense",
-    "published": "2026-11-28T00:28:08+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "dbb0c898c2787b06",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Onboard Locomotive Sensors Accurately Detect and Gauge Rail Damage During Freight Operations - Bioengineer.org",
@@ -3031,7 +2447,7 @@
     "origin": "feed",
     "hash": "2f57fc101208eca4",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Object detection in videos using hybrid deep gaussian mixture ensembles - Nature",
@@ -3043,7 +2459,7 @@
     "origin": "feed",
     "hash": "b595f0fa4ee8006f",
     "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
+    "age_days": 1.0
    },
    {
     "title": "Off-Target Detection Assay Kits Market Forecast to 2035, Driven by CRISPR Gene Therapy Safety Profiling - IndexBox",
@@ -3055,19 +2471,19 @@
     "origin": "feed",
     "hash": "61f91ee6f4120f0d",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
-    "title": "Malicious NuGet Packages Target .NET Developers - SOC Prime",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQenZzZk9fYWNuc1VTWUlMc0hjMWVISnBNRFUwZE5KX1dmeVlpaEx1VkJzVU5lanhYN3hKUUxyRWZYQXNzUmFLeVBnNVItUlhVRm1PX3FWWXFDenBuWDktUldZd1RYR0FtZDExVF9HS1JkZ3Nsb0FKZTVHWGxFcXZpNF91bHRmVTZZU2dya1E3V0FlNUNYeklFc19XQ01XT0NmRVFvYWdnNlE?oc=5",
-    "summary": "Malicious NuGet Packages Target .NET Developers SOC Prime",
+    "title": "AI-Driven Threats Are Changing Banking Cybersecurity Investment - Nasscom",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1VOaUpTUzFFM3BCckczR3M2M0xRQU5HWDlWdmxfNXM2MzVtV1BMQVBJeUlzRzg0NVduZGpWMUYxaGk1VGJjajJ4bUZuamctMkI1QWhVWXQ0Tms1SG9ITEZtV2ptYVJmQ2ktbmZVVjdXZkRWTzRHcFN4bGUxTXJKcC14VVBfR0hNbjNUTERscDVtWFFQY3I0UUhXTWR1TUFGMUczMWhqOFRSNUstRldnRHo3U3U5eTMwampXXzlxV2FIRmpLMlE?oc=5",
+    "summary": "AI-Driven Threats Are Changing Banking Cybersecurity Investment Nasscom",
     "source": "GNews: defense",
-    "published": "2026-11-27T12:46:02+00:00",
+    "published": "2026-11-27T11:06:54+00:00",
     "category": "defense",
     "origin": "feed",
-    "hash": "8b64509756b77782",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "hash": "f0cf40abfc188557",
+    "first_seen": "2026-11-11T08:56:35.269388+00:00",
+    "age_days": 19.0
    },
    {
     "title": "Engineering Reliable Telematics from Smartphone Sensors - infoq.com",
@@ -3079,176 +2495,56 @@
     "origin": "feed",
     "hash": "6426b229e80869e1",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "OXLoader Malware Uses DLL Hijacking to Deliver Payloads - SOC Prime",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTdhNDNCQnJMUEJnUERleElZQTI3TTllN21pZXdDY0NDcTZHV3FyajBKNzJSdV8wQWRHVlVtR29sbjI0UHVMRFRQMXB1N3MwWEFaYl9EbmVDbHpISjhEaU5BczdxSm5SUV9udzl3VXV1S2p3aWVUcFVtZkpyWDAxUWRBSm5ud2dHSVVBdmZXaUFzYlBESHhYV0pPOW1EdFE5dFlv?oc=5",
-    "summary": "OXLoader Malware Uses DLL Hijacking to Deliver Payloads SOC Prime",
-    "source": "GNews: defense",
-    "published": "2026-11-27T08:30:06+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "46d2ec709c7e82fc",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Vinci RAT Abuses Microsoft Store for Malware Delivery - SOC Prime",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG9fd1lxaG1WWWRuU0hYLWhDOGVMRURTaGRkZjZQU0g0LXN4OVBlZGR3THpVX1BOLTQxM0JqTHY3SldCcGpkcnBCQ2FZV2o1QVN3ZDZ4ZFVrXzBOOEZ2ZUJMVVM4U01KQW9VVlAtcGlFUWs2cDAyYXE1ZEcxQ0F5QQ?oc=5",
-    "summary": "Vinci RAT Abuses Microsoft Store for Malware Delivery SOC Prime",
-    "source": "GNews: defense",
-    "published": "2026-11-27T08:20:21+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "d3227a0193f9d62f",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "I Built an AI Agent Skill That Writes Better YARA-L Detection Rules - HackerNoon",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUhkem1ReFRzazhmMWdlV3E4cUp6Y3JyTnJOMU5HNWRFTHlxNnRnTVozU1ZzNTZFdGIxS3J0anA3aW1BZXVFWHpEckpVbE9kQU03eUlMMEduQnBUQ3R4R0tLSHY4NFpfZWR2cTllT241TjNnbElWdWJrcUxjU1RHeklTUGJya1ZXZWF0b1hHMUhkb2Vj?oc=5",
-    "summary": "I Built an AI Agent Skill That Writes Better YARA-L Detection Rules HackerNoon",
-    "source": "GNews: defense",
-    "published": "2026-11-27T04:21:55+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "8e63cbbb5c686e57",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Ghana urged to strengthen enforcement of cryptocurrency transaction rules - CediRates",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdW1UTFFrNGpkMXgyUzNpcWdjS01UbUVYdll1dXFWbFVLNm02NHYtMDJ4TlkxcjhZcEd4RGMwdW9EdU96U1ZzeTVoMFh5Yzk1U3BtU1ZaRjRVRjNRRnJZNVplbERSYmVhNFJwaWNYTFZ1UXR1SFlsTVlBRTJ2aDBqSTlYek1oNHNHdUlWby1JdmhTdjBtekxpUHk3QWxqbHk1RzROcFZDUkdCQno0dFNwLWJVdFg?oc=5",
-    "summary": "Ghana urged to strengthen enforcement of cryptocurrency transaction rules CediRates",
-    "source": "GNews: defense",
-    "published": "2026-11-26T22:49:43+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "90e4c23e5b68e4dd",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "UH Mānoa Student Wins Electrical Engineering Award - Wisevoter",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVndtd1RFNHo5czNRZl9MUXZtQ3BDZkF6Z0ZnWGVSNG1naWFPLV9hLWRpcklPR1J3VDJ5cmxnQTdlLVlOUnV0SlJJWHg1Nmt0ZGh3VGZoZHkwRDI2Z2RSYXVwcC1QVWhmc2RNcm5FSnZ0WUJCUTdVaEJudmwxQ18wQkxHT3UxZTZXeGJXc25KaVlnd1pLZlU5QjBvYUhVX2FfOFlBRjlsaw?oc=5",
-    "summary": "UH Mānoa Student Wins Electrical Engineering Award Wisevoter",
-    "source": "GNews: defense",
-    "published": "2026-11-26T20:32:39+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "339ec3a03e5fd4c4",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "Lightweight Edge Architecture Accelerates Wideband Radio Frequency Signal Detection on Raspberry Pi - Bioengineer.org",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZE9NaFp3c2hQelpidUNEb19jbmQ5YlFpdV9qZzJLdHlGVXBFaDd2Y0ZMZ2YzUjAtcFhaVzM4QnkxOFhhSWR0SG9sdmEwRTdyR05IRXFLNXc2SkVjcFhQX2NIZ1dWMVBaenBiQUtUaDJNMjkwdllDLW1naGdJTF9lOXFjWWMySUk1WF9oNTFRWDBoMThKTmV6bVduOW5vZXlZdW14bWpTNW53VmxQYjdOUzBjaFY3NC1IVWZCdTFZcEFUZw?oc=5",
-    "summary": "Lightweight Edge Architecture Accelerates Wideband Radio Frequency Signal Detection on Raspberry Pi Bioengineer.org",
-    "source": "GNews: defense",
-    "published": "2026-11-26T20:03:16+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "9317bbd7ff0f1977",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
-    "age_days": 0.0
-   },
-   {
-    "title": "UH Mānoa student recognized for academic excellence with electrical engineering honor - Big Island Now",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2pnZDRUTEF0SFBkaXp5VkZMM3JtaW1tLU5ub2V4dkFzNXBDNEJLUlJGdlo3X2xSdXhMSkxGUUZMZF9CYWhac0pWcXg4ZkgwSXFuS3RhWmhBUFRvX003N0pZb2M4bERkdWdadURjN2QwS0NaZFloQVEtckdaRXpSb1I1RlNlMUtPWUJSMlBuOWkySWFpUlNiNlVBNHNmUC1nUno3SFNwS3VqOFhKZzFlLUQ4Nl9wVDNkaFJKVGRjUQ?oc=5",
-    "summary": "UH Mānoa student recognized for academic excellence with electrical engineering honor Big Island Now",
-    "source": "GNews: defense",
-    "published": "2026-11-26T20:00:00+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "bb9b489e3c46b704",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Metamaterial-based multiband terahertz biosensor for complex refractive index sensing applications - Nature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WaEFuWldPYkh5OXhtcW1ybjZPTmlZX1FaVV9KTGp6MXR4MVgwWVRhTFdoZVVURnhLU1JiVTR0R0JrZGNJQU5WRFJCLUdsYi1ZNWpCZzFGa2lod0ZBd21N?oc=5",
-    "summary": "Metamaterial-based multiband terahertz biosensor for complex refractive index sensing applications Nature",
-    "source": "GNews: defense",
-    "published": "2026-11-26T13:47:26+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "8af71bdc3ef2e891",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "Autonomous Drone Inspects Distribution Towers Without Prior Geographic Coordinates or Maps - Bioengineer.org",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVFpfMnpKdVZqN2VfbjJfUng3TTZPWU9yZkh1US1TQUgydGk4YVJfaHlzVWEtaEEwOVQ3ZUtJb2J0RWpyc2RiN3NWUDBCMmc1SDhLeGNtNjhoVk9fc2dKUjNwWWVrUVBqanBIUlhTYnNYc21FLXVNazlsR0NpNEVwXzlCbU1SMVZGR1AtUzhqVHFNZEZhcDVsYWMxek5FTW9mRUFQakdQWm9DMHd2Zi1xdm10VzBNZw?oc=5",
-    "summary": "Autonomous Drone Inspects Distribution Towers Without Prior Geographic Coordinates or Maps Bioengineer.org",
-    "source": "GNews: defense",
-    "published": "2026-11-26T11:26:38+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "a4954a2dd6fbfb97",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "New Readout Method Cuts Errors In Neutral Atom Quantum Computers - Quantum Zeitgeist",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yckFPNncwYXdSeF84WVB4RERIcnN3a2pZVHFDREdYTkVMYnlVZngyS0F2U0IyRW5DVlRHNUxwNG9LTWE5R0RNa25BVk9TdzlSbGFQMXNyN18wSlpkNk4zcDloTGl5SmxlWlN1Z2Jmd0t3UmRIU1VnQkRqYUw?oc=5",
-    "summary": "New Readout Method Cuts Errors In Neutral Atom Quantum Computers Quantum Zeitgeist",
-    "source": "GNews: defense",
-    "published": "2026-11-26T09:09:10+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "70b1c2b672d8e9d2",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "It's a Bot World. We're Just Living in It",
-    "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-    "summary": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-    "source": "Dark Reading",
-    "published": "2026-11-25T15:20:27+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "0ef028ec9f9ebbcf",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-    "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-    "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
-    "source": "Unit 42",
-    "published": "2026-11-25T15:00:09+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "2522c46ac6118392",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-    "url": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-    "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-    "source": "Dark Reading",
-    "published": "2026-11-25T15:00:00+00:00",
-    "category": "defense",
-    "origin": "feed",
-    "hash": "45f19631287831c0",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
     "age_days": 2.0
    }
   ],
   "tooling": [
    {
-    "title": "Suzlon Energy Reports Cyber Incident, Critical Applications Unaffected - BW Businessworld",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaC1aTmxXZ3BJdmdodEJnTWFaWVVXNjdDcjRmTENBck1JUnlQOU9oWEZHRzhhMktVOGJxVjhiM0FNZGlTWHZPbHlneEREMmhMX1gtemR3cG1PYjNvWXY2N0hfaE41YjJpWjNRT0EzUjFWbVVnS1c0SmtKMGdPOXRRRnZ0QmhReFBkTDZuSzZ1YVNJQlJhN1prYW1TWUdYQ3JmZTNMWktUcU1paFNHWTBsb0ktNA?oc=5",
-    "summary": "Suzlon Energy Reports Cyber Incident, Critical Applications Unaffected BW Businessworld",
-    "source": "GNews: ransomware",
-    "published": "2026-11-28T15:42:03+00:00",
+    "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+    "summary": "In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, and how incentives draw project teams, including AI projects, toward the security team. He also covers incident reporting under Switzerland&#8217;s 2…",
+    "source": "Help Net Security",
+    "published": "2026-11-30T07:31:22+00:00",
     "category": "tooling",
     "origin": "feed",
-    "hash": "faa019cd74eab983",
-    "first_seen": "2026-11-29T08:01:04.267626+00:00",
+    "hash": "5f82163dc4d00ffd",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Hottest cybersecurity open-source tools of the month: November 2026",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
+    "summary": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Fireperf: Open-source network testing tool for firewalls and routers The IPFire project has released fireperf, an open-source measurement tool that opens connections at a fixed rate and reports what the device in the middle did with each one. It is free software aimed at…",
+    "source": "Help Net Security",
+    "published": "2026-11-30T05:00:04+00:00",
+    "category": "tooling",
+    "origin": "feed",
+    "hash": "6e32b0e6c3bc46f8",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+    "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+    "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person &#8230; More &#85…",
+    "source": "Help Net Security",
+    "published": "2026-11-29T09:00:10+00:00",
+    "category": "tooling",
+    "origin": "feed",
+    "hash": "d97140aada5d937c",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
+    "age_days": 0.0
+   },
+   {
+    "title": "On the 23rd, the day after KEPCO reported the leakage of personal information of about 1.52 million - 매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UZjRCSmU1Nm1Eb2RreWdWaUlnRmJxVlgwZ0NyUGpiek4zWC1xeF9pM21XblpLa3poM3RKdkVhQThIVVNURTVvSFF0WQ?oc=5",
+    "summary": "On the 23rd, the day after KEPCO reported the leakage of personal information of about 1.52 million 매일경제",
+    "source": "GNews: darkweb",
+    "published": "2026-11-29T08:36:24+00:00",
+    "category": "tooling",
+    "origin": "feed",
+    "hash": "580329dba2210207",
+    "first_seen": "2026-11-30T08:01:04.465230+00:00",
     "age_days": 0.0
    },
    {
@@ -3261,7 +2557,7 @@
     "origin": "feed",
     "hash": "a1c71913f1b8da2c",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "SAP Security Incident: Stolen Tokens Raise Supply Chain Concerns",
@@ -3273,7 +2569,7 @@
     "origin": "feed",
     "hash": "615b94b53ebe6ff4",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Microsoft removes WSUS server role in Windows Server 2028",
@@ -3285,7 +2581,7 @@
     "origin": "feed",
     "hash": "0efdcfe0383dd589",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
@@ -3297,7 +2593,7 @@
     "origin": "feed",
     "hash": "d5a2224543f60cca",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
@@ -3309,7 +2605,7 @@
     "origin": "feed",
     "hash": "75fce52046a7bf53",
     "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
+    "age_days": 2.0
    },
    {
     "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
@@ -3321,79 +2617,7 @@
     "origin": "feed",
     "hash": "101f9bf0c99c34cb",
     "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware - The Hacker News",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXkwbDRoejluQkRWcmdCQnA2ZDdEU0tIT2ltYVVXb1FLazdBSlBLTWxQa1ZLRzVMMm1rUVEydGZzYmNSNzI5T0ppR0xXbjhaaWJTUktuT0otRnRjaWFSZExKcmY3YkJyQkV4SkpPZmdLRVQ0MlgwdWkyR1pNcjFIemFR?oc=5",
-    "summary": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware The Hacker News",
-    "source": "GNews: actors",
-    "published": "2026-11-26T15:13:00+00:00",
-    "category": "tooling",
-    "origin": "feed",
-    "hash": "1522408ec21fbc3f",
-    "first_seen": "2026-11-28T08:00:38.398975+00:00",
-    "age_days": 1.0
-   },
-   {
-    "title": "US agency tracking money laundering is latest casualty in string of federal breaches",
-    "url": "https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/",
-    "summary": "An intrusion at the US Treasury&#8217;s Financial Crimes Enforcement Network (FinCEN) has forced the agency to take some systems offline and extend reporting deadlines for financial institutions. The bureau serves as the US government&#8217;s financial intelligence unit, collecting suspicious activity reports and other Bank Secrecy Act filings from banks and other financial institutions and sharing the intelligence with law enforcement. &#8220;FinCEN is i…",
-    "source": "Help Net Security",
-    "published": "2026-11-26T11:05:01+00:00",
-    "category": "tooling",
-    "origin": "feed",
-    "hash": "1c4c404151c6e49f",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-    "url": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
-    "summary": "Recognized for Completeness of Vision and Ability to Execute. We are proud to share that Rapid7 has been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. Our perspective: less stitching, more stopping threats Most security teams don't struggle to find tools. They struggle to make them work together. We believe SOC analysts lose too much of their day moving between consoles and matching alerts t…",
-    "source": "Rapid7",
-    "published": "2026-11-25T18:34:43+00:00",
-    "category": "tooling",
-    "origin": "feed",
-    "hash": "638c6828973d2da6",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
-    "url": "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
-    "summary": "Rapid7’s annual Security Predictions webinar returns on December 10, bringing our experts together to explore what the year ahead could hold for cybersecurity. Before sharing our predictions for 2027, we’re grading last year’s calls: that geopolitical tensions would reshape cyber threats, insider threats would dominate breach root causes, and context would become the new currency of cyber performance. Register here for the 2027 Security Predictions webina…",
-    "source": "Rapid7",
-    "published": "2026-11-25T13:48:40+00:00",
-    "category": "tooling",
-    "origin": "feed",
-    "hash": "b8a357e52eaf3592",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-    "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-    "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
-    "source": "The Hacker News",
-    "published": "2026-11-25T12:30:08+00:00",
-    "category": "tooling",
-    "origin": "feed",
-    "hash": "928722ac40538018",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
-   },
-   {
-    "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-    "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-    "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
-    "source": "The Hacker News",
-    "published": "2026-11-25T10:43:07+00:00",
-    "category": "tooling",
-    "origin": "feed",
-    "hash": "f432c554e4250a26",
-    "first_seen": "2026-11-27T09:11:02.849817+00:00",
-    "age_days": 2.0
+    "age_days": 3.0
    }
   ]
  },
@@ -3441,8 +2665,8 @@
    "blurb": "New toys for the rack, the red cell and the basement."
   }
  ],
- "new_count": 61,
- "returning_count": 189,
- "total": 250,
+ "new_count": 68,
+ "returning_count": 124,
+ "total": 192,
  "errors": []
 }
