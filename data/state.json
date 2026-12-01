@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-30T08:01:04.465230+00:00",
- "date": "2026-11-30",
- "total": 192,
- "new": 68,
- "returning": 124,
+ "generated": "2026-12-01T08:01:16.903375+00:00",
+ "date": "2026-12-01",
+ "total": 283,
+ "new": 202,
+ "returning": 81,
  "per_category": {
-  "ransomware": 101,
-  "darkweb": 18,
-  "exploits": 31,
-  "redteam": 9,
-  "actors": 7,
-  "defense": 16,
-  "tooling": 10
+  "ransomware": 110,
+  "darkweb": 48,
+  "exploits": 73,
+  "redteam": 16,
+  "actors": 11,
+  "defense": 10,
+  "tooling": 15
  },
  "errors": [],
- "history_size": 1608
+ "history_size": 1810
 }
