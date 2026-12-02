@@ -9048,5 +9048,1005 @@
   "first_seen": "2026-12-01T08:01:16.903375+00:00",
   "first_seen_date": "2026-12-01",
   "title": "LEAK SITE: syncardia.com (US) claimed by THEGENTLEMEN"
+ },
+ "c06f878723ef0592": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Docker Sandboxes bug could leak AI API keys via malicious updates"
+ },
+ "d7a5bbf69413398c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors"
+ },
+ "9d459a153853453e": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "UK probes suspected AI-powered cyberattack on pensions department"
+ },
+ "e154b5c58f56c6a0": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Canada says AI-driven attack breached its export permit system"
+ },
+ "cbfbde558da97c5d": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Anthropic cryptography disclosure draws backlash after RSA panic"
+ },
+ "f7ef1c3132248075": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Google lets users opt out of AI training on Search activity without disabling Search history"
+ },
+ "057258e74a1fb379": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Why the Service Desk Must Rethink Identity Verification"
+ },
+ "8056fa0e461fd77d": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Japan's largest power company JERA hacked, operations unaffected"
+ },
+ "678018cae1e3f1bb": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CISA orders federal agencies to patch HFS servers by Thursday"
+ },
+ "0cffcd4e81850b4b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud"
+ },
+ "a523204c71770b64": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CISA warns of hackers using AI tools to target federal agencies"
+ },
+ "69a5f1a4f13a8c96": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes"
+ },
+ "d853f7def8d32794": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread"
+ },
+ "97489ddc4bfc6b18": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
+ },
+ "03ab735cc91e2e28": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys"
+ },
+ "064464705e83f193": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
+ },
+ "c6bee847c8e9b109": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control"
+ },
+ "3b258ae8705f3c88": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets"
+ },
+ "f03e9ce2ede18821": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners"
+ },
+ "f1e72a1a0fa237aa": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login"
+ },
+ "ce3ea40b7c2eb66b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa"
+ },
+ "397bde3d3b1c6dbe": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Canada Spots AI Threats to Government Networks"
+ },
+ "9666f89b2c8522cb": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool"
+ },
+ "41b3169881bec68e": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems"
+ },
+ "afa8205223822107": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners"
+ },
+ "e381aa8777c2659f": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations"
+ },
+ "01f9bb5e164cf4ec": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents"
+ },
+ "dc78757843ffd0ef": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Tech startup founders get FBI warning about emerging crypto theft scam"
+ },
+ "305320162e0e216d": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies"
+ },
+ "2f0acf69f376ab2a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Nextgen Healthcare Mirth Connect"
+ },
+ "3de21843aad4de83": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "OFFIS DCMTK (DICOM Toolkit)"
+ },
+ "d78bacd693d309ee": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "WAGO OS Linux"
+ },
+ "e5f73c1db4a1233c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Japan’s Energy Firm JERA Reports Data Breach, Investigates Exposure of Business Information"
+ },
+ "bd27f96da239cd2b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography"
+ },
+ "ce4a75eaddf2622e": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog"
+ },
+ "adb858e5984d503b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Canada Detects Intrusions Likely Driven by AI Tools"
+ },
+ "947adc257d666ec3": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "UltraMob: Italian Spyware That Got Onto Apple’s App Store"
+ },
+ "73de4b3efa39cafc": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks"
+ },
+ "2a6c8b3f78e2ddbe": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "If you can’t patch a medical device, change everything around it"
+ },
+ "2fc3e15148481908": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Two device types account for more than 93% of targeted IoT attacks"
+ },
+ "77575ac41272d609": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Huntress Managed ESPM discovers remote access tools across Windows endpoints"
+ },
+ "f84e55a7bf0d702c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years"
+ },
+ "8426061d00c19d33": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks"
+ },
+ "375e552edaf3a330": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids"
+ },
+ "5dd4afb7713b298a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Salesforce lets agencies train AI models within their own security boundaries"
+ },
+ "3a9ea5d4e57e5707": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Cobalt pairs AI scanning with expert validation between scheduled pentests"
+ },
+ "a73f5b794a98b7c0": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments"
+ },
+ "dd38a0c5762d24cc": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach"
+ },
+ "5678aadb67c59d43": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost"
+ },
+ "28fb729c3e6af105": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Black October and This Moment in Cybersecurity"
+ },
+ "63ee57a1782718a9": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era"
+ },
+ "ac9068850eaa952c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned"
+ },
+ "2b6f366a635f5072": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "How Session Token Theft Works and How CrowdStrike Stops It"
+ },
+ "086d303997bbed2a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them"
+ },
+ "795e72abc0ebe60e": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Exploits and vulnerabilities in Q3 2026"
+ },
+ "0cbd718cd30635ca": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface"
+ },
+ "1cd7ab0ebfd8254c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Your First 100 Days as CISO"
+ },
+ "292eec410dfdb9f2": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Forget the Dark Web, Stolen Credentials Are on Telegram - Lifehacker"
+ },
+ "8d5ec456ff121013": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Everest Claims Theft of 10GB of Koh Young Data - THE ELEC, Korea Electronics Industry Media"
+ },
+ "e1357d8f60d514a4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Attackers who obtain information through unauthorized access will use it themselves if it is useful to them. If not, they put it on the dark web to turn it into"
+ },
+ "7bdb3144fe23da05": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Inside the Ransomware Extortion Lifecycle: What Dark Web Signals Reveal Before and After Encryption - Cyble"
+ },
+ "de71a5a1ba91de16": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Brand Impersonation Detections More Than Double Since Mid-2024, Styx Intelligence Data Shows - The Detroit News"
+ },
+ "d43d2d361682752b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Play Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "2313fbadfb7e61db": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "ISIS Supporters Develop Dark Web Social Media Platform to Evade Counterterrorism Crackdown - ZAgazola"
+ },
+ "deb8c85f2cd00bb4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "The Village at Skyline Pines Data Breach - SOCRadar"
+ },
+ "602fbaa2e5d87d16": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Jeld-Wen Reports ‘Data Security Incident’; Ransomware Claims Remain Unverified - Door and Window Market Magazine"
+ },
+ "6bb3220ee106dd09": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Exposed Rhysida Server Provides Detailed Insights into Healthcare Ransomware Attacks - The HIPAA Journal"
+ },
+ "7ac20507fa1fb214": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Ransomware's invisible majority: Cyberattacks surge as data theft becomes the primary threat - Digital Journal"
+ },
+ "09577e3b2a2e0c64": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "WP Rocket Vulnerability CVE-2026-125812 Exploited - SOCRadar"
+ },
+ "cd408dd8a6c1c094": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Brand Impersonation Infrastructure: How Fake Sites Work - Cyble"
+ },
+ "90d83e42c69b2314": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Greater Mental Health of New York Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "2f67746b790ba917": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Gibson Area Hospital Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "c2c7a162ce421438": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Cullman Internal Medicine and Pediatrics Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "fb089807e981cdea": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Southwest Orthopedic and Reconstructive Specialists Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "a819f84da9f97bcc": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Odido data breach lawsuit seeks €500 for each victim - Cybernews"
+ },
+ "9c84309814948365": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "F1 Glossary (P-T) - Formula 1"
+ },
+ "b03eb874854323c8": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Tensor Compression Scales To 127 Qubits With New Parallel Method - Quantum Zeitgeist"
+ },
+ "32b7fdd85c3b00c1": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Threat actors use AI-assisted framework to target Linux systems - Microsoft"
+ },
+ "c05ff4cf2e64a0b2": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Chinese Cyber Attribution as a Lever of Influence - Foundation for Defense of Democracies"
+ },
+ "561b1dcb506b6d5e": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CVE-2026-125615: Critical Movable Type RCE Vulnerability Exploited in the Wild - SOC Prime"
+ },
+ "0570abcfd206014c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "TYPO3 CMS CVE-2026-125160 Form Upload Path Leak Exploited and in CISA KEV: Update Now - Rescana"
+ },
+ "7ba934037bc67c29": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Typo3 CMS Vulnerability Exploited in Attacks - SecurityWeek"
+ },
+ "7da761b21d1d4e3b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution - The Hacker News"
+ },
+ "1a42c3bddfc995be": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog - Security Affairs"
+ },
+ "89b7167176a8d880": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "TYPO3 CVE-2026-125160 exploited, update these versions - Meteora Web"
+ },
+ "ff4daf803eeed3fa": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CISA orders federal agencies to patch HFS servers by Thursday - BleepingComputer"
+ },
+ "f8e97b1cbe6a8e14": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CISA gives agencies until Dec. 3 to fix an exploited HFS flaw tied to Check Point hacks - MLQ.ai"
+ },
+ "e34fb5fc1715342a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "TYPO3 CVE-2026-125160 Actively Exploited, Update Now - Meteora Web"
+ },
+ "21be35a6fd233513": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Grav Form Plugin CVE-2026-134250 Stored XSS via Public Upload Forms Flagged as Exploited: Update Now - Rescana"
+ },
+ "54510dac9f8c7e10": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "CISA Flags Rejetto Server Flaw in Catalog - Wisevoter"
+ },
+ "465e5101e8ba18b2": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Governing Genetic Engineering Attribution: From Evidence to Decision - American Enterprise Institute - AEI"
+ },
+ "3e67e0dcb00e4df1": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost - Unit 42"
+ },
+ "077020bdc50fa66c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Systematic review finds hybrid AI promising for credit card fraud detection - Bioengineer.org"
+ },
+ "2edde1085fdec5e8": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "ClickFix Campaign Delivers AMOS to macOS - SOC Prime"
+ },
+ "86614e9dd682cac4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "New review outlines roadmap for monolithic integration of perovskite X-ray detectors - EurekAlert!"
+ },
+ "f973177770dbcb78": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Meet Muhammed Shareef, the Canadian engineering student who developed a $15 wildfire sensor designed to l - The Times of India"
+ },
+ "23a23e008f78448f": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Quartz-PZT dual-resonance enhanced LITES for high-sensitivity gas sensing - Newport Daily News"
+ },
+ "51637560d0145f78": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Advances in pyrogen and endotoxin detection - Scientist Live"
+ },
+ "4fde49a420662bcb": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "BrokerSiphon Uses Teams Vishing to Deploy Gentlemen Ransomware - SOC Prime"
+ },
+ "634de48d6f00957d": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Silver Fox SEO Poisoning Delivers Gh0stRAT - SOC Prime"
+ },
+ "3199a743ccecefa5": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Russian APT Uses Social Engineering to Gain Long-Term Access - KnowBe4 Blog"
+ },
+ "96a54aebfc099232": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks - NVIDIA Developer"
+ },
+ "cf3bec852b694838": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Causal AI serves as essential complement to refining analytics - Oil & Gas Journal"
+ },
+ "573720b181a06ce3": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "AI-Based Crack Propagation Analysis in Structural Glazing Joints under Cyclic Shear Loading - glassonweb.com"
+ },
+ "c292785104032404": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Continuous validation best defence for APJ security teams - IT Brief Australia"
+ },
+ "f11af88629511a09": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "NARO and Sakata Seeds jointly develop seed testing technology for short-term, bulk detection - Test kits to be available from December 2 - News | Toyo Seikan Gr"
+ },
+ "080b11d584c84d64": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "‘Transparent Oceans’: China’s detection plan could make AUKUS submarines obsolete by 2030s - The Australian"
+ },
+ "c2780423f95a65e7": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "Malware developers test tool that hinders AI-assisted reverse engineering - news.lavx.hu"
+ },
+ "243d2f7080564434": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-wpwg-r92p-fjjh: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes"
+ },
+ "c95a9b21981257da": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-rgjp-p5j7-w36x: node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injec"
+ },
+ "b0644e6349b6a267": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-qv2w-fc3h-pm27: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/preced"
+ },
+ "801d52c0d3f2081a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-p96f-8xj2-g85p: node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling"
+ },
+ "84d1cf868b76bef1": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-mpg7-vg3p-wc3m: node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Wi"
+ },
+ "a9068dcc26e9c8a9": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-ffhw-4r4q-5cwv: node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation"
+ },
+ "3659ecfdb73e2aab": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-7c32-79xj-j3jp: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping"
+ },
+ "121e36e34c69b207": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-72fp-85cc-g945: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd"
+ },
+ "8364a54c9564114f": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-ph3c-p786-j4rp: node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing"
+ },
+ "010cfe0654ae4584": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-mhqm-9wj8-w7r4: node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)"
+ },
+ "1fbb09df58776aff": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-jmj2-9c5q-vw73: node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'"
+ },
+ "b8b544c8171d34e3": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-hqgx-p3r3-2cfg: node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential"
+ },
+ "2444a953d5d9c2e2": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-gvrf-jx37-rjv5: node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory"
+ },
+ "aeffab1a8b9a1ecb": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-6wwr-g865-f46r: node-tar: Nested symlink target can escape node-tar extraction root"
+ },
+ "6a9ac8dc57945825": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-4pf9-5fpx-xmr6: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain"
+ },
+ "dac8902189a66f49": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-3wwj-8j6r-q339: node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (reg"
+ },
+ "7df4b8a7e19ad8a0": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-98v3-7xjr-fg83: node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path"
+ },
+ "d21e945331116a55": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-pj28-6c95-2682: Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler"
+ },
+ "2e5cb9c03a692a2c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-hhp5-vh47-5858: Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML"
+ },
+ "17d62477c40650a4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-cwmp-x65r-27fv: Addressable URI#origin= takes the host from the userinfo"
+ },
+ "aeba978a611571cd": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-qg8x-qm93-fw27: Addressable URI#request_uri returns control characters unencoded with possible HTTP request splitting"
+ },
+ "1701928ed43928e7": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-c7j3-jq7p-v3pr: Addressable URI#hostname strips brackets from hosts that aren't IP literals"
+ },
+ "aae3a38139e74765": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-v6hg-69pc-4f3f: Addressable URI normalization takes quadratic time on long runs of combining marks"
+ },
+ "bc9dbc32cdc58d90": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-qrq6-rcpx-pmm6: Addressable URI userinfo setters store delimiters raw, so the serialized URI names a different host"
+ },
+ "eb0c9a78e04598ff": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-mrrj-5mhw-rcf2: Addressable native IDNA backend truncates a host at a pct-encoded NUL when normalizing"
+ },
+ "a493026167557216": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-x378-rg7m-2c49: Addressable display_uri shows a deceptive label boundary for a host label that decodes to U+3002"
+ },
+ "d3b3f65e37eb60a3": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-h78h-gj97-g737: Addressable::Template builds its regexp in quadratic time for patterns with non-ASCII characters or many adjacent expressions"
+ },
+ "48dff700b9438281": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-xj9m-f88p-5j38: Addressable: Regular Expression Denial of Service in templates with several variables"
+ },
+ "bbf44f20b3f058f7": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-xfg6-27c4-wr4r: Addressable: Regular Expression Denial of Service in templates with exploded variables next to other variables"
+ },
+ "9d30b85215496f98": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-grhv-8jgq-r74x: Addressable: Regular Expression Denial of Service in templates with literal text between expressions"
+ },
+ "d6036420bc4ba02c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-jrfq-gw62-2f3j: Addressable: Regular Expression Denial of Service in Addressable templates on MRI Ruby 3.2 and TruffleRuby"
+ },
+ "7a1e74715f10e0b1": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-q5vw-6v74-fg2g: Addressable::Template#match and #extract take variable names from the URI, so a URI can add or reassign variables"
+ },
+ "3a3828773649550b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-7cfw-w2rf-f3jc: fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options"
+ },
+ "cf62db6e8c23ecfa": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-jwjq-c2gw-w78m: Malicious code in executor-engine (PyPI)"
+ },
+ "8bf819ffe031085f": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-2cv2-jjxv-85fg: Malicious code in funcdesc (PyPI)"
+ },
+ "920a3c00378bca38": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-5jff-8h8q-r5qx: Symfony: XXE (Local File Read) in Config XmlUtils::parse() via validateOnParse = true"
+ },
+ "faa539ac42326860": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-8f57-m8wj-x65w: Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers"
+ },
+ "5ac574a3ddc2a384": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-fccw-gx6q-mh6c: Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically"
+ },
+ "34b4abff79ed834c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-q8jq-xrf4-v5j8: Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass"
+ },
+ "322171ed291b4889": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "GHSA GHSA-c76g-9c4c-gxrw: Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-20"
+ },
+ "c486f8953c913f49": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "bf4336033fe83138": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (CA) claimed by N0N"
+ },
+ "b28ab6acbc7481a3": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (CA) claimed by N0N"
+ },
+ "d1a5acee8e3a85d4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (CA) claimed by N0N"
+ },
+ "bec8d6714cdad32d": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "895b348b08f652fc": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: hpfm.cz (CZ) claimed by LAMASHTU"
+ },
+ "a9bf4d64e380e5cd": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: wsfs-law.com (US) claimed by LAMASHTU"
+ },
+ "b5841b072bcaaff7": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: contrologic.co.th (TH) claimed by LAMASHTU"
+ },
+ "cd43f5e0cfe74e38": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "68d55363a3704ead": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "698ac74d4d91f3dc": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "27e797864baae481": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "827a364663c4ae3f": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "2ace6ad6e3e670d6": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "a359e4c59e970125": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "82c5023cd806e471": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by FALCON"
+ },
+ "c37839912f5cb1fe": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (??) claimed by ANUBIS"
+ },
+ "d1c14a155b8a5590": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (??) claimed by VORTEX"
+ },
+ "f7dbb27c2aa223f4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (??) claimed by VORTEX"
+ },
+ "7671d8a035acd2c6": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by SILENTRANSOMGROUP"
+ },
+ "dde6363705ad113a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM"
+ },
+ "b27643a3f30f1dd0": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (GB) claimed by SILENTRANSOMGROUP"
+ },
+ "e8516391576e34bc": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by TAKAHASHI"
+ },
+ "2f86754ef4df4969": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (AE) claimed by WALLSTREET"
+ },
+ "6aa4985404a35f6d": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (CL) claimed by WALLSTREET"
+ },
+ "9fb1a9fb552a22b7": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: battenshaw.com (US) claimed by INTERLOCK"
+ },
+ "54de714b7f6b51bc": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: fbcdurham.org (US) claimed by INTERLOCK"
+ },
+ "bbf486cbedbdb386": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.sdirad.com (US) claimed by BOOBA PROJECT"
+ },
+ "b96c249c100b4065": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.diecom.gob.do (DO) claimed by BOOBA PROJECT"
+ },
+ "f65ca2bb825d81bb": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.csie.com (US) claimed by BOOBA PROJECT"
+ },
+ "c061dc64dd446010": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.biologicaldynamics.com (US) claimed by BOOBA PROJECT"
+ },
+ "91b458876e03bef0": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.dureco.ch (CH) claimed by BOOBA PROJECT"
+ },
+ "92d30d3312a116ad": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (MY) claimed by DEADLOCK"
+ },
+ "501509c6c850ea73": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.technologyforyoullc.com (US) claimed by PLAY"
+ },
+ "b9614cbc1453326a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.midtownsigns.com (US) claimed by PLAY"
+ },
+ "b6d248cfbf636fb6": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.ariasystems.biz (US) claimed by PLAY"
+ },
+ "0c557d2eb6d8b9e4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.kmwenergylaw.com (US) claimed by PLAY"
+ },
+ "7fdfcdde1bd446c4": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.musiccentre.ca (CA) claimed by PLAY"
+ },
+ "f7c5526b25f2d58a": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (IN) claimed by INCRANSOM"
+ },
+ "7d08ae5b594e18f0": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: blackhillsroofing.com (US) claimed by HYFLOCK"
+ },
+ "a5ea12e370cf8e4d": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: tarumajf.com.br (BR) claimed by SPACEBEARS"
+ },
+ "54a11f9c751b404b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by BYOD"
+ },
+ "0a79181db318f73f": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.farmersoilcoinc.com (US) claimed by QILIN"
+ },
+ "a34e74fa4f4f1b37": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: www.grupogim.com.mx (MX) claimed by QILIN"
+ },
+ "a5cca8b0ad4fb68b": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (US) claimed by AKIRA"
+ },
+ "6b1ef560086cebb0": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (IT) claimed by AKIRA"
+ },
+ "2a75638339827624": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (PE) claimed by AKIRA"
+ },
+ "94c58fb13ba50c57": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (IN) claimed by OSIRIS"
+ },
+ "9c77c0c2dd79aea3": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: esbci.org (US) claimed by INCRANSOM"
+ },
+ "e417303477cbc22c": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: axisrp.com (US) claimed by INCRANSOM"
+ },
+ "08b7f18c5a266e96": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: vitalitydermatology.com (US) claimed by INCRANSOM"
+ },
+ "54d6bcb5197258d2": {
+  "first_seen": "2026-12-02T08:01:14.596188+00:00",
+  "first_seen_date": "2026-12-02",
+  "title": "LEAK SITE: unknown victim (DE) claimed by INCRANSOM"
  }
 }
