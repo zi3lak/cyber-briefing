@@ -10048,5 +10048,895 @@
   "first_seen": "2026-12-02T08:01:14.596188+00:00",
   "first_seen_date": "2026-12-02",
   "title": "LEAK SITE: unknown victim (DE) claimed by INCRANSOM"
+ },
+ "bd41fc91d94ea5a7": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Lawmakers Probe Data Security at ID Verification Firms"
+ },
+ "2e8519797df0ac17": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Microsoft: Recent Windows updates cause boot issues on some PCs"
+ },
+ "471d92a782bf9af5": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Osaic Wealth data breach impacts personal info of 3.3 million people"
+ },
+ "d3fbe8ed5823401c": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
+ },
+ "66fb25e18f9768b4": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "New TZRat Android malware silently livestreams victims’ screens"
+ },
+ "93c8abf8721ee03a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
+ },
+ "c701598258b6f3d6": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn confirms security breach after hackers demand $15 million"
+ },
+ "1a7d6d3669221549": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web"
+ },
+ "a7d2779103073342": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "pCloud confirms hackers accessed encrypted password vaults"
+ },
+ "a920332a88e235db": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "WhatsApp blocks logins on iPhones running older iOS versions"
+ },
+ "b8855aa6a580d505": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "HPE warns of hardcoded credentials in Networking COP platform"
+ },
+ "1b48575058c6b08d": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "FBI warns of scammers impersonating European venture capitalists"
+ },
+ "77258e59a25fbb3c": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Google upgrades Android security and scam protection features"
+ },
+ "b205fcd7ed385303": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
+ },
+ "e0efe8d35ca815cb": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
+ },
+ "13ef52f1a13425dc": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
+ },
+ "bc04afa63035250b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction"
+ },
+ "90aef6b850b27dd0": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access"
+ },
+ "cc23c5f0a5d15bea": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation"
+ },
+ "9326b0ea63cb6805": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI"
+ },
+ "fa2f9883b4ddf4a5": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens"
+ },
+ "467b75957e0322d3": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats"
+ },
+ "126d3b391d655026": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP"
+ },
+ "0c0d8bac68885e50": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands"
+ },
+ "512b98dc8e86557f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Flock announces major staff reduction amid ongoing backlash"
+ },
+ "6dcbfb26b42ceda3": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says"
+ },
+ "45af59b34e1f86e2": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks"
+ },
+ "da62d02c9900db20": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance"
+ },
+ "93f2ecfced7b8632": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Russian hackers target Kyiv electric utility website amid widespread power outages"
+ },
+ "7cc058b385290279": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Defense Critical Infrastructure Community Coordination Guide"
+ },
+ "50a38ccb99b1bae8": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Java4Shell (CVE-2026-114938): what security teams need to check right now"
+ },
+ "539d70a5d7378c23": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "TZRat Bypasses Android Protections to Spy on Users"
+ },
+ "f8d724ca02d2b916": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Ghana ‘s Central Bank Rations Cash as “Agent Swarm” Attacks Hit Banks"
+ },
+ "be260841a7114d92": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GreedyRat Malware Uses Android TV Boxes for Proxy Fraud and Cloud Phone Farms"
+ },
+ "bd76b1d2d594e20f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Cycode pairs AI pentesting with automated fixes for app and API flaws"
+ },
+ "f0013ca3454b7096": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "A CISO walks through executive incident response hour by hour"
+ },
+ "72fe267f78984f4b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "30 years of change. One credential still leads"
+ },
+ "467016cfab8e26bf": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Twice-exposed Chinese proxy network resurfaces and leaves familiar clues behind"
+ },
+ "8a68fb0ab7feaf49": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Enterprise ransom demands nearly double with median hitting $2 million"
+ },
+ "55c5115bbdd2ebeb": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "WhatsApp starts logging out iPhone users on older iOS versions"
+ },
+ "aee09f6cf0b6832a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels"
+ },
+ "32952c1af074a465": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "HPE strengthens sovereign cloud recovery with a cyber vault and threat detection"
+ },
+ "b6f381d56ef17e1b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments"
+ },
+ "6eb6ef6b8d9346c6": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Oscilar Agentic Intelligence brings AI agent detection to real-time risk decisions"
+ },
+ "bc033dc8c2a27d02": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Perspectives on the Cryptographic Threat Horizon"
+ },
+ "e2249e839f6a53a4": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems"
+ },
+ "515e792ca86c80a3": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "A Tipping Point: Incident Response and This Moment in Cybersecurity"
+ },
+ "61cafcadb783c7e7": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale"
+ },
+ "61559a581023ba99": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia"
+ },
+ "aaad271428911bc8": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute"
+ },
+ "df6891ec6ec85b0a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Cybersecurity Predictions for 2027: Speed and Proof Redefine Cyber Risk"
+ },
+ "736792d98f89f604": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)"
+ },
+ "2f73b94d0990448a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "ISIS Supporters Launch Dark-Web Social Platform to Evade Surveillance - Truth Nigeria"
+ },
+ "8b33f51a80a29a02": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "EXCLUSIVE: ISIS Supporters Develop X-Style Platform To Dodge Counterterrorism Measures - The Media Line"
+ },
+ "1d6c0ffaf29bad8c": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn, Accenture Confirm Breaches: $15M Ask, 35 GB Claim - shattered.io"
+ },
+ "5ac58ce18001ac4a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn Confirms Server Breach, Says Operations Normal - The Defiant"
+ },
+ "016f65c2c2114730": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn confirms security breach after hackers demand $15 million - BleepingComputer"
+ },
+ "7348db2e148766f4": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Accenture faces new ransomware claims over alleged 35GB data leak - Cybernews"
+ },
+ "40663b22dd2ace06": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Accenture investigates INC Ransom's claim that it stole more than 35 GB of data - Escudo Digital"
+ },
+ "276091c10378cb32": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn and Accenture confirm breaches after ransomware gangs post claims - MLQ.ai"
+ },
+ "f08c905d2d4c2098": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "​INC Ransom Claims Theft of 35 GB Data From Accenture, Threatens Leak - The 420.in"
+ },
+ "19c77538b5dfef12": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Accenture Probes INC Ransom Claim Of 35GB Client Data Theft - theoptimist.news"
+ },
+ "bc20449435ac1f43": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Kazu Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "77468f3dbaf8d3dc": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "BreachForums Database Leak: What the bf.st Dump Reveals - SOCRadar"
+ },
+ "da693208a26048ae": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "BravoX Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "9eac548be16c53e5": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "The 6 telltale signs of a vibe-coded website - MakeUseOf"
+ },
+ "a2929662a87a4445": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "2 Hardy County residents sentenced for ordering pounds of meth through dark web - WDTV 5"
+ },
+ "3dd42bdd820a00b4": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks - The Record from Recorded Future News"
+ },
+ "7eb5a3c8e9147535": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GoDaddy Data Leak Claim: 37.5GB, 0 Confirmations - shattered.io"
+ },
+ "e390f1055b543592": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Inception Threat Group targets GoDaddy and leaks 37.5GB after data breach - Cybersecurity Insiders"
+ },
+ "bc5fc1ae86eedf69": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands - Dark Reading"
+ },
+ "1d47c954fab242a6": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LifeStance data leak exposes millions of patient records - Cybernews"
+ },
+ "bf762e674c77a71f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Valley Health Team Data Breach Affects 178,202 Individuals - Claim Depot"
+ },
+ "22ffe528e6283bea": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Marcelle Fontenot announces end of breast cancer treatment - KATC"
+ },
+ "038c2ea9fa7cbe76": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Is ICE monitoring social media using AI? - Snopes.com"
+ },
+ "e3106b6d9e256804": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Praxis EMR Data Breach Impacts Clinics - Claim Depot"
+ },
+ "12faf6a2d24f4b29": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Raise the Bottom Data Breach Exposes Social Security Numbers - Claim Depot"
+ },
+ "fb00f0966f4a20af": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Raise The Bottom Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "1cec5c595e123746": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Praxis EMR Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "ccc0c5733e44fa3a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Why Hong Kong Data Breaches Are Flooding The Dark Web Right Now - ИФЗ РАН"
+ },
+ "acc8c747c3c32448": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Blue Cloud Softech Solutions Wins State AI Platform Supply Order - Multibagg AI"
+ },
+ "65a22fa70ca52983": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn Servers Hacked, Hackers Claim 55 GB Data Theft and Demand ₹135 Crore Ransom - The 420.in"
+ },
+ "9abef667548f6e63": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Top 10 Best Dark Web Monitoring Services in 2026 [Ranked & Scored] - CyberSecurityNews"
+ },
+ "a1d330db37962b20": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn Confirms Data Breach as Hackers Demand $15 Million and Threaten Data Leak - CyberSecurityNews"
+ },
+ "a94170829ad67f81": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "90 GB data stolen? Foxconn, Accenture hit by cybersecurity breaches; here’s what hackers have warned - ET Now"
+ },
+ "8e08cf9960ccbea8": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn Confirms Cyberattack, Says Operations Unaffected - UrduPoint"
+ },
+ "60ee362fdedf3f4f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "WhiteArmor Claims Foxconn Data Theft - Wisevoter"
+ },
+ "59419f78afac8759": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Vulnerability in PHP Shell Puts Payment Sites at Risk - Wisevoter"
+ },
+ "ece77bae6bd30755": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn hit by data breach as hackers demand $15 million ransom, threaten to leak stolen files on December 19 | Hindustan Times - Hindustan Times"
+ },
+ "adf816f5e6c539fd": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "iPhone maker Foxconn targeted in major cyberattack, hackers demand Rs 139 crore ransom - Digit"
+ },
+ "44351f4a5b550971": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Countless Pakistani Discord Accounts Hacked in Fake MrBeast Crypto Scam - TechJuice"
+ },
+ "4b8d0e6404171dbf": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Dependency, Not Sophistication, Now Decides How Bad a Cyber Crisis Gets - Risk & Insurance"
+ },
+ "4cf0f22058a2b614": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Foxconn hit by ransomware attack, hackers claim theft of 8TB data linked to Apple, Nvidia - Moneycontrol.com"
+ },
+ "5908384b810f8c43": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes - The Hacker News"
+ },
+ "fcd6c629b6c0ff70": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "vBulletin2Shell CVE-2026-137330 Public Exploit Reported: Patch Now - Rescana"
+ },
+ "3ec164875c599e45": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Samsung Security Patch Lists Pixel Modem Flaw Attackers Exploited; Galaxy Exposure Unstated - Tech Times"
+ },
+ "e215be712e4c8105": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Veeam Service Provider Console CVE-2026-58072 and CVE-2026-58073 Reported Exploited: Update Now - Rescana"
+ },
+ "650f80572e77c7dc": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers - GBHackers News"
+ },
+ "0e264804ad96592b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Active exploitation of Drupal installer vulnerabilities leads to site takeover risk - Field Effect"
+ },
+ "d5f6aec7fa9559d0": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Patchwork – Tuesday 1 December - mspbusiness.com"
+ },
+ "385d4d00bd1c0e4d": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "CISA Flags Two Exploited Security Flaws as Hackers Target Check Point Servers - The 420.in"
+ },
+ "1783f3bf121898e8": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "CVE-2026-137330: vBulletin2Shell Pre-Auth RCE Exploit Public - Cyber Kendra"
+ },
+ "13fcf684076dbcb6": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Rejetto HFS: Hackers Target Check Point Servers Through Critical Vulnerability - SecNews.gr"
+ },
+ "d0a6f56345c1e8bb": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "XCSSET Malware Evolves With New macOS Capabilities - SOC Prime"
+ },
+ "baba5158b31dc97a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks | NVIDIA Technical Blog - NVIDIA Developer"
+ },
+ "8c63877f7b76aa9b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Review Finds Random Forest Competitive and IDS-BERT Leading Select Intrusion Benchmarks - Bioengineer.org"
+ },
+ "3a064d988aa191da": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Continuous validation best defence for APJ security teams - IT Brief Asia"
+ },
+ "9861d3339f83a0f0": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Quartz-PZT dual-resonance enhanced LITES for high-sensitivity gas sensing - EurekAlert!"
+ },
+ "8a9e8e6da886974e": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Unit 42 tool PPLhost bypasses Windows PPL EDR defenses via signed DLLs - MLQ.ai"
+ },
+ "a79bdf8f13ced15f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "Uncovering more of the genome's confusing pieces offers hope for earlier cancer detection - Cision News"
+ },
+ "a04fe6bdda6a449a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "‘Transparent Oceans’: China’s detection plan could make AUKUS submarines obsolete by 2030s - The Australian"
+ },
+ "0fd7681fb82c1449": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-j7r2-xppq-m353: websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads"
+ },
+ "4d58c45b6baa6b7e": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-5gvf-7wqf-r4cv: lxml_html_clean: Cleaner(safe_attrs_only=False) keeps javascript: in iframe srcdoc and SVG animation values"
+ },
+ "b53ccf755d896680": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-vfhw-gfwp-vxfj: lxml_html_clean: Cleaner(comments=False) keeps a comment that closes in the browser, which allows XSS"
+ },
+ "4529b89f25322e4b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-m6fh-58r7-x697: Fickling safety checks can miss dangerous standard-library imports"
+ },
+ "9ec6bc61b0936ff7": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-x9x8-xcv7-5x5g: termux-sync: Restore extracts archive members outside the backed-up directory because the extraction jail is the parent of each backup"
+ },
+ "3dcb3af592a818e1": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-wfmg-598x-58c5: KiCad MCP Pro: Variant export tools write outside KICAD_MCP_WORKSPACE_ROOT via unvalidated variant and output_name arguments"
+ },
+ "3e4efd175f9a03ab": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-cqhp-ggp7-58qj: Pion DTLS: Client authentication bypass when client and server connections share a session store"
+ },
+ "6f980642fe57b0db": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-hhpj-h56m-9f2p: Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching"
+ },
+ "e9b94d061718f781": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-6m9p-4h64-m6vh: Moby allows unprivileged local users to inject frames into encrypted Swarm overlay networks"
+ },
+ "cfe339806b27145a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-q5pw-pp6j-mvfc: CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config"
+ },
+ "19fe7a9fbe6dc6a6": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-2m57-xxmh-v696: Eclipse Theia: SSRF and internal response disclosure via request-service RPC"
+ },
+ "c9000b3e882228b6": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-78g8-vm3p-97c6: Theia WebSocket Origin Validation Bypass Enables Terminal Command Execution"
+ },
+ "4cad2e015ba54255": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-x5pg-547h-6r2p: TYPO3 CMS backend exposes restricted page information through the localization wizard"
+ },
+ "bd4e116e8a3fcaa1": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-v7c9-gjc9-fv7g: TastyIgniter: Forged Webhook Payload Leads to Order Fraud Without Payment"
+ },
+ "13271cc6c1195278": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-cffv-grgg-g429: Fickling MLAllowlist analysis can miss non-allowlisted imports"
+ },
+ "79d543843382f63c": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-rxm2-55pg-68q6: Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command"
+ },
+ "a9d0895b5fbe7496": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-cq3g-fj94-c8p3: Laravel: Empty array key validation bypass"
+ },
+ "047d15adc3f7c315": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-8h64-cpq2-9h2g: Laravel: Denial of service via crafted JSON request body"
+ },
+ "52a6c709f1f0b7ae": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-r243-pfwh-7rpx: Rack: `Rack::Multipart` extracts the boundary by substring match rather than parameter parsing, allowing parser differentials and WAF "
+ },
+ "0b2da1c183abbcda": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-xhqj-2fcc-8vf7: AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode"
+ },
+ "34dd99b95c7c703c": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-frgv-948x-h96g: Rack: `Rack::Multipart::Parser` preserves CRLF from multipart part headers in parsed parameter names (incomplete fix for CVE-2026-2696"
+ },
+ "14b36fc720ab41f6": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-qpgj-64qg-5m4r: Pion DTLS: Repeated client certificate verification allows excessive CPU consumption during DTLS handshakes"
+ },
+ "cee524556d5c05e3": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-jp25-wc3w-p9xp: Pion DTLS: Oversized peer RSA keys allow excessive CPU consumption during DTLS handshakes"
+ },
+ "551389d09773c8b2": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-7w94-hxwm-gg99: Waline: UserList stored XSS via unescaped commenter fields"
+ },
+ "ec07e7cbc9aba01f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-vf52-ppm4-c35w: OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion"
+ },
+ "6aa454482de084eb": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-hfm2-66rr-3mcf: JWTKit: Unauthenticated denial of service when parsing malicious JWT headers"
+ },
+ "14b2fb9a879b7d3b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-pfgx-7g34-46fm: JWTKit: X.509 validation time controlled by unauthenticated JWT payload (certificate expiration bypass)"
+ },
+ "fdbf345553d7fbae": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-gxx9-vxm7-hgrq: JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass"
+ },
+ "b8f6c95affa2037f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-jm57-r6vj-mwg9: Pion DTLS: Unbounded handshake cache allows remote memory exhaustion"
+ },
+ "8d101092e9db3411": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-8jw7-8qw5-gqr3: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler"
+ },
+ "e04ce524a44e2b63": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-c3rg-jwq9-3233: Convex Auth: Sign-in rate limiting bypass allows verification code brute force"
+ },
+ "387e81e73e0a0251": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-h359-45mw-f872: BBOT workflow downloads can write outside of the configured output directory"
+ },
+ "c63adabaefa92fb7": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-6v6c-4cxg-cc93: vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler"
+ },
+ "76df8d7a042185f9": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-m6xr-c2x3-g93f: Malicious code in mrbios (PyPI)"
+ },
+ "976b34c1ec75f048": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-298x-3jqf-3wvc: Malicious code in magique-ai (PyPI)"
+ },
+ "118877e17f463880": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-qmjc-65wp-7v34: Malicious code in magique (PyPI)"
+ },
+ "e2080445ea17d809": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-xm6h-2993-3ch9: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill"
+ },
+ "86adc72192a1d571": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "GHSA GHSA-9hmx-4f52-v64x: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound"
+ },
+ "c081c8fd191fd391": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION"
+ },
+ "8b3df1ca0e28df10": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION"
+ },
+ "c3c1bc089dd9e683": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION"
+ },
+ "2db4cf606cfe53e8": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCEPTION"
+ },
+ "e7649aa8849abfe8": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (CH) claimed by INCEPTION"
+ },
+ "829b9b9877c2bf21": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (??) claimed by SILENTRANSOMGROUP"
+ },
+ "9cc6d1f5ebc33a0b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (BR) claimed by WHITEARMOR"
+ },
+ "76ed8bb20ada3dc4": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (CA) claimed by AOQIN"
+ },
+ "fa9e69d92861f9f2": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (ES) claimed by AOQIN"
+ },
+ "3c17c6b102775a6b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: torontomu.ca (CA) claimed by AOQIN"
+ },
+ "987cfd5b27bbdf3f": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (??) claimed by EVEREST"
+ },
+ "8e0d036efd0fa58a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: OMLAW.COM (??) claimed by CLOP"
+ },
+ "842353aa91f8b518": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "8243ae2466a252eb": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: affinityheartcare.com (US) claimed by N0N"
+ },
+ "df0d8f2f986c0e25": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.scotthospital.net (US) claimed by DARK PROJECT"
+ },
+ "0380096814dd1a66": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.appraisalsny.com (US) claimed by QILIN"
+ },
+ "a049f9bc1ac054d3": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.tcdlegal.com (US) claimed by QILIN"
+ },
+ "eeddad47b3b97259": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.panbrothers.com (PH) claimed by QILIN"
+ },
+ "4ff49951a2951e93": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.mot.gov.ps (PS) claimed by QILIN"
+ },
+ "82ae68ba59e62a04": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: jangirouard.com (US) claimed by QILIN"
+ },
+ "bfaebed3288555c7": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: tessival.com (RO) claimed by QILIN"
+ },
+ "c512a91def1912e5": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.polytechtalent.com (??) claimed by QILIN"
+ },
+ "5206970319759dff": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (IT) claimed by AKIRA"
+ },
+ "a00e76a1e22bd33a": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: unknown victim (??) claimed by AKIRA"
+ },
+ "20df00ac27306475": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.lasermech.com (US) claimed by QILIN"
+ },
+ "19640230c3714598": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.kramerausenco.com (DE) claimed by QILIN"
+ },
+ "baad36aed637585b": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: www.techip.ai (AI) claimed by QILIN"
+ },
+ "57dc207c03670042": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: truewayins.com (??) claimed by QILIN"
+ },
+ "13178a474ace1bb8": {
+  "first_seen": "2026-12-03T08:01:12.601665+00:00",
+  "first_seen_date": "2026-12-03",
+  "title": "LEAK SITE: lifestance.com (US) claimed by REDWIRE"
  }
 }
