@@ -1558,5 +1558,109 @@
  "37bb2f310ac391ef": {
   "first_seen": "2026-12-03T08:09:47.006500+00:00",
   "title": "VANTACORE-SNOWKILLER"
+ },
+ "0f33d3e55c2a4376": {
+  "first_seen": "2026-12-04T08:08:24.616152+00:00",
+  "title": "FOXCONN CONFIRMS BREACH, WHITEARMOR WANTS $15M"
+ },
+ "8773b63e750e49ae": {
+  "first_seen": "2026-12-04T08:08:24.692721+00:00",
+  "title": "INC RANSOM CLAIMS 650GB OF NVIDIA'S CROWN JEWELS"
+ },
+ "0ac1a014cf2f8d05": {
+  "first_seen": "2026-12-04T08:08:24.813753+00:00",
+  "title": "QILIN DUMPS HEALTHCARE VENDOR TEBRA, NO PROOF OFFERED"
+ },
+ "57a87aac44dd5b83": {
+  "first_seen": "2026-12-04T08:08:25.155362+00:00",
+  "title": "SURGEONS' BREACH NOW HITS 1.69 MILLION PATIENTS"
+ },
+ "d6e88c96d22f3f37": {
+  "first_seen": "2026-12-04T08:08:25.253500+00:00",
+  "title": "BOOBA TEAM SACKS PENNSYLVANIA TOWNSHIP FOR 10GB"
+ },
+ "72c7be20bd9decec": {
+  "first_seen": "2026-12-04T08:08:25.334187+00:00",
+  "title": "Rival Crew Breaches BreachForums, Dumps 711K Emails"
+ },
+ "351a5e6116536cd1": {
+  "first_seen": "2026-12-04T08:08:25.899086+00:00",
+  "title": "WhiteArmor Demands $15M For 8TB Foxconn Loot"
+ },
+ "83b4c84b7620830d": {
+  "first_seen": "2026-12-04T08:08:25.977126+00:00",
+  "title": "INC Ransom Hangs Accenture Client Files On Leak Site"
+ },
+ "db8da6c61ca8e856": {
+  "first_seen": "2026-12-04T08:08:26.051354+00:00",
+  "title": "Lunex Stealer Robs European Hotels Via Five-Stage Script Chain"
+ },
+ "5ac7ce66a78d66be": {
+  "first_seen": "2026-12-04T08:08:26.623869+00:00",
+  "title": "New Extortion Brand m3rx Posts 30-Plus Victims In One Watch"
+ },
+ "15a3652612fe514e": {
+  "first_seen": "2026-12-04T08:08:27.115085+00:00",
+  "title": "n0n Rules Leak Boards With 72 Victims In Seven Days"
+ },
+ "d5961ac8da627546": {
+  "first_seen": "2026-12-04T08:08:27.361902+00:00",
+  "title": "CODESYS 9.8 PLC RCE, LINUX FIX STILL AT ANCHOR"
+ },
+ "b85275f9c7698b68": {
+  "first_seen": "2026-12-04T08:08:27.588733+00:00",
+  "title": "DJANGO4SHELL RASTERFIELD FILE-WRITE PATCHED"
+ },
+ "c250dc2cff697f84": {
+  "first_seen": "2026-12-04T08:08:28.427780+00:00",
+  "title": "CHROME 158 PLUGS 229 HOLES"
+ },
+ "99a9fa817f074c26": {
+  "first_seen": "2026-12-04T08:08:28.518208+00:00",
+  "title": "ARTEX BIT BY ITS OWN PROMPT INJECTION"
+ },
+ "98033524568be2ae": {
+  "first_seen": "2026-12-04T08:08:28.614400+00:00",
+  "title": "ACRONIS BACKUP PLUGINS JOIN THE KEV ROSTER"
+ },
+ "d323c4d8707c4fc5": {
+  "first_seen": "2026-12-04T08:08:30.297125+00:00",
+  "title": "SOFTWAREOK INSTALLERS TROJANIZED"
+ },
+ "f984141e71830269": {
+  "first_seen": "2026-12-04T08:08:40.126369+00:00",
+  "title": "BRONZE SANDCASTLE ORDERS DECODED"
+ },
+ "52ab96d7f6a74cf3": {
+  "first_seen": "2026-12-04T08:08:40.382814+00:00",
+  "title": "MATRYOSHKA 424 DEFACES DTEK KYIV"
+ },
+ "f145ae01c7754ae1": {
+  "first_seen": "2026-12-04T08:08:40.458415+00:00",
+  "title": "WHITEARMOR DEMANDS $15M FROM FOXCONN"
+ },
+ "b00e36366b5b0fb5": {
+  "first_seen": "2026-12-04T08:08:40.893557+00:00",
+  "title": "COUGHINGDOWN BACKDOORS RUSSIA AND BELARUS"
+ },
+ "79807fd2ce4d495e": {
+  "first_seen": "2026-12-04T08:08:41.616694+00:00",
+  "title": "LAPDOGS RELAY NETWORK REBUILT"
+ },
+ "e89d37bd9f1556a8": {
+  "first_seen": "2026-12-04T08:08:42.972694+00:00",
+  "title": "TEAMCITY BUILD AGENT IMPERSONATION EXPLOITED WITHIN A DAY"
+ },
+ "b1f755f223157635": {
+  "first_seen": "2026-12-04T08:08:43.076863+00:00",
+  "title": "VEEAM SERVICE PROVIDER CONSOLE UNDER ACTIVE ATTACK"
+ },
+ "bb163e8c3c0e0d4b": {
+  "first_seen": "2026-12-04T08:08:43.206448+00:00",
+  "title": "AZURE API MANAGEMENT CLASSIC HIT PRE-PATCH, NO FIX EXISTS"
+ },
+ "7ca50553e1af099b": {
+  "first_seen": "2026-12-04T08:08:43.548626+00:00",
+  "title": "CUBECART SHOPS BACKDOORED VIA UNAUTH DESERIALIZATION"
  }
 }
