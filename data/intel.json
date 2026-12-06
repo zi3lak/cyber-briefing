@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T08:15:51.718619+00:00",
+ "generated": "2026-12-06T08:22:47.673504+00:00",
  "findings": [
   {
    "agent": "athena",
@@ -236,6 +236,17 @@
    "agent": "prometheus",
    "beat": "actors",
    "ticker": "TICKER",
+   "title": "468 ROGUE ENTRA DEVICES ACROSS 305 ORGS",
+   "source": "Huntress",
+   "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+   "date": "2026-12-03",
+   "comment": "Device-code phishing planted 468 rogue Entra ID registrations in 305 orgs, with tokens that survive password resets. Delete the device or the squatter keeps the cabin key.",
+   "hash": "4384ae4827cd5fd8"
+  },
+  {
+   "agent": "prometheus",
+   "beat": "actors",
+   "ticker": "TICKER",
    "title": "POLINRIDER FLEET MAPPED IN ONE DAY",
    "source": "FullCheck Security",
    "url": "https://fullchecksecurity.com/posts/polinrider-otter-warrior-hirelens/",
@@ -268,7 +279,7 @@
  ],
  "dropped": {
   "duplicate": 9,
-  "url_dead": 1,
+  "url_dead": 0,
   "bad_format": 0
  }
 }

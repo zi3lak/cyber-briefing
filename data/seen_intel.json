@@ -1776,99 +1776,103 @@
   "title": "PUBLIC POC TURNS LINUX KEYRING BUG INTO ROOT SHELL 88% OF THE TIME"
  },
  "2e5a788c8b66265d": {
-  "first_seen": "2026-12-06T08:15:39.546228+00:00",
+  "first_seen": "2026-12-06T08:22:33.831288+00:00",
   "title": "NEW GANG NAMES ROCHE, ASTRAZENECA, ABBVIE"
  },
  "f8c0d12225d0eea0": {
-  "first_seen": "2026-12-06T08:15:39.790098+00:00",
+  "first_seen": "2026-12-06T08:22:33.901966+00:00",
   "title": "TEXAS SCHOOL DISTRICT LISTED, 690GB CLAIMED"
  },
  "71b59e97bb9eef50": {
-  "first_seen": "2026-12-06T08:15:39.888552+00:00",
+  "first_seen": "2026-12-06T08:22:34.002921+00:00",
   "title": "HOSPITAL SYSTEM NAMED, 2.4M RECORDS CLAIMED"
  },
  "6a7e379c992de89b": {
-  "first_seen": "2026-12-06T08:15:40.717854+00:00",
+  "first_seen": "2026-12-06T08:22:34.779897+00:00",
   "title": "BAVARIAN PROSECUTORS CONFIRM RANSOMWARE HIT"
  },
  "d76f1c0c1f687e38": {
-  "first_seen": "2026-12-06T08:15:43.393544+00:00",
+  "first_seen": "2026-12-06T08:22:37.460538+00:00",
   "title": "UK MINISTER ANNOUNCES PUBLIC-SECTOR RANSOM BAN"
  },
  "dacb3bbef9eb336c": {
-  "first_seen": "2026-12-06T08:15:43.485130+00:00",
+  "first_seen": "2026-12-06T08:22:37.609282+00:00",
   "title": "QILIN AND AKIRA POST FRESH VICTIMS THIS WEEKEND"
  },
  "25def895fc4fcd9b": {
-  "first_seen": "2026-12-06T08:15:43.565997+00:00",
+  "first_seen": "2026-12-06T08:22:37.705640+00:00",
   "title": "ETORO HAUL AFLOAT FOR THIRD TIME"
  },
  "c4ddcf38700b4ea4": {
-  "first_seen": "2026-12-06T08:15:43.735560+00:00",
+  "first_seen": "2026-12-06T08:22:38.121763+00:00",
   "title": "HONG KONG BEAN-COUNTERS GO CHEAP"
  },
  "b6be4b47a67c7e64": {
-  "first_seen": "2026-12-06T08:15:43.892134+00:00",
+  "first_seen": "2026-12-06T08:22:38.282839+00:00",
   "title": "MOUNTIES CLAW DRUG VENDOR SITE ASHORE"
  },
  "97efd28eb740063c": {
-  "first_seen": "2026-12-06T08:15:44.871615+00:00",
+  "first_seen": "2026-12-06T08:22:39.640093+00:00",
   "title": "PINOY LOGS FEED THE STEALER MILLS"
  },
  "fe2f283fdf07b41e": {
-  "first_seen": "2026-12-06T08:15:44.944080+00:00",
+  "first_seen": "2026-12-06T08:22:39.711698+00:00",
   "title": "SIX HONOR GUNS SHOPS, TWO FAKES"
  },
  "2898f79585f25f72": {
-  "first_seen": "2026-12-06T08:15:45.900442+00:00",
+  "first_seen": "2026-12-06T08:22:40.733797+00:00",
   "title": "TEAMCITY BUILD AGENT HIJACK EXPLOITED"
  },
  "c55d4c5aaed2c6c2": {
-  "first_seen": "2026-12-06T08:15:45.982957+00:00",
+  "first_seen": "2026-12-06T08:22:40.836697+00:00",
   "title": "OPENEMR UNDER SIEGE, 1000+ ATTACKS"
  },
  "1a5bc15c5255d3ba": {
-  "first_seen": "2026-12-06T08:15:46.218032+00:00",
+  "first_seen": "2026-12-06T08:22:41.250830+00:00",
   "title": "FBI FLAGS ARTEX AGENTIC ATTACK TOOLING"
  },
  "dc01464465354ff4": {
-  "first_seen": "2026-12-06T08:15:47.155875+00:00",
+  "first_seen": "2026-12-06T08:22:42.239798+00:00",
   "title": "21-YEAR-OLD NETFILTER BUG BYPASSES IPV6 FIREWALLS"
  },
  "6252717e41cb75ea": {
-  "first_seen": "2026-12-06T08:15:47.640392+00:00",
+  "first_seen": "2026-12-06T08:22:42.809153+00:00",
   "title": "VBULLETIN2SHELL PUBLIC POC SHIPS"
  },
  "acde8585aa2e2351": {
-  "first_seen": "2026-12-06T08:15:48.628534+00:00",
+  "first_seen": "2026-12-06T08:22:43.741246+00:00",
   "title": "CYCODE LAUNCHES AGENTIC PENTEST LOOP"
  },
  "ec976c919f95bab5": {
-  "first_seen": "2026-12-06T08:15:49.459706+00:00",
+  "first_seen": "2026-12-06T08:22:44.766296+00:00",
   "title": "CHINA AI TOOL BREACHES CIA, FBI NETS"
  },
  "144f7cf6320e0ad7": {
-  "first_seen": "2026-12-06T08:15:49.549501+00:00",
+  "first_seen": "2026-12-06T08:22:44.854681+00:00",
   "title": "GITHUB COMMIT LOGS SPILL 80,409 SPY ORDERS"
  },
  "a72cc888a48c08be": {
-  "first_seen": "2026-12-06T08:15:49.640737+00:00",
+  "first_seen": "2026-12-06T08:22:44.943792+00:00",
   "title": "FOXCONN CONFIRNS BREACH, WHITEARMOR WANTS $15M"
  },
  "397ff055c503f83a": {
-  "first_seen": "2026-12-06T08:15:50.460699+00:00",
+  "first_seen": "2026-12-06T08:22:45.803733+00:00",
   "title": "INCEPTION GANG NAMES THREE PHARMA GIANTS"
  },
+ "4384ae4827cd5fd8": {
+  "first_seen": "2026-12-06T08:22:46.309451+00:00",
+  "title": "468 ROGUE ENTRA DEVICES ACROSS 305 ORGS"
+ },
  "95fcccb669e9c1e4": {
-  "first_seen": "2026-12-06T08:15:50.677118+00:00",
+  "first_seen": "2026-12-06T08:22:46.423845+00:00",
   "title": "POLINRIDER FLEET MAPPED IN ONE DAY"
  },
  "168a6f1eec206a86": {
-  "first_seen": "2026-12-06T08:15:51.494186+00:00",
+  "first_seen": "2026-12-06T08:22:47.255143+00:00",
   "title": "REJETTO HFS SESSION FORGERY USED AS RELAY AGAINST CHECK POINT"
  },
  "ea781a491a8224d7": {
-  "first_seen": "2026-12-06T08:15:51.715294+00:00",
+  "first_seen": "2026-12-06T08:22:47.669614+00:00",
   "title": "TYPO3 FORM FRAMEWORK LEAKS UPLOAD PATHS FOR XSS SETUP"
  }
 }

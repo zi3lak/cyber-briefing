@@ -18,6 +18,7 @@ import re
 import ssl
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -47,13 +48,70 @@ def hsh(s: str) -> str:
     return hashlib.sha256(s.encode("utf-8", "ignore")).hexdigest()[:16]
 
 
-def url_ok(url: str) -> bool:
+# A WAF (Cloudflare, Akamai, Imperva) answers a bot with a 403 challenge page
+# instead of the article. The host is alive and serves the page to real
+# browsers, so counting that as a dead URL silently drops good findings.
+# These markers identify an interstitial rather than a genuine 404/410.
+BOT_WALL_MARKERS = (
+    "just a moment",
+    "cf-mitigated",
+    "challenge-platform",
+    "attention required",
+    "enable javascript and cookies",
+    "checking your browser",
+    "checking your browser before accessing",
+    "request unsuccessful. incapsula",
+    "access denied | akamai",
+    "access to this page has been denied",
+)
+
+
+def wayback_ok(url: str) -> bool:
+    """Ask the Wayback Machine whether the URL ever existed.
+
+    Used as the tie-breaker for bot-walled hosts: Cloudflare answers a 403
+    challenge for a real article AND for a path that never existed, so the
+    status code alone cannot tell them apart. A snapshot means the page is
+    real; no snapshot means the URL is genuinely dead.
+    """
+    api = "https://archive.org/wayback/available?url=" + urllib.parse.quote(url, safe="")
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA}, method="GET")
+        req = urllib.request.Request(api, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=25, context=CTX) as r:
+            data = json.loads(r.read().decode("utf-8", "ignore"))
+    except Exception:
+        return False
+    return bool(data.get("archived_snapshots", {}).get("closest"))
+
+
+def url_ok(url: str) -> bool:
+    """True when a real reader would reach the page.
+
+    2xx/3xx resolves. A 403 whose body is a bot-wall interstitial means the
+    host is up but urllib is not a browser, so the URL is re-checked against
+    the Wayback Machine before being accepted — Cloudflare serves the same
+    challenge for dead paths. Genuine 404/410 and unresolvable hosts fail.
+    """
+    headers = {
+        "User-Agent": UA,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+    }
+    try:
+        req = urllib.request.Request(url, headers=headers, method="GET")
         with urllib.request.urlopen(req, timeout=20, context=CTX) as r:
             return 200 <= r.status < 400
     except urllib.error.HTTPError as e:
-        return 200 <= e.code < 400
+        if 200 <= e.code < 400:
+            return True
+        if e.code in (403, 401, 429):
+            try:
+                body = e.read().decode("utf-8", "ignore").lower()
+            except Exception:
+                return False
+            if any(m in body for m in BOT_WALL_MARKERS):
+                return wayback_ok(url)
+        return False
     except Exception:
         return False
 
