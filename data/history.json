@@ -13048,5 +13048,420 @@
   "first_seen": "2026-12-05T08:01:01.615260+00:00",
   "first_seen_date": "2026-12-05",
   "title": "LEAK SITE: marinercapital.com (US) claimed by SCARLETTGROUP"
+ },
+ "073d31a75300db8a": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Mixpanel discloses new security breach impacting customers"
+ },
+ "8b1d55cd8a9ca80d": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
+ },
+ "625d4108366e24c7": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "GL.iNet admits using reverse shells on routers during breach response"
+ },
+ "9e3ef0876c9272f1": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "CTM360: Fake Google Play and App Store pages push casino scams"
+ },
+ "f098679c04e9dde2": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+ },
+ "aa188b31933eec62": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+ },
+ "f1e1d77264da015b": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "The State of Cybersecurity in the Age of AI"
+ },
+ "d022f31d37327713": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+ },
+ "dd44b28479c8ad2d": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "How Frontier Models Change Everything & Nothing About Cybersecurity"
+ },
+ "a2ceca2c1e9aa32d": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "A Security Skeptic's Guide to Frontier Model Speculation"
+ },
+ "b8a5a987a5de054b": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Greece takes tax portal offline after cyberattack on government systems"
+ },
+ "312f84ef313012e5": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "BreachForums leak was copied on handover day in August, not stolen in November"
+ },
+ "d53a12d8523ff680": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure"
+ },
+ "b6bf5165c1d75708": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog"
+ },
+ "d7afeaa498414849": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Data on 110,000 at Hong Kong accounting body offered for US$300 on dark web - South China Morning Post"
+ },
+ "6a8161375810d3e0": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "600 Million Fake Records in a Honeypot for Hackers - KarloBag.eu"
+ },
+ "67d295a33f3a390c": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Hong Kong accounting body data breach exposes 110,000 people’s records - Beinsure"
+ },
+ "8bca56973ea0ed46": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "This browser gives up convenience for privacy, and that’s the point - MakeUseOf"
+ },
+ "ff1d5a19883dfb53": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "AstraZeneca hacked? Inception claims data on 751,000 patients - Pasquale Pillitteri"
+ },
+ "024b9942986f06ba": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Extortion gang emails LifeStance patients a link to leaked data - Malwarebytes"
+ },
+ "08915badb9597891": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Nearly 8 Out of 10 People Warned by the FBI Had No Idea They Were Investment-Scam Victims. 8 Red Flags to Watch for - Money Talks News"
+ },
+ "e05b533c1e857a9a": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Swiss pharma giant Roche Group hit by cyberattack - SWI swissinfo.ch"
+ },
+ "6b02375d59527a5f": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "PayoutsKING Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "8c2a5e91b7d7af3d": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Work-From-Home Safety Tips: Protect Your Devices and Data - Cybernews"
+ },
+ "ac253543a620af16": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "348bf1286ffd31a8": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Global Secret Group Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "ababf0bd0356f776": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "DEVELOPMENT: Demolition begins after dark at 2255 Harbor Avenue SW - West Seattle Blog..."
+ },
+ "e3617ed4a8255e60": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Looksmaxxing Star Clavicular Blasts Bitcoin as Broken Math - Cryptonews.net"
+ },
+ "0356b8d039a96ca2": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "NH News Briefs 12-5-2026 - The Pulse of NH"
+ },
+ "3769d44d0b430628": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Agentic Offensive Frameworks: How To Act On CISA's AOF Alert - Cyble"
+ },
+ "40e7eb4282369736": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Inside The Rise Of “Dark Nutrition”, The Wellness World’s Controversial New Food Trend - British Vogue"
+ },
+ "48967df5568953e9": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Succession Turns Into a Blood Sport in Official Trailer for Guy Ritchie's 'Wife & Dog' - Hypebeast"
+ },
+ "bc8d592257f1a16e": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "'Very disappointing' - Virgil van Dijk reflects on Liverpool's defeat at Chelsea - Liverpool FC"
+ },
+ "056cc15e52fcb310": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "The Gallerist on Netflix: Natalie Portman and Jenna Ortega in a dark comedy about a body turned into art - KarloBag.eu"
+ },
+ "188c9500545bc354": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Tickets go live for ICC Women’s Champions Trophy 2027 - ICC"
+ },
+ "065426b01dc76bda": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Woolworths, Monash IVF confirm breaches on same day - Pickr"
+ },
+ "469a6655ec444af6": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "30 best ecommerce websites examples (2026) - Hostinger"
+ },
+ "beadc4adfd6dadfd": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Economy Lawsuit Williams Hill: Full 2026 Case Guide Update - LawFold.com"
+ },
+ "fed7aa56ce1d2ed5": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Falkirk - Dundee Football Club - Official Website"
+ },
+ "fb5e7c4969b55934": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "AI Scams, Data Leaks, and Deepfakes: Why Now Is the Time to Upgrade Your Digital Security - Tech Junkie"
+ },
+ "4af65625a879255e": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "RCMP closes dark-web vendor site peddling designer drugs from Richmond and Vancouver - Link Newspaper"
+ },
+ "236493da4b6579cb": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "What’s Fueling the Bitcoin Crash: AI Threats, Bear Market, or Something Else? - The Crypto Times"
+ },
+ "4f0f367415c4595b": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Crypto Market Bleeds 12.6% in a Day Hitting 1.7T Market Cap - The Crypto Times"
+ },
+ "6b6424cb8734c365": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Crypto Market Crash: STABLE, MemeCore, Mantle, Monero Lead Losses - The Crypto Times"
+ },
+ "19eae0c7f61e1ac3": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Tether’s USDT Market Cap Tops Ethereum’s as ETH Slides 14% in 24 Hours - The Crypto Times"
+ },
+ "c77c3004f026e98b": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Solana Bull Kyle Samani Sells $9.7 Million in SOL Amid Price Slides - The Crypto Times"
+ },
+ "982b57dd2ae4a9fb": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "DFINITY Founder Blames ‘Quantum Safety Mania’ for Crypto Market Rout - The Crypto Times"
+ },
+ "70c92ebb01ff3b5d": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Google Chrome Sets March 15, 2027, Deadline for ECDSA P-256 Certificate Authority Changes - The Crypto Times"
+ },
+ "62e156979564ad09": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Starknet’s STRK Jumps 38% as Wider Crypto Market Declines 14% - The Crypto Times"
+ },
+ "8f6a59e7276bfd78": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Crypto Market Crash: Fear and Greed Index Hits All-Time Low - The Crypto Times"
+ },
+ "796b7826f73af537": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Did Satoshi Nakamoto Move 50 BTC Amid Market Crash?: Fact Check - The Crypto Times"
+ },
+ "93fa3a3c034101d1": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Dark skies ahead? Storm system nears Polokwane - The Citizen"
+ },
+ "ecfe5f645876acd4": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims - TechRadar"
+ },
+ "11ac3ae840b76ecb": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Spatial Markovianity May Simplify Quantum Circuit Simulation - Quantum Zeitgeist"
+ },
+ "d3fb81170aea7290": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "New Quantum Method Builds Shorter Circuits For Boson Models - Quantum Zeitgeist"
+ },
+ "af6f269d07a23714": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "OpenEMR Eight CVEs Exploited, VulnCheck Reports: Update to 8.5.0 - Rescana"
+ },
+ "cebff685ed3afd69": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks - The Hacker News"
+ },
+ "d42cf34ebebcf568": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Canada warns of two exploited security flaws in Veeam - Observatorio Blockchain"
+ },
+ "c38680bae1113fb0": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities c... - Security Affairs"
+ },
+ "949e72b1c4fe1707": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation - The Hacker News"
+ },
+ "54d34fe8a8909d7e": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Microsoft Azure API Management, exploited vulnerability CVE-2026-139934 with CVSS 9.8 - Meteora Web"
+ },
+ "3a9ddf4e005805a1": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "TeamCity software exploited one day after the advisory - Observatorio Blockchain"
+ },
+ "35227f7ff3c0a0b2": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Acronis Backup CVE-2026-87887 Exploited, What to Do - Meteora Web"
+ },
+ "532738a351b3468f": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Veeam: Hackers are actively exploiting two critical vulnerabilities - SecNews.gr"
+ },
+ "4cdd36f747ddd277": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Simulated quantum algorithm improves electricity theft detection on synthetic smart-grid data - Bioengineer.org"
+ },
+ "791235c447cd7e27": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "A large-scale multi-organoid benchmark for detection and segmentation - Nature"
+ },
+ "52a73e6a0f2ea147": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "An imaging method maps liver lipid characteristics to reveal cancer-associated changes - EurekAlert!"
+ },
+ "5d857368b91032e6": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "AI In Cancer Statistics By Market Size And Revenue (2026) - TechnoTrenz"
+ },
+ "08dd1bdbd3422e59": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: unknown victim (US) claimed by EMPERADOR"
+ },
+ "a71323b8c5224eb0": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: mudajaya.com (MY) claimed by LAMASHTU"
+ },
+ "499f3fdfeb2b7783": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: None (US) claimed by VEXY RANSOMWARE"
+ },
+ "e16fcb7a83c066fe": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: hunzagroup.com (PK) claimed by LAMASHTU"
+ },
+ "097bfc3bdf6b47f0": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: unknown victim (US) claimed by WALLSTREET"
+ },
+ "b5aff245274cf3d4": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: unknown victim (US) claimed by AKIRA"
+ },
+ "40e79bde748429e2": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: bloomapp.com (US) claimed by KOTIK"
+ },
+ "46566e0da0c358d9": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: superyachtcrew.io (IO) claimed by H4X0R LAAB"
+ },
+ "46eef1441e4eb29b": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: unknown victim (TR) claimed by SOULGROUP"
+ },
+ "331b75a8f2269361": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: ochsner.org (US) claimed by REDWIRE"
+ },
+ "7ef17516ca6530ca": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: graphicpkg.com (US) claimed by TAKAHASHI"
+ },
+ "2cfe0d7dd9460684": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: www.enteracloud.com (US) claimed by QILIN"
+ },
+ "f09834c3c6041cfb": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: www.zyca.com.au (AU) claimed by QILIN"
+ },
+ "e7319cd177240605": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: www.ncmcivil.com (GB) claimed by QILIN"
+ },
+ "324fd04f9ab41c84": {
+  "first_seen": "2026-12-06T08:01:03.461177+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "LEAK SITE: specialty-hospital.com (??) claimed by SCARLETTGROUP"
  }
 }

@@ -280,6 +280,58 @@ def rss_items(url: str, source: str, default_cat: str | None = None) -> list[dic
     return out
 
 
+def wp_json_items(base: str, source: str, default_cat: str | None = None, per_page: int = 30) -> list[dict]:
+    """Fallback collector for WordPress sites whose RSS feed is behind a bot wall.
+
+    Cloudflare gates the HTML/RSS surface with a 403 "Just a moment..." challenge
+    but usually leaves the WordPress REST API open, so the same articles come
+    back as structured JSON from /wp-json/wp/v2/posts.
+    """
+    url = (
+        f"{base.rstrip('/')}/wp-json/wp/v2/posts"
+        f"?per_page={per_page}&_fields=id,date,date_gmt,link,title,excerpt"
+    )
+    try:
+        raw = fetch(url, headers={"Accept": "application/json"})
+    except Exception as e:
+        note_error(f"{source} (wp-json): {type(e).__name__} {e}")
+        return []
+    try:
+        posts = json.loads(raw.decode("utf-8", "ignore"))
+    except Exception as e:
+        note_error(f"{source} (wp-json): bad json {e}")
+        return []
+    if not isinstance(posts, list):
+        note_error(f"{source} (wp-json): unexpected payload")
+        return []
+
+    out: list[dict] = []
+    for p in posts:
+        if not isinstance(p, dict):
+            continue
+        title = clean((p.get("title") or {}).get("rendered"), 220)
+        link = (p.get("link") or "").strip()
+        desc = clean((p.get("excerpt") or {}).get("rendered"), 460)
+        stamp = (p.get("date_gmt") or p.get("date") or "").strip()
+        if stamp.endswith("Z"):
+            stamp = stamp[:-1]
+        d = parse_date(stamp + "Z") if stamp else None
+        if not title or not link:
+            continue
+        out.append(
+            {
+                "title": title,
+                "url": link,
+                "summary": desc,
+                "source": source,
+                "published": d.isoformat() if d else None,
+                "category": categorise(title + " " + desc, default_cat or "redteam"),
+                "origin": "feed",
+            }
+        )
+    return out
+
+
 def google_news(query: str, source: str, default_cat: str) -> list[dict]:
     q = urllib.parse.quote(query)
     url = f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
@@ -508,6 +560,12 @@ FEEDS = [
     ("https://feeds.feedburner.com/TheHackersNews", "HackerNews (burner)", "redteam"),
 ]
 
+# Feeds whose RSS surface sits behind a bot wall: if the RSS fetch fails,
+# fall back to the WordPress REST API on the same host.
+WP_JSON_FALLBACKS = {
+    "Horizon3": "https://www.horizon3.ai",
+}
+
 GNEWS = [
     ("dark web OR darknet OR leak site OR infostealer when:2d", "GNews: darkweb", "darkweb"),
     ("ransomware attack OR extortion OR data leak victim when:2d", "GNews: ransomware", "ransomware"),
@@ -531,10 +589,25 @@ def main() -> int:
     def run_feed(args):
         url, source, cat = args
         try:
-            return rss_items(url, source, cat)
+            items = rss_items(url, source, cat)
         except Exception as e:
             note_error(f"{source}: {type(e).__name__} {e}")
-            return []
+            items = []
+        base = WP_JSON_FALLBACKS.get(source)
+        if base and not items:
+            # RSS is walled off — try the site's WordPress REST API instead.
+            alt = wp_json_items(base, source, cat)
+            if alt:
+                # The fallback recovered the feed, so drop the RSS error note.
+                # Matched by prefix, not by index: ERRORS is shared across
+                # collector threads and index-based deletion could drop
+                # another feed's error.
+                for i in range(len(ERRORS) - 1, -1, -1):
+                    if ERRORS[i].startswith(source + ":") or ERRORS[i].startswith(source + " ("):
+                        del ERRORS[i]
+                print(f"  ~ {source}: RSS blocked, wp-json fallback gave {len(alt)} items")
+                return alt
+        return items
 
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
         for res in ex.map(run_feed, FEEDS):
