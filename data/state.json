@@ -1,20 +1,18 @@
 {
- "generated": "2026-12-06T08:01:03.461177+00:00",
- "date": "2026-12-06",
- "total": 326,
- "new": 83,
- "returning": 243,
+ "generated": "2026-12-07T08:01:02.031448+00:00",
+ "date": "2026-12-07",
+ "total": 273,
+ "new": 100,
+ "returning": 173,
  "per_category": {
-  "ransomware": 90,
-  "darkweb": 56,
-  "exploits": 105,
-  "redteam": 35,
-  "actors": 19,
+  "ransomware": 81,
+  "darkweb": 50,
+  "exploits": 87,
+  "redteam": 18,
+  "actors": 16,
   "defense": 10,
   "tooling": 11
  },
- "errors": [
-  "Horizon3: HTTPError HTTP Error 403: Forbidden"
- ],
- "history_size": 2693
+ "errors": [],
+ "history_size": 2795
 }

@@ -671,13 +671,21 @@ def main() -> int:
         h = it["hash"]
         if h in history:
             it["first_seen"] = history[h].get("first_seen")
+            it["first_seen_date"] = history[h].get("first_seen_date")
             it["age_days"] = round((NOW - dt.datetime.fromisoformat(history[h]["first_seen"])).total_seconds() / 86400, 1)
-            returning.append(it)
         else:
             it["first_seen"] = NOW.isoformat()
+            it["first_seen_date"] = TODAY
             it["age_days"] = 0.0
             history[h] = {"first_seen": NOW.isoformat(), "first_seen_date": TODAY, "title": it["title"][:160]}
+        # NEW means "first seen on today's briefing", NOT "absent from the
+        # ledger". Keying it off the ledger makes the count collapse on a
+        # second run the same day — and on the Actions re-collect, which
+        # runs against a history.json that already holds today's items.
+        if it.get("first_seen_date") == TODAY:
             new_items.append(it)
+        else:
+            returning.append(it)
 
     hist_path.write_text(json.dumps(history, indent=1, ensure_ascii=False))
     (DATA / "archive" / f"{TODAY}.json").write_text(json.dumps({"generated": NOW.isoformat(), "items": clean_items}, indent=1, ensure_ascii=False))

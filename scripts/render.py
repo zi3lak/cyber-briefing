@@ -102,13 +102,19 @@ def pick_summary(it: dict) -> str:
     return s
 
 
-def item_card(it: dict, idx: int) -> str:
+def item_card(it: dict, idx: int, today: str = "") -> str:
     cat = it.get("category", "redteam")
     url = it.get("url", "")
     title = it.get("title", "")
     src = it.get("source", "")
     pub = it.get("published")
-    fresh = it.get("age_days", 0) == 0 and it.get("first_seen")
+    # NEW = first seen on today's briefing. Using age_days == 0 instead makes
+    # the badge flip to AGAIN hours later, so the page's own NEW count and
+    # its badge count disagree depending on when it was rendered.
+    fresh = bool(it.get("first_seen")) and (
+        (today and it.get("first_seen_date") == today)
+        or (not today and it.get("age_days", 0) == 0)
+    )
     badge = "NEW" if fresh else "AGAIN"
     face = caric.caricature(it.get("hash", str(idx)), 66, "face")
     return f"""<article class="card" data-cat="{e(cat)}">
@@ -127,7 +133,7 @@ def item_card(it: dict, idx: int) -> str:
 </article>"""
 
 
-def section(cat_id: str, items: list[dict], limit: int = 12) -> str:
+def section(cat_id: str, items: list[dict], limit: int = 12, today: str = "") -> str:
     title = {
         "ransomware": "RANSOMWARE &amp; EXTORTION",
         "darkweb": "DARK WEB UNDERGROUND",
@@ -139,7 +145,7 @@ def section(cat_id: str, items: list[dict], limit: int = 12) -> str:
     }[cat_id]
     icon = art.icon(CAT_ICON[cat_id], 58, "ic sec-ic")
     blurb = CATEGORY_BLURB[cat_id]
-    cards = "\n".join(item_card(it, i) for i, it in enumerate(items[:limit]))
+    cards = "\n".join(item_card(it, i, today) for i, it in enumerate(items[:limit]))
     if not cards:
         cards = '<p class="empty">Nothing on the radar today. Even the sea is quiet.</p>'
     # section portrait — a distinct face for every category
@@ -430,10 +436,11 @@ def build(feed: dict, intel: list[dict]) -> str:
 
     gen = feed.get("generated")
     gdt = dt.datetime.fromisoformat(gen) if gen else dt.datetime.now(dt.timezone.utc)
+    today = feed.get("date") or gdt.strftime("%Y-%m-%d")
     newn = feed.get("new_count", 0)
     total = feed.get("total", len(all_items))
 
-    secs = "\n".join(section(c, buckets.get(c, []), limit=12) for c in CAT_ORDER)
+    secs = "\n".join(section(c, buckets.get(c, []), limit=12, today=today) for c in CAT_ORDER)
 
     nav = "\n".join(
         f'<a href="#cat-{c}">{CATEGORY_BLURB and CAT_TAG.get(c,"INT")} {c.upper()}<span> {len(buckets.get(c,[]))}</span></a>'

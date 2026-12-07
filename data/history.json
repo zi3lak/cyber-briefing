@@ -13463,5 +13463,515 @@
   "first_seen": "2026-12-06T08:01:03.461177+00:00",
   "first_seen_date": "2026-12-06",
   "title": "LEAK SITE: specialty-hospital.com (??) claimed by SCARLETTGROUP"
+ },
+ "3364cbc6075a2bf7": {
+  "first_seen": "2026-12-06T08:25:29.591944+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "H3-2026-0093 (4HTTP2SHELL)"
+ },
+ "701305e2d609ceb6": {
+  "first_seen": "2026-12-06T08:25:29.591944+00:00",
+  "first_seen_date": "2026-12-06",
+  "title": "Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails - New York Post"
+ },
+ "dfe1df6408740553": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers"
+ },
+ "4e7f01f0c67fb19d": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Liberty Mutual investigates data breach after hackers email customers"
+ },
+ "dc45ba9d8a69896f": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Principal Financial Group hit by cyberattack, takes systems offline"
+ },
+ "5581ccb073d0cbf3": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "FBI urges automated defenses against AI-powered cyberattacks"
+ },
+ "91eef2c18e98a725": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Monash IVF data breach exposes fertility, patient data"
+ },
+ "ad774344921da511": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
+ },
+ "7bb5e10a0337130b": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
+ },
+ "bcaece66745601ee": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Transnet declares force majeure after cyber incident disrupts South African ports"
+ },
+ "e5e1afb7ec5a2daf": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11"
+ },
+ "57a350122dbf41e6": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 125"
+ },
+ "672bc8a10beb7d54": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Security Affairs newsletter Round 607 by Pierluigi Paganini – INTERNATIONAL EDITION"
+ },
+ "83ac93c2e8948159": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "How workflow changes increase agent security exposure"
+ },
+ "c8d14b0af412c385": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "What CISO board reporting should cover on strategy, exposure, and budget"
+ },
+ "b1ec8a57de332dce": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Zizmor: Open-source static analysis tool for CI/CD systems"
+ },
+ "b49f6241e4eb1948": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Want an AI agent to do something it refused? Put the request in its plan"
+ },
+ "ab5b6c4a2ff8ab8b": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "AI-run companies could copy themselves to dodge the law"
+ },
+ "29d4a687f354e963": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack"
+ },
+ "0cc28a1509085cde": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast"
+ },
+ "48d8d5d7c3505046": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web - ABC News & Headlines – Australian Broadcasting Corporation"
+ },
+ "ac5b5c0b5b8576d0": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web - The Guardian"
+ },
+ "86fdff61181eeecf": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hackers advertise 10.3 million Woolworths records on dark web - Insurance Business"
+ },
+ "38f6e1e661624325": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Data of 14 million Woolies shoppers for sale on Russian site - The Australian"
+ },
+ "d24c65dcfa82d840": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths Data Breach: 10.3 Million Customer Records Listed for Sale on Dark Web - BigGo Finance"
+ },
+ "3c738687123a4b28": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths customer data for sale on dark web after major breach - AFR"
+ },
+ "92eb8a54ed1bb4bd": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Is Woolworths Everyday Rewards data for sale on the dark web? A seller claims 10.3 million records - Nacionale"
+ },
+ "87c87653f915c6ea": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Details of 10.3m Woolworths customers for sale on dark web - Information Age | ACS"
+ },
+ "dfbd9d827f23aef0": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Liberty Mutual investigates data breach after hackers email customers - BleepingComputer"
+ },
+ "c79d3890cdfb3e08": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hackers list data of 10.3 million Woolworths customers for up to $200,000 on dark web, ABC reports - MLQ.ai"
+ },
+ "39cbfba9b53f022a": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "More than 10 million Aussies’ personal info for sale on dark web after Woolworths hack - Nine.com.au"
+ },
+ "d95f5401d0b2a18c": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Stolen Woolworths customer data ‘for sale’ on dark web - Inside Retail Australia"
+ },
+ "e3bd01304ba56430": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Liberty Mutual probes alleged insurance data breach - KarloBag.eu"
+ },
+ "40d10ee97c433c98": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Our Chicago: Cyberattacks And How To Protect Yourself after several incidents involving Cook County Courts, DoorDash - ABC7 Chicago"
+ },
+ "da2f32c4a8d99c5a": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Falcon Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "fb3daee468a9751e": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Home - Woolworths Group"
+ },
+ "d4e49290b8853d45": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths data sale signals 6 to 12 month cyber claims tail - Insurance Business"
+ },
+ "1911a106e150bea5": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Liberty Mutual probes vendor breach as hackers email customers - MLQ.ai"
+ },
+ "a48a615f63ded38f": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hackers used an Nvidia GPU driver flaw to breach NHN Cloud's Gwangju site - MLQ.ai"
+ },
+ "36e9e248cdd7cb87": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Unmasking HasanBroker: How a Single Deleted Message Exposed the Founder of a Cybercriminal Forum - DeXpose"
+ },
+ "9b06f3be40ad4af7": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Uncovered: inside the global supply chain of child abuse material - The Observer"
+ },
+ "4924d036c4f0caab": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "The Black Bull price today, ANSEM to USD live price, marketcap and chart - CoinMarketCap"
+ },
+ "2ee812bbdb724fdf": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "DoorDash data breach exposes personal info in AI attack - New York Post"
+ },
+ "a31700a29e891cfc": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths, the fresh hacks people, has issued a new statement as stolen customer data surfaces on the dark web - iTWire"
+ },
+ "665338a6144a697e": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Foxconn Cyberattack: $15M Demand, 55 GB Unconfirmed - shattered.io"
+ },
+ "383689a6faef1186": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths customer data appears on the dark web after hack - SMH.com.au"
+ },
+ "86ebfed4dfeb9922": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths warns customer details could be on dark web - https://aapnews.aap.com.au/"
+ },
+ "25c13bb9197ddf36": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hackers advertise personal data of 10.3 million Woolworths customers on dark web - RNZ"
+ },
+ "4a61417104c9f7ca": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Stolen personal data of Woolworths customers advertised on dark web | ABC News Top Stories - ABC News & Headlines – Australian Broadcasting Corporation"
+ },
+ "cebcca5ae7c915dc": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths breach: Customer details exposed as hackers claim to be selling data on dark web - 7NEWS"
+ },
+ "ab9a78d3bc666eb7": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Data of millions of Hongkongers circulates on the dark web amid surge in breaches - The Star"
+ },
+ "2e63327481bcf649": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web - eia.media"
+ },
+ "a63e870435724a83": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Operation targeting dark web Fentanyl traffickers is announced in Washington - The Lufkin Daily News"
+ },
+ "6dd74b8ca9021f3a": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "10.3 million Woolworths customer records up for sale on dark web - News24"
+ },
+ "a0b2e709697fc981": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths customer data allegedly published in dark web ad after hack - The Age"
+ },
+ "07de6dd58e13e22b": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Project Gutenberg returns after 19 days offline over link-spam attack - MLQ.ai"
+ },
+ "654bddd97c36b1d0": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "AI threats to markets are becoming real, Indian regulator says - The Edge Malaysia"
+ },
+ "b109760b0c1cb6ef": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Data of millions of Woolworths customers on the dark web - WAtoday"
+ },
+ "c963d6d8578772a6": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Microsoft Exchange OWA Zero-Day Exploited With No Exchange SE Patch Yet - MLQ.ai"
+ },
+ "83ca15a30abdd699": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Watch 9News Latest Stories - Season 2026 - Millions of Woolworths customers' data for sale on dark web - 9Now"
+ },
+ "dcdd5b3bd7fe1dae": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Report Says PII of Banks, Security Agencies in Nigeria are Circulating on Dark Web - Nigeria Communications Week"
+ },
+ "ea53dc831dc319e2": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Infostealers Hit 4,338 US Computers in November - Wisevoter"
+ },
+ "54e3e348fb1515c6": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Woolworths investigates dark web sale of millions of customer records after major data breach - The News International"
+ },
+ "3927644d5f203862": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Personal Data of 10.3 Million Woolworths Customers Advertised for Sale on Dark Web - SSBCrack"
+ },
+ "84669c6e8de13004": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Kaspersky identifies HiveMind backdoor in espionage campaign targeting Russia and Belarus - SC Media"
+ },
+ "cebaf351d1e164fe": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available - The Hacker News"
+ },
+ "cad8eda7d8a03989": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Hackers Exploit Critical Veeam Flaws Patched In August - Dataconomy"
+ },
+ "871682354cc9512e": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Microsoft Azure APIM Flaw Gets Dec. 7 Federal Secret-Rotation Mandate - MLQ.ai"
+ },
+ "19dd8c4e74d19d26": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Microsoft Exchange OWA Zero-Day CVE-2026-145693 Exploited, No Patch for Exchange SE Yet - Cyber Kendra"
+ },
+ "be8e9a4fdf4f53e0": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Acronis Patches Actively Exploited Backup Flaw - Wisevoter"
+ },
+ "21f255c598663e2f": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "AF-YOLO: a lightweight YOLO-based framework for water-body detection and instance segmentation in low-altitude remote sensing imagery - Nature"
+ },
+ "a5e88fb1cd0c2645": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Virtual puddles reveal hidden pavement damage for smarter parking lot maintenance - EurekAlert!"
+ },
+ "a611aa6cd0449dca": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Detecting WMI event subscription persistence with Sysmon Events 19 to 21 - Security Boulevard"
+ },
+ "ffed8a329309f7c3": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "Malicious URL Detection Using Random Forest - springerprofessional.de"
+ },
+ "4838dbef1a0c697c": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: unknown victim (US) claimed by EMPERADOR"
+ },
+ "eea7bc80c8009332": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: unknown victim (??) claimed by SPIRALS"
+ },
+ "e6e0b2cad3ab0a4c": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: lauderdalecounty.org (US) claimed by SOULGROUP"
+ },
+ "e2abdaccbd24974c": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: kotak.com (IN) claimed by MEDUSALOCKER"
+ },
+ "567165d0c5432326": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: learnboost.com (US) claimed by MEDUSALOCKER"
+ },
+ "e993ef12d694bcdd": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: unknown victim (CH) claimed by EMPERADOR"
+ },
+ "f26953603e69ded1": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: none (BE) claimed by VEXY RANSOMWARE"
+ },
+ "bb778f9ed968617c": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: unknown victim (AU) claimed by 2027 DATALEAKS"
+ },
+ "ffba1b17684c8ede": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: unknown victim (US) claimed by OBSOFT"
+ },
+ "ab08e62da3567a82": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: www.kisc.co.jp (JP) claimed by SPIRALS"
+ },
+ "06125f2a1c9c4b71": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: arnoldthomasbecker.com.au (AU) claimed by 2027 DATALEAKS"
+ },
+ "dd743c84c0d2106d": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: velocitytrade.com (AU) claimed by 2027 DATALEAKS"
+ },
+ "ae6179d2f860abaa": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: ackroydlegal.com (GB) claimed by 2027 DATALEAKS"
+ },
+ "fc49d7e714b1e409": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: ashtonslegal.co.uk (GB) claimed by 2027 DATALEAKS"
+ },
+ "9b08894fdcb8e322": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: connective.ca (CA) claimed by 2027 DATALEAKS"
+ },
+ "1d490cbe44246464": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: berrysmith.com (GB) claimed by 2027 DATALEAKS"
+ },
+ "351bdcd2f7eb017a": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: 42br.com (GB) claimed by 2027 DATALEAKS"
+ },
+ "fe9509e54020953d": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: none (ES) claimed by VEXY RANSOMWARE"
+ },
+ "da8c47c2d2ec158f": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM"
+ },
+ "4de39d27c77f6dd2": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: mountsinai.org (US) claimed by REDWIRE"
+ },
+ "75a914f57393683d": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: www.triangleindustries.com (US) claimed by QILIN"
+ },
+ "f8206bd8946e112f": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: www.spineinstitutefl.com (US) claimed by QILIN"
+ },
+ "2344b7e12d4cf556": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE:  www.wingertlaw.com (US) claimed by QILIN"
+ },
+ "3d926cd4fd563467": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE:  www.antonyanmiranda.com (AR) claimed by QILIN"
+ },
+ "76f2747511b36eca": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: www.sunlandrvresorts.com (US) claimed by QILIN"
+ },
+ "8fb39acac930b714": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: www.dmwplc.com (GB) claimed by QILIN"
+ },
+ "a9d1dd7817646ae2": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: www.centextlegal.com (US) claimed by QILIN"
+ },
+ "8edcb4122961a64b": {
+  "first_seen": "2026-12-07T08:01:02.031448+00:00",
+  "first_seen_date": "2026-12-07",
+  "title": "LEAK SITE: www.caseygerry.com (US) claimed by QILIN"
  }
 }
