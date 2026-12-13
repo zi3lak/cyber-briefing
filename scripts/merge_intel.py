@@ -63,6 +63,10 @@ BOT_WALL_MARKERS = (
     "request unsuccessful. incapsula",
     "access denied | akamai",
     "access to this page has been denied",
+    # SEC.gov blocks any UA without a declared company name/contact and
+    # answers 403 "Your Request Originates from an Undeclared Automated
+    # Tool". The filing is real — it only needs a declared UA.
+    "undeclared automated tool",
 )
 
 

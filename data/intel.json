@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:08:01.410695+00:00",
+ "generated": "2026-12-13T08:15:49.676730+00:00",
  "findings": [
   {
    "agent": "athena",
@@ -55,6 +55,17 @@
    "date": "2026-12-11",
    "comment": "N0n claimed the UK classifieds site on its leak site Dec 9, and two days later Gumtree quietly confirmed names, emails and hashed passwords walked out the door - claim to confirmation in under 48 hours, a new speed record for corporate denial.",
    "hash": "5aacbb3df0155ba2"
+  },
+  {
+   "agent": "athena",
+   "beat": "ransomware",
+   "ticker": "IBC",
+   "title": "TEXAS BANK PARENT FILES 8-K OVER SOCIAL-ENGINEERED EXTORTION",
+   "source": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm",
+   "date": "2026-12-08",
+   "comment": "No ransomware needed when ye can sweet-talk one employee into handin' over customer SSNs - International Bancshares learned extortion don't require encryption, just good manners from the crook.",
+   "hash": "633ecd94b129e42f"
   },
   {
    "agent": "iris",
@@ -268,7 +279,7 @@
  ],
  "dropped": {
   "duplicate": 6,
-  "url_dead": 1,
+  "url_dead": 0,
   "bad_format": 0
  }
 }
