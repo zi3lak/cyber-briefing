@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:11:34.205478+00:00",
+ "generated": "2026-12-14T08:24:12.149338+00:00",
  "findings": [
   {
    "agent": "athena",
@@ -137,6 +137,17 @@
    "agent": "orion",
    "beat": "defense",
    "ticker": "TICKER",
+   "title": "WEAXOR RIDES NEMESIIS",
+   "source": "Sophos X-Ops",
+   "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+   "date": "2026-12-11",
+   "comment": "Sophos catches ARTEX AI crews, EDR killers and now Weaxor ransomware boarding ships via NemesIIS, with stolen machine keys that keep working on patched servers. Patching alone be a leaky boat, ye landlubbers.",
+   "hash": "291a42572d0c515f"
+  },
+  {
+   "agent": "orion",
+   "beat": "defense",
+   "ticker": "TICKER",
    "title": "FORTIMANAGER IOCS PUBLISHED",
    "source": "SOCRadar Blog",
    "url": "https://socradar.io/blog/fortimanager-cve-2026-147577-pan-os-cve-2026-0342-exploited/",
@@ -246,6 +257,17 @@
   {
    "agent": "vulcan",
    "beat": "exploits",
+   "ticker": "VITE-HAVOC",
+   "title": "DEV SERVER RCE HIDES SHELLCODE IN FAKE BATTERY DATA",
+   "source": "The CyberSec Guru (citing Unit 42)",
+   "url": "https://thecybersecguru.com/exploits/vite-cve-2026-140097-havoc-c2-exploitation/",
+   "date": "2026-12-12",
+   "comment": "Attackers stuffed a Havoc C2 implant into a TSV table dressed up as battery chemistry stats - proof devs leaving --host open to the world deserve the cursed loot they find.",
+   "hash": "5d58665c98781316"
+  },
+  {
+   "agent": "vulcan",
+   "beat": "exploits",
    "ticker": "FORTIMANAGER-BYPASS",
    "title": "AUTH BYPASS LETS STRANGERS RUN COMMANDS, NO LOGIN NEEDED",
    "source": "BleepingComputer",
@@ -279,7 +301,7 @@
  ],
  "dropped": {
   "duplicate": 8,
-  "url_dead": 2,
+  "url_dead": 0,
   "bad_format": 0
  }
 }

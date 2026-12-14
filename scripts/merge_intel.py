@@ -88,13 +88,57 @@ def wayback_ok(url: str) -> bool:
     return bool(data.get("archived_snapshots", {}).get("closest"))
 
 
+def site_api_ok(url: str) -> bool:
+    """Ask the site's own API/feed whether the article exists.
+
+    A bot-walled host answers 403 for a real article AND for a path that
+    never existed, and a freshly published article often has no Wayback
+    snapshot yet (the archive lags by days). The site's own WordPress REST
+    API and RSS feed are not behind the wall, so they can confirm the
+    article: a slug that resolves to a post, or the exact URL appearing in
+    the feed, means the page is real.
+    """
+    p = urllib.parse.urlsplit(url)
+    host, path = p.netloc, p.path
+    if not host or not path:
+        return False
+
+    slug = path.rstrip("/").split("/")[-1]
+    if slug:
+        api = f"https://{host}/wp-json/wp/v2/posts?slug={urllib.parse.quote(slug)}&per_page=1"
+        try:
+            req = urllib.request.Request(api, headers={"User-Agent": UA, "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=15, context=CTX) as r:
+                data = json.loads(r.read().decode("utf-8", "ignore"))
+            if isinstance(data, list) and data:
+                link = (data[0] or {}).get("link", "") if isinstance(data[0], dict) else ""
+                if not link or urllib.parse.urlsplit(link).path.rstrip("/") == path.rstrip("/"):
+                    return True
+        except Exception:
+            pass
+
+    try:
+        req = urllib.request.Request(f"https://{host}/feed/", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20, context=CTX) as r:
+            body = r.read(800000).decode("utf-8", "ignore").lower()
+        needle = (host + path.rstrip("/") + "/").lower()
+        if needle and needle in body:
+            return True
+    except Exception:
+        pass
+    return False
+
+
 def url_ok(url: str) -> bool:
     """True when a real reader would reach the page.
 
     2xx/3xx resolves. A 403 whose body is a bot-wall interstitial means the
     host is up but urllib is not a browser, so the URL is re-checked against
-    the Wayback Machine before being accepted — Cloudflare serves the same
-    challenge for dead paths. Genuine 404/410 and unresolvable hosts fail.
+    the Wayback Machine and the site's own API/feed before being accepted —
+    Cloudflare serves the same challenge for dead paths. A timeout or a
+    dropped connection is not proof of death either: slow hosts (Sophos)
+    time out while serving the page fine, so those fall through to the same
+    tie-breakers. Genuine 404/410 and unresolvable hosts fail.
     """
     headers = {
         "User-Agent": UA,
@@ -112,12 +156,16 @@ def url_ok(url: str) -> bool:
             try:
                 body = e.read().decode("utf-8", "ignore").lower()
             except Exception:
-                return False
+                body = ""
             if any(m in body for m in BOT_WALL_MARKERS):
-                return wayback_ok(url)
+                return wayback_ok(url) or site_api_ok(url)
+            if e.code == 429:
+                # Throttled, not gone.
+                return wayback_ok(url) or site_api_ok(url)
         return False
     except Exception:
-        return False
+        # Timeout / reset / TLS wobble: the host may be slow, not dead.
+        return wayback_ok(url) or site_api_ok(url)
 
 
 def main() -> int:
