@@ -1,7 +1,5 @@
 # ATHENA — RANSOMWARE & EXTORTION
-AKIRA-TAKEDOWN | DOJ AND 12 NATIONS SINK AKIRA, LEAK SITE SAILS ON | U.S. Department of Justice | https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks | 2026-12-14 | Seized 300 servers, €3M in crypto, one bloke in Romania — and the gang's shingle is still swingin' online like nothin' happened, ye landlubbers.
-KAZU-ARREST | MOROCCO NABS KAZU OPERATOR OVER KIWI HEALTH-DATA HEIST | The Record (Recorded Future News) | https://therecord.media/ransomware-kazu-morocco-arrest | 2026-12-14 | One grunt in irons for the ManageMyHealth raid, 42 victims still unaccounted — ye don't sink a crew by catching the cabin boy.
-INCEPTION-DOUBLE | INCEPTION CREW CLAIMS CARVANA AND ARTHREX IN ONE BREATH | BreachNews | https://breachnews.com/breaches/carvana-arthrex-inception-leak-site-claim/ | 2026-12-13 | 1.8TB o' Carvana and 731GB o' Arthrex, SSNs and bank numbers included, deadline o' the 15th — a two-for-one plunder and neither company's said a word.
-SHARD-TCEQ | FRESH GANG "SHARD" CLAIMS TEXAS ENVIRO AGENCY, STATE STAYS MUM | BreachNews | https://breachnews.com/ransomware/tceq-shard-ransomware-data-leak-claim/ | 2026-12-13 | Agency's been dark since Dec 2, newcomer crew waves two blurry screenshots and calls it 692GB o' booty — convincing as a parrot readin' a map.
-NEMESIIS-RANSOM | NEMESIIS BUG TURNS UNPATCHABLE IIS BOXES INTO RANSOM FODDER | Huntress | https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet | 2026-12-12 | Over 3,000 orgs hit, Windows 2012 R2 boxes get a ".sorry" extension and a README begging for Tox chat — Microsoft stopped patchin' these hulks in October, savvy.
-FALCON-VALMET | FALCON CREW BOARDS FINNISH MANUFACTURER VALMET, GIVES 3 DAYS | HookPhish | https://www.hookphish.com/blog/ransomware-group-falcon-hits-valmet-oyj/ | 2026-12-12 | A three-day ultimatum tossed at a Finnish industrial giant — standard extortion theater, no proof o' the loot shown yet.
+
+API Error: 400 [1211][Unknown Model, please check the model code.][202612161933507271328853a8466c]
+
+Claude Code doesn't recognize the model "opencode-go/glm-5.3", so it assumes a context window of 1m tokens. Update Claude Code, or see https://code.claude.com/docs/en/model-config#correct-the-window-for-a-gateway-or-custom-model-id to set the window.

@@ -18018,5 +18018,1075 @@
   "first_seen": "2026-12-15T12:28:34.601191+00:00",
   "first_seen_date": "2026-12-15",
   "title": "LEAK SITE: mdot.ms.gov (US) claimed by PEAR"
+ },
+ "0cd4b975df2107d8": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "AI Attack Tools are Making Margin Calls on Tech Debt"
+ },
+ "7a7ddd950bde1aa7": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Microsoft fixes Windows Hello issues caused by December updates"
+ },
+ "d3c9f73531034367": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Allstate blames service disruptions on AI-driven cyberattacks"
+ },
+ "309216d0ff75bbf8": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw"
+ },
+ "79a0197c49bdeb75": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Insurance giant MetLife discloses breach of groups benefits portals"
+ },
+ "a419cb711117380f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
+ },
+ "41d630d5258cea03": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer"
+ },
+ "4a5cbe22d15d9044": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+ },
+ "a65f40badb3a84a1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Trend Micro discloses data breach after NemesIIS attacks"
+ },
+ "7d40dd3acab60ad2": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Cloud security: Credentials can be rotated, but trust can't"
+ },
+ "b43a1e63b868ab4e": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data"
+ },
+ "9cd3773eda46176a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login"
+ },
+ "0b3099a8972a8064": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
+ },
+ "773984361daae620": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
+ },
+ "c4b336d9fbac81e3": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC"
+ },
+ "73c1f7760b68cbe3": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses"
+ },
+ "4b43cdd0795e96e4": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+ },
+ "a1a1f75b44fb3e74": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
+ },
+ "ad7e331c714aefab": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS"
+ },
+ "75df222d1bc7eb85": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem"
+ },
+ "281cbaf143774ba7": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain"
+ },
+ "295ecbbda78bf038": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365"
+ },
+ "42824d8c9f254d3f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers"
+ },
+ "18a78ba3b0087d19": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny"
+ },
+ "beb81b13c1757d7a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Hackers target Israeli company with military ties in destructive cyberattack"
+ },
+ "665bf72647a1afbc": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw"
+ },
+ "9b1d6c13b24e728f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability"
+ },
+ "588f8d0a7c2652a8": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Chinese national charged for providing internet services to Myanmar scam compounds"
+ },
+ "5120f8d1728dda1e": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "MetLife confirms cyberattack that exposed data on employee benefits portals"
+ },
+ "ae327644249784f4": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens Polarion"
+ },
+ "fc62d00afcc2d58f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens COMOS"
+ },
+ "c8f6a3985bb4fd89": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens WIBU CodeMeter Runtime"
+ },
+ "350d7d43d4ef9120": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Schneider Electric PowerLogic Engineering Suite"
+ },
+ "57a015e57c78e306": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens SENTRON 7KT PAC1261 Data Manager"
+ },
+ "dfa9c6ad06e4588b": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog"
+ },
+ "85c5ca111c3f64d0": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens SIMATIC S7 PLCs Web Server"
+ },
+ "7f322e297b8e6f80": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System"
+ },
+ "cb9c6030bcc3f783": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Schneider Electric Google Brotli Decoder"
+ },
+ "7128efdaddfe18ef": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens SCALANCE LPE9403 and LPE9423"
+ },
+ "4bf2a762aac6202c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens debsbom"
+ },
+ "17f2de4a90350093": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens Tecnomatix Plant Simulation"
+ },
+ "4feb5d91e5597881": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens Building X Access for Android/iOS"
+ },
+ "5e13231e1b158d80": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Advance Care IP Nurse Call System"
+ },
+ "c27f5dd562b81f5a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens SIMATIC S7 PLCs Web Server"
+ },
+ "62a0caf93486211a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens Private Mendix Platform"
+ },
+ "664fe5971be10719": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens SIMATIC S7-1500"
+ },
+ "14da5d9236cc409c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Siemens SICAM FCM Configurator"
+ },
+ "85cd55e2c2cfe99c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Malcolm"
+ },
+ "2b173531128e047d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Mitsubishi Electric GX Works3"
+ },
+ "9e7871ce37ab56cc": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks"
+ },
+ "1b95a5ff9f708ab5": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog"
+ },
+ "01657c84fb65891d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack"
+ },
+ "8e3d19c11d42ae86": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants"
+ },
+ "0aa564cac7bfdb71": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers"
+ },
+ "84d0efed5ddd1242": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Allstate blames AI-driven cyberattacks for widespread system outages"
+ },
+ "572a925beeff97a2": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Askeal Starter brings AI and curated OSINT to security teams"
+ },
+ "37600121808758c6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails"
+ },
+ "683635cc3f859e92": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Three things a CISO should do when an AI agent goes live in 30 days"
+ },
+ "2a250bc9ee31a805": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "0security: Open-source AI security agents"
+ },
+ "e9519b1d243dbbb6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "One in ten chats with Google’s AI is about work, and your security team may not know"
+ },
+ "8cab03e932d728f6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "How to secure employee-built AI apps without banning them"
+ },
+ "8624fc6d9e804405": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Cyberattack attribution has a consistency problem"
+ },
+ "98b77a75b213ddb2": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code"
+ },
+ "81a3199616e91318": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2"
+ },
+ "e1d89182edb95fda": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Bridging PR and cyber research with Blake Thompson Heuer"
+ },
+ "775dce7a754bc375": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture"
+ },
+ "da455b413049cba0": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution"
+ },
+ "7bfdc2637c47e79d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For"
+ },
+ "e13177cc76d598d6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Why Qualys Scored Highest in All Categories in the 2026 GigaOm Radar for Patch Management"
+ },
+ "99d849645a074ded": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Hong Kong Data Breaches: What the 2026 Wave Teaches About API Security"
+ },
+ "b071a6544bcd9bf3": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Turn Exploitable Exposure Into Verified Progress"
+ },
+ "d5bce14d9dffa737": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "FBI arrests Kentucky State Trooper accused of attempted dark web purchase - FOX 56 News"
+ },
+ "3ab052cd4f0b2390": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Bellevue dark web fentanyl dealer sentenced to seven years in prison - Bellevue Reporter"
+ },
+ "79a51a5a9de5ffb1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Kansas Department of Labor shares more details on what caused the unemployment website to go dark - KMBC"
+ },
+ "d3b2cb544d175317": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Kentucky state trooper arrested on federal child sex abuse material charges - WKYT"
+ },
+ "5bddd7ea142eb28c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Kentucky State Police Trooper Charged with Intent to View Child Pornography - WNKY"
+ },
+ "de72fb52b56d7014": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CASH flags suspected data breach on defunct members website - China Labour Bulletin"
+ },
+ "de4196c0a1ab9d02": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Kentucky State Police trooper arrested on federal child sexual abuse material charge - WYMT"
+ },
+ "63409f03aa340147": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Safari has a new ‘Adaptive Dark Mode’ in iOS 27.3 that works on almost any website — here’s how to enable it - Tom's Guide"
+ },
+ "95947167760edace": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "After Nvidia, ransomware gang now says it breached Intel - Notebookcheck"
+ },
+ "80d3390cc83f73fd": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Breachsense Finds Dark Web Monitoring That Only Checks Email Addresses Misses 76% of Stolen VPN and Remote Access Passwords - 01net"
+ },
+ "05357ffffcd0ce62": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "South Korea's PlantiNet Wins ₩900 Million State-Funded Project to Track Illegal Sites with AI - BigGo Finance"
+ },
+ "89e02ad8e1c85387": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Top 10 MSSPs in the Western US in 2026 - SOCRadar"
+ },
+ "6b8aa04916324ff3": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Operation Dystopia: Inside the Akira Ransomware Takedown - SOCRadar"
+ },
+ "087263c5de64eb3a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Security scare at PSG as websites go dark - TechCentral"
+ },
+ "2a2be18cff0dc2fa": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "IAH647 Attacks Apollo in Confirmed Ransomware Incident - DeXpose"
+ },
+ "17e2cfe331ac0b99": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Top 10 MSSPs in Germany in 2026 - SOCRadar"
+ },
+ "bb833858ec37f991": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Kentucky State Police Trooper Arrested on Federal CSAM Charge - WVLC-99.9 FM"
+ },
+ "5dacf5c93ccca261": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Nestlé hack takes on a new dimension with the first lawsuits in the United States - Le Temps"
+ },
+ "4724c0665344df64": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Principal Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "cba349fd5840b64b": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Kentucky State Police trooper arrested, accused of accessing child pornography - Lexington Herald Leader"
+ },
+ "c300f7260538fb19": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Dark sky regulations take effect Jan. 1 for properties in unincorporated Routt County - SteamboatToday.com"
+ },
+ "5f91b744bd3f67d2": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "InterDent Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "e2c3b1d4c22028be": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Blue Nile Medical Center Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "1810b9eaebc7c80b": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Safari has a new ‘Adaptive Dark Mode’ in iOS 27.3 that works on almost any website - Yahoo Tech"
+ },
+ "7c64d4dc8b064ef2": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "iPhone 18 Pro Max colors: Case company shows rumored shades in product photos - Mashable"
+ },
+ "9c8a6dff02ea0f5c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "New Look latest retailer to be targeted in suspected cyber attack - National Technology News"
+ },
+ "5fba7753637001cb": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Never Been Hacked? Your Personal Data Could Still End Up on the Dark Web, Here’s Why - Newswav"
+ },
+ "567636d8b5396b41": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Apple launches a fierce campaign to remove leaked videos of the iPhone 18 Pro from X - آي-فون إسلام"
+ },
+ "71a69570abc2368f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Never Been Hacked? Your Personal Data Could Still End Up on the Dark Web, Here’s Why - world of buzz"
+ },
+ "9674fd7a2bb9957c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Akira Ransomware Servers Disrupted in 13-Country Operation, but Leak Site Reportedly Stayed Online - Tech Times"
+ },
+ "a7bd4d79aeb25473": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Booba Project ransomware hits 114 victims, mostly hospitals and towns - MLQ.ai"
+ },
+ "e29557ca8405df87": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CYFIRMA Report: Automotive Ransomware Leak-Site Listings Rose 48% in Q3 2026 · cyber.hendryadrian.com - Howl.Link"
+ },
+ "b82af6108a5ccb04": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Delta Air Lines Sued After Ransomware Group’s Data Theft Claim - openclassactions.com"
+ },
+ "32a14e6b56e0e670": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "The age of the \"Gentlemen\" attacker: Why countering ransomware demands a new defence playbook - Lifestyle & Tech"
+ },
+ "faa79449789f0586": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "What the UK National Cyber Action Plan and the EU’s AI Remediation Challenge Mean for Security Validation - Security Boulevard"
+ },
+ "ac767e7586882cb3": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Atoms Tunnel Through Holographic Y-junctions, Aiding Quantum Circuit Design - Quantum Zeitgeist"
+ },
+ "b37e8e1b53cd1f42": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Simulating Real Attackers To Test Enterprise Defenses: A Complete Guide To Cybersecurity Testing - Business Connect Magazine"
+ },
+ "941cfa741459c5e1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "How to Build a Threat Actor Profile for Your Organization​​ ​ - Recorded Future"
+ },
+ "9e09c644c52eca69": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Threat actor profiling: what Recorded Future published - OrcaRouter"
+ },
+ "9445ca0345f2d285": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks - The Hacker News"
+ },
+ "b9a15f1ca6697315": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day - SecurityWeek"
+ },
+ "8d1bd575bf0e129a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097) - Help Net Security"
+ },
+ "bdc9a87068f0bf4e": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "ONLYOFFICE Workspace Flaw Exploited to Run Commands Without a Login: Update Now - Rescana"
+ },
+ "eb40e66ed80ecab0": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets - The Register"
+ },
+ "70925a6fb7c99cc8": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "VMware vCenter CVE-2026-123903 exploited, patch now - Meteora Web"
+ },
+ "4502099ae8680979": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "vCenter CVSS 9.8 Flaw Now Exploited: Patch Now - shattered.io"
+ },
+ "4f297c58236ff93b": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "VMware vCenter CVE-2026-123903 Exploited: Restoring Trust in the vmdir Management Plane + Video - Howl.Link"
+ },
+ "5ebfc7066b61d526": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Flags Critical VMware vCenter Authentication Bypass Vulnerability Exploited in Attacks - GBHackers News"
+ },
+ "f72a816a8dda4c48": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Adds Two Actively Exploited Critical Flaws to KEV Catalog, Sets Friday Deadline for Federal Agencies - BigGo Finance"
+ },
+ "880f26d259d5ec33": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Self-spreading malware actively exploits critical CVE-2026-142748 vulnerability - TechGig"
+ },
+ "e92d5d41b300d2b9": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Warns of Critical VMware vCenter Vulnerability Exploited in Attacks - CyberSecurityNews"
+ },
+ "df9c24f2c915ee59": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack - SecurityWeek"
+ },
+ "22040dc16a58ece9": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "VMware vCenter CVE-2026-123903 Zero-Day Exploitation: Why Last Week’s VMSA-2026-0009 Patch Leaves Enterprise Hypervisors Exposed + Video - Howl.Link"
+ },
+ "6f91cbec12f66b25": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Trend Micro Confirms Customer Data Breach After NemesIIS Exploitation · cyber.hendryadrian.com - Howl.Link"
+ },
+ "19b655096a1fba6f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple - SecurityWeek"
+ },
+ "e49e6df1d3c56fff": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "AI-assisted hacker took over vCenter logins in under a second, Hive Pro says - MLQ.ai"
+ },
+ "60ef4277398a3537": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Flags Exploited VMware vCenter Flaw CVE-2026-123903 - ShiftDelete.Net"
+ },
+ "1a4fff1f51c8c1a4": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA warns of active exploit in ONLYOFFICE Workspace Linux servers - MLQ.ai"
+ },
+ "ee1fa4cbf7e90ebc": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Broadcom patches vCenter flaw that Mandiant says hackers exploited since September - Digg"
+ },
+ "81a81bcc45d72780": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Apple patches 347 vulnerabilities, including a flaw exploited against Chrome users - Crypto Briefing"
+ },
+ "99ae4b38688c237d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Adds Critical VMware vCenter and ONLYOFFICE Flaws to Exploited Vulnerabilities Catalog - news.lavx.hu"
+ },
+ "9b16c62bdf72707d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "December 2026 Patch Tuesday: 4 Zero-Days, 1,541 Flaws - shattered.io"
+ },
+ "2cb859ab5343b8dd": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities ... - Security Affairs"
+ },
+ "3bd930e85b1cbcdd": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw - BleepingComputer"
+ },
+ "b2809e1a6418b86b": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "NemesIIS Response Sends 21 Notices, but No Aggregate Recovery Total Is Established · cyber.hendryadrian.com - Howl.Link"
+ },
+ "fdd01e6afc231fdc": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Critical Windows NemesIIS vulnerability under active exploitation by hackers - TechGig"
+ },
+ "145124612dbc84e8": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "AI-assisted attacker exploited VMware vCenter flaw to steal SSO signing key, The Register reports - Crypto Briefing"
+ },
+ "fb9f688f93f88159": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Hackers Could Exploit Critical Fortinet FortiWeb Flaw to Create Admin Accounts Without Login - Cyber Press"
+ },
+ "e2893a9aa8da4b67": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CISA Adds Vite Development-Server Flaw to Known Exploited List - www.tokenpost.com"
+ },
+ "deecde5a99e70b53": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Hackers Exploit Critical Vite Bug To Steal AI Coding Keys - TechJuice"
+ },
+ "e4371b9fe9faa945": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "CVE-2026-141110: AI Agent exploits critical Citrix NetScaler vulnerability - SecNews.gr"
+ },
+ "56486792134a681e": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Oracle Patches 24-Year-Old Oracle24Shell Database Flaw That Needs No Login - www.cyberkendra.com"
+ },
+ "5a6d985c88d99d89": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "How Zscaler MDR Responded to NemesIIS in Real Time - Zscaler"
+ },
+ "b96e2d98a9e1efc2": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "How AI Complicates Pattern-Based Detection - Recorded Future"
+ },
+ "d30028c3ec11dd24": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Electronic warfare's next engineering challenge: Building adaptable systems for the contested spectrum - Military Aerospace"
+ },
+ "7ad8241c6f232ae3": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Chinese researchers turn cosmic particles into eyes for underground engineering - China Daily"
+ },
+ "77b8306186541e63": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "How Hidden Bot Networks Hijack Politics While Looking Authentic - IEEE Spectrum"
+ },
+ "cafd5ae883e1ae73": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS) - CrowdStrike.com"
+ },
+ "1c67992f597105bf": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Quantum Single-photon Detection Hits 415fs Resolution With Lock-in Technique - Quantum Zeitgeist"
+ },
+ "1578fee23603105d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Quantum Diamond Sensors Map 50Hz Fields In Lab Transformer - Quantum Zeitgeist"
+ },
+ "c195187eb1e2492d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Huntress: Cybercrime thriving as AI makes online scams difficult to detect - Australia"
+ },
+ "dbf1c76f6d773963": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "Bacteria-produced cellulose magnetized to extract PFOS from water - Daily Beirut"
+ },
+ "567791cb1e8b270a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "China Best Water Leak Detector Company ARIZA Showcases Advanced - openPR.com"
+ },
+ "a9b854c76660dab3": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "KEV: CVE-2026-142119 — ONLYOFFICE Workspace"
+ },
+ "df0e6da615529d31": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "KEV: CVE-2026-123903 — Broadcom VMware vCenter Server"
+ },
+ "7b9cdff3924d8780": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction"
+ },
+ "5b2e29bc0b8898a1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-rfgr-cjwv-66j6: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+ },
+ "2efa0ae818c37c3a": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-9q2g-22gh-hmgg: Coder VS Code extension allowed workspace settings to trigger command execution"
+ },
+ "390ff803fa85a1ba": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-c59h-fq4p-r36r: Mint HTTP/1 chunked response decoder allows unbounded memory consumption"
+ },
+ "6a1f29164ef8b38f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-vp5h-xh25-44wf: MPP EVM payment proofs can be replayed across challenges"
+ },
+ "36874054fb01e182": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-3jf7-33vc-hgf4: network-ai: APSAdapter fail-open signature verification enables privilege escalation"
+ },
+ "c2a7e42d1609cec1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication"
+ },
+ "58afa6c41f9cdb12": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "GHSA GHSA-jj2p-32j7-whj2: hpax: Unbounded HPACK integer decoding can cause CPU denial of service"
+ },
+ "23d848abc816b153": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: aereoleste.com.br (BR) claimed by RHYSIDA"
+ },
+ "862c3b056e48f3d7": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "2879ae3def064cb6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (??) claimed by SUB-ROSA"
+ },
+ "5f86047b25346622": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: vandapharma.com (US) claimed by VORTEX"
+ },
+ "bd2a15a3b0072a94": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "82f93ff56e042dea": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "a25765fd883c625b": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (US) claimed by VORTEX"
+ },
+ "428e92fc5047e07c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: lgclawoffice.com (US) claimed by WALLSTREET"
+ },
+ "0588d7233800f555": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: grupoprilux.com (ES) claimed by AOQIN"
+ },
+ "fb3dcfd6f49befa9": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: birddogmedia.com (??) claimed by SPIRALS"
+ },
+ "c3067f8bdae4efb9": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: megapalacehotel.com (MX) claimed by GORGONA"
+ },
+ "6a215201f82abd09": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: www.assuredstormwindow.com (US) claimed by PLAY"
+ },
+ "f59daa42f7eff8f7": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: www.nuso.cloud (CL) claimed by PLAY"
+ },
+ "15c231e8440a305e": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: www.wwwsco.com (GB) claimed by PLAY"
+ },
+ "81b3cb593ed09b3c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: www.alamode.com (US) claimed by PLAY"
+ },
+ "626440590a052d12": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: liveops.com (US) claimed by BRAINCIPHER"
+ },
+ "e700125c1e09b339": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: meadhunt.com (US) claimed by BRAINCIPHER"
+ },
+ "684ce0d2cf03c7b1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: nshealth.ca (CA) claimed by BRAINCIPHER"
+ },
+ "8d87f1bf13c15434": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: pelotongroup.com (GB) claimed by BRAINCIPHER"
+ },
+ "3e23cb6913ae1865": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: railpros.com (US) claimed by BRAINCIPHER"
+ },
+ "4537301445e58f9e": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: scentsy.com (US) claimed by BRAINCIPHER"
+ },
+ "b313dbca198609c2": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: sperohealth.com (US) claimed by BRAINCIPHER"
+ },
+ "f84b61ede13ab2ce": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: winona.edu (US) claimed by BRAINCIPHER"
+ },
+ "968dfe5d29cd2744": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: yp.ca (CA) claimed by BRAINCIPHER"
+ },
+ "8722ddaa927e034d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: montereyfinancial.com (US) claimed by BRAINCIPHER"
+ },
+ "3e9d36964d1f9963": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: curanahealth.com (US) claimed by BRAINCIPHER"
+ },
+ "f5663203dd7e6ef1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: uslawshield.com (US) claimed by BRAINCIPHER"
+ },
+ "3befbf4cfa45f0af": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: atlashp.com (BR) claimed by BRAINCIPHER"
+ },
+ "de885dd98df3e891": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: cantexcc.com (MX) claimed by BRAINCIPHER"
+ },
+ "3394198a6dcbd558": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: careoptionsforkids.com (US) claimed by BRAINCIPHER"
+ },
+ "89c0a5e95451b6a1": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: ccsmed.com (US) claimed by BRAINCIPHER"
+ },
+ "dd8fe920e324fba6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: ceenta.com (US) claimed by BRAINCIPHER"
+ },
+ "b4b3dcafed4598e6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: ecintl.com (US) claimed by BRAINCIPHER"
+ },
+ "be49291e1f15da62": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: flastergreenberg.com (US) claimed by BRAINCIPHER"
+ },
+ "7992d6713a57e5a4": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: gocitywide.com (US) claimed by BRAINCIPHER"
+ },
+ "13b3b1b9cb7e97b4": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: harrisonllp.com (US) claimed by BRAINCIPHER"
+ },
+ "e4e40f160eb587e6": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: hhfamily.com (??) claimed by BRAINCIPHER"
+ },
+ "a42d5974c57f36ef": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: aventon.com (US) claimed by LOCKBIT5"
+ },
+ "8913ebf5ff50fdd5": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM"
+ },
+ "f178df16f48605f7": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (??) claimed by PAYLOAD"
+ },
+ "86c3e320161b406c": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (FR) claimed by RHYSIDA"
+ },
+ "1e1a18a50e5d9786": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (CA) claimed by AZUR"
+ },
+ "65caa9511d39799e": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (BR) claimed by MEDUSALOCKER"
+ },
+ "f87b050789c5c07d": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (FR) claimed by TAKAHASHI"
+ },
+ "0fc62852ac5cbc56": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (US) claimed by TAKAHASHI"
+ },
+ "de1cf8749f495f3f": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: fijisportclub.ru (RU) claimed by GORGONA"
+ },
+ "244633a8df734ebb": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: welspun.com (IN) claimed by SCARLETTGROUP"
+ },
+ "6c88e8fff7ac67fd": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: www.teamdefinex.com (US) claimed by QILIN"
+ },
+ "b0778e2ee62b2dff": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: www.pskholding.com (TH) claimed by QILIN"
+ },
+ "7ea48ae2039c4b93": {
+  "first_seen": "2026-12-16T11:30:45.011331+00:00",
+  "first_seen_date": "2026-12-16",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM"
  }
 }
