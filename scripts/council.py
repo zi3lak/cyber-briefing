@@ -92,6 +92,10 @@ TICKER | one short uppercase title | source name | URL | date | one-sentence com
 
 CLAUDE = ["claude", "-p", "--model", "sonnet", "--permission-mode", "acceptEdits"]
 CLAUDE_ABL = ["claude", "-p", "--settings", "/home/cssltd/.claude-abliteration/settings.json"]
+# OpenCode GO (opencode.ai) — deepseek-v4.1-flash w subskrypcji GO ($10/mies.,
+# naliczane do allowance GO jako $0). GO wymaga naglowka sesji: Claude Code
+# wysyla natywny i GO go rozpoznaje, wiec nie trzeba wrappera.
+CLAUDE_ZEN = ["claude", "-p", "--settings", "/home/cssltd/.claude-opencode/settings.json"]
 KIMI = ["kimi", "-p"]
 KIMI_OR = ["kimi", "-m", "openrouter/kimi-k3", "-p"]
 KIMI_ZAI = ["kimi", "-m", "zai/glm-4.7", "-p"]
@@ -108,7 +112,7 @@ CODEX = ["codex", "exec", "--skip-git-repo-check"]
 #   ATHENA     claude / OpenRouter  (sonnet)
 #   VULCAN     codex  / OpenAI 1P
 #   IRIS       kimi   / Z.AI        (glm-4.7)
-#   PROMETHEUS claude / abliteration.ai
+#   PROMETHEUS claude / OpenCode GO (deepseek-v4.1-flash), abliteration fallback
 #   ORION      claude / Z.AI        (glm-5.3)
 #
 # Fallbacks exist for every agent: if the primary fails, the next command
@@ -117,7 +121,7 @@ AGENT_CMD = {
     "athena": CLAUDE,
     "vulcan": CODEX,
     "iris": KIMI_ZAI,
-    "prometheus": CLAUDE_ABL,
+    "prometheus": CLAUDE_ZEN,
     "orion": CLAUDE_ZAI,
 }
 
@@ -125,7 +129,7 @@ AGENT_FALLBACK = {
     "athena": [CLAUDE_ZAI],
     "vulcan": [CLAUDE],
     "iris": [KIMI_OR],
-    "prometheus": [CLAUDE],
+    "prometheus": [CLAUDE_ABL, CLAUDE],
     "orion": [CLAUDE],
 }
 
