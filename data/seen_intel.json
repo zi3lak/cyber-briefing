@@ -3106,5 +3106,93 @@
  "b6f26aa3fac45407": {
   "first_seen": "2026-12-23T08:23:36.722002+00:00",
   "title": "OFFICIAL PYPI SDK HIJACKED"
+ },
+ "7e22a05480257368": {
+  "first_seen": "2026-12-24T08:18:25.394034+00:00",
+  "title": "RHYSIDA AUCTIONS ND CREDIT UNION DATA FOR 70 BTC"
+ },
+ "b763f00bbd6657c6": {
+  "first_seen": "2026-12-24T08:18:25.458127+00:00",
+  "title": "SAFEPAY CLAIMS APPLE HEIST, SETS JAN 13 DEADLINE"
+ },
+ "a472476b19baf051": {
+  "first_seen": "2026-12-24T08:18:25.526300+00:00",
+  "title": "EVEREST DUMPS 16 LAW FIRMS AND INSURERS IN A DAY"
+ },
+ "9a5eda3cc725a695": {
+  "first_seen": "2026-12-24T08:18:25.605125+00:00",
+  "title": "N0N NAMES ALPHABET, DOORDASH, LYFT IN 22-VICTIM BROADSIDE"
+ },
+ "4ac14d93e8ecda21": {
+  "first_seen": "2026-12-24T08:18:26.150779+00:00",
+  "title": "DOJ charges ShinyHunters founders over BreachForums operation"
+ },
+ "04d85e8a686dbd6f": {
+  "first_seen": "2026-12-24T08:18:26.228220+00:00",
+  "title": "Card skimmer exfiltrates stolen card data over WebRTC"
+ },
+ "149e943b13d81962": {
+  "first_seen": "2026-12-24T08:18:27.927083+00:00",
+  "title": "Guitar Center breach exposes card and bank data of 4.4M"
+ },
+ "048426c48d29eb40": {
+  "first_seen": "2026-12-24T08:18:29.103087+00:00",
+  "title": "FORTIWEB UNAUTH ROOT RCE MERGED INTO METASPLOIT"
+ },
+ "7f0ce0c557440337": {
+  "first_seen": "2026-12-24T08:18:30.449508+00:00",
+  "title": "VCENTER SSO ADMIN FORGERY MODULE MERGED"
+ },
+ "1496fc4ee7baa6df": {
+  "first_seen": "2026-12-24T08:18:31.765079+00:00",
+  "title": "ZIMBRA CALENDAR FORGERY MODULE MERGED"
+ },
+ "b76542c44b141054": {
+  "first_seen": "2026-12-24T08:18:39.753791+00:00",
+  "title": "NEMESIIS UNAUTH CHECKS LAND; MACHINEKEY RAIDERS WARNED"
+ },
+ "310ddea805e240de": {
+  "first_seen": "2026-12-24T08:18:40.831874+00:00",
+  "title": "STORM-3429'S ROBOT ARMADA RANSACKS IVANTI TENANTS"
+ },
+ "9e2642cd35497c7a": {
+  "first_seen": "2026-12-24T08:18:41.069411+00:00",
+  "title": "LAZARUS REWRITES BLINDINGCAN, HIDES BOOTY IN OPENAI FOLDER"
+ },
+ "5f36be1f726efe28": {
+  "first_seen": "2026-12-24T08:18:41.320627+00:00",
+  "title": "FBI NAMES CITA LAB AS DPRK FRONT IN $6.3B BINANCE PLUNDER"
+ },
+ "891063dd699097a2": {
+  "first_seen": "2026-12-24T08:18:41.401328+00:00",
+  "title": "PYMILVUS 3.0.6 SHIPS CREDENTIAL STEALER VIA ITS OWN BOT"
+ },
+ "b38efedbafdbf18d": {
+  "first_seen": "2026-12-24T08:18:41.544690+00:00",
+  "title": "10,000 FAKE AI SKILLS CONQUER SKILLS.SH RANKINGS"
+ },
+ "172256e9091fd0dd": {
+  "first_seen": "2026-12-24T08:18:41.680265+00:00",
+  "title": "SCYLLA RAIDER STROLLS BACK IN WITH \"DELETED\" JENKINS CREDS"
+ },
+ "64f2220a0c663d01": {
+  "first_seen": "2026-12-24T08:18:41.734061+00:00",
+  "title": "NATION-STATES UNLEASH AUTONOMOUS AI ON GOVERNMENT PREY"
+ },
+ "9da6a9de8c95bacd": {
+  "first_seen": "2026-12-24T08:18:42.219366+00:00",
+  "title": "V8 RCE GETS AN ATTACK SCRIPT"
+ },
+ "26fd4529f652ef2a": {
+  "first_seen": "2026-12-24T08:18:42.275039+00:00",
+  "title": "HTML CHECKER RCE BREACHES W3C"
+ },
+ "1202df714179b8a1": {
+  "first_seen": "2026-12-24T08:18:43.275057+00:00",
+  "title": "MOVABLE TYPE FLAW UNDER ATTACK"
+ },
+ "5c97c2f0154128f1": {
+  "first_seen": "2026-12-24T08:18:43.777406+00:00",
+  "title": "TRELLIX HX ZERO-DAY CONFIRMED"
  }
 }
