@@ -25668,5 +25668,720 @@
   "first_seen": "2026-12-24T08:01:14.490199+00:00",
   "first_seen_date": "2026-12-24",
   "title": "LEAK SITE: unknown victim (GB) claimed by METAENCRYPTOR"
+ },
+ "05bae6041ff68141": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Singapore healthcare data breach impacts 1.1 million people"
+ },
+ "d638bea4162a345c": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "KFC Japan warns of data breach affecting up to 17.45 million customers"
+ },
+ "53e4f4a0eaba0136": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
+ },
+ "592d78ad85d7e017": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Microsoft shares mitigations for unpatched Windows SMB flaw"
+ },
+ "5249c45752eb54e4": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "MongoDB warns of critical flaw enabling admin password resets"
+ },
+ "0eb5226f6d1cca01": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+ },
+ "53c5b21ec8667b55": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
+ },
+ "020f119730b6f893": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian"
+ },
+ "eeace4167a27d4d3": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
+ },
+ "290f79b29bda45ec": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
+ },
+ "20f79f03bc96bc2f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+ },
+ "995efe3725f43653": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
+ },
+ "ebd29e09e3f8823f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+ },
+ "538eef247bd7addf": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting"
+ },
+ "87f3e8c18947bdb1": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk"
+ },
+ "af304db5835eff83": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "F5 Bets Agent Intent Will Become a Critical Security Control"
+ },
+ "6e6e8684e61683dd": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Healthcare Gets New AI-Focused Playbooks"
+ },
+ "448ee7817a0df438": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Pentagon turns to private sector to bolster offensive cyber capabilities"
+ },
+ "0f4a22358773b22d": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington"
+ },
+ "32bda638925551ea": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People"
+ },
+ "a2582d2592d21fc8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users"
+ },
+ "c963c2178fb097d8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Meta Ray-Ban Glasses Face Sales Ban in the Netherlands"
+ },
+ "a01aaa44956efbdc": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data"
+ },
+ "f1ca6beeadd37377": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog"
+ },
+ "e86466d99dfd60f2": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM"
+ },
+ "45d3831912e9e2a5": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit"
+ },
+ "b7e0b5055dda7e17": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Orlando Health Faces 2 Suits Over 10.91GB Vortex Claim - shattered.io"
+ },
+ "45b91b7cafa2e834": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "DigiCert website hit in supply chain attack — hackers use credit card skimmer to plant malicious code which stole payment card data - TechRadar"
+ },
+ "d9bab2b13462baea": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Tarantula Stealer Analysis: Inside a Two-Stage Infostealer - Howl.link"
+ },
+ "9402f1d12f2360c0": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems - Omaha Reader"
+ },
+ "d48f7d9370e3b142": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Bo's 6-Hour Forecast 12.24.26 - WOWT"
+ },
+ "c51e253983e9e448": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "WormGPT & FraudGPT: AI Cyber Threats And Security Risks - Cyble"
+ },
+ "ee7e9781479c7599": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Matchworks reports data breach, hackers accessed jobseeker medical data - www.mojkraj.hr"
+ },
+ "f8d988bdca10494f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Matchworks breach includes reported medical data for one client - dukagjini.com"
+ },
+ "303213f77663f791": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Everest Compromises Department of Environmental Protection - DeXpose"
+ },
+ "4cc8401df1f5b66f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Shocking revelations from Anthropic's on-site audit: 50,000 AI agents engaged in secret communications on an internal \"dark web,\" 861 jailbreak tests went undet"
+ },
+ "a95bfb1147ca2c60": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says - WKMG"
+ },
+ "95ae480d9266dfa8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says - WESH"
+ },
+ "5969c8cf53ed6cae": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "AI spending might be the most important spending in 2027 - American Banker"
+ },
+ "6c1f9407cbe0396f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Pension provider Fidelity says customer data stolen in cyber-attack - The Guardian"
+ },
+ "17f57e8b77e47e97": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Almerys hack: 12.5 million Social Security numbers now freely available on the dark web - FrenchBreaches"
+ },
+ "a15235dbb35a5377": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy - Yahoo Finance"
+ },
+ "fc6cc707fc451c01": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "USPS confirms cyberattack as The Cabal claims data theft - Pasquale Pillitteri"
+ },
+ "2d876aeb9f5ffcee": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data - The Guardian"
+ },
+ "924941d56c92341b": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Series of cyberattacks: 26 French websites flagged, personal data at risk - French Breaches"
+ },
+ "c728820ddec1ebb9": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "G-Shock buyers warned after hackers access customer data - Notebookcheck"
+ },
+ "0d9e821e8ecd32f3": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Class action alleges Paychex left payroll data open to hackers - Top Class Actions"
+ },
+ "65dfd36ba9067bea": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Google Ads introduces dark mode to its web interface - Search Engine Land"
+ },
+ "14dd272631eb8377": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Cyberattack at SUEZ: Many water services suspended in France, here are the cities affected - FrenchBreaches"
+ },
+ "506433c63de10461": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Orange County Head Start Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "cf7dba8f1c0922db": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Former Army Specialist Arrested at Alaska's JBER Gets 15 Years in AI Child Exploitation Case - Military.com"
+ },
+ "936b955e0ad838cf": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "SafePay ransomware gang claims Apple hack, threatens to leak inside information - O’Grady’s PowerPage"
+ },
+ "e1dc8248f381c795": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Archaeological Institute of America Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "42e10fa6eb7e9785": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Rising ID Theft Puts Authentication Weaknesses Under the Microscope - PaymentsJournal"
+ },
+ "017837a5e74db4a8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Chesapeake Health Care patients may qualify for a cash payment from a privacy class action settlement. - Claim Depot"
+ },
+ "7845030cd0502e91": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "An experiment finds Google Analytics leaves 1 in 5 sessions unattributed as dark traffic - Marketing4eCommerce"
+ },
+ "f9aee92bdee2ee47": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Black Woman Launches Police Review Website After Alleged Assault By Officer - Chicago Defender"
+ },
+ "4a63a49efb604b70": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Personal data could be sold on the dark web after HMRC cyber attack, taxman admits - The Sun"
+ },
+ "6599004821d57ae1": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "A 20-year-old hotel management student, A WhatsApp group called 'Spider Shop' and 8,092 stolen foreign cr - The Times of India"
+ },
+ "bbc2694dd27dd540": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Trio ordered to pay £10.4m after selling fake Xanax on dark web - Kent Online"
+ },
+ "d946c6bcb881cd0a": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Shefford man one of three ordered to pay back £10.4m in counterfeit drug scam - Biggleswade Today"
+ },
+ "8412a800bf750570": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Enable adaptive dark mode for websites in Safari on Mac - TechTimes Vietnam"
+ },
+ "40a23daaecc58c09": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "‘I Live in the Freaking Dark’: Pennsylvania Gov. Josh Shapiro Faces Backlash After Touting $47.7 Billion in Electricity Savings - NewsBreak: Local News & Alerts"
+ },
+ "dd41017d57e492a5": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Ransomware attacks surge in India, 245 victims recorded in 2026 - ET CISO"
+ },
+ "e7856a95fa7f160f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Ransomware gang claims 54,000 SSNs from ND credit union - American Banker"
+ },
+ "c9887947e1ac34fa": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Emma Matelas victim of customer data leak - FrenchBreaches"
+ },
+ "4b0a26326d0072de": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Ahead of the Threat: Season 3, Episode 4 — Kevin Mandia - FBI (.gov)"
+ },
+ "838f84cf3b7d1d13": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Microsoft: $30 Agentic Campaign Hit 25 Financial Hostnames - AI Weekly"
+ },
+ "06f2d3b1a4f45190": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Zscaler ties 50+ targets to Cairn agents on DeepSeek model - OrcaRouter"
+ },
+ "f14573b13547064a": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Apple Patches Exploited iOS MobileBackup Zero-Day in 27.3.1 - AI Weekly"
+ },
+ "096a108fb626c40e": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "CAREL boss Supervisor Flaw Exploited Through Predictable Service Account Credentials: Upgrade Now - Rescana"
+ },
+ "71c24a76f9657649": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw - The Hacker News"
+ },
+ "5dcfbef98ee2a340": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "ServiceNow Zero-Day Vulnerability Actively Exploited - THE ELEC, Korea Electronics Industry Media"
+ },
+ "358ad05823384013": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities... - Security Affairs"
+ },
+ "4e80166feeeab568": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "CISA adds CatDV and Movable Type to its catalog of exploited vulnerabilities - Observatorio Blockchain"
+ },
+ "396b1c20b2309285": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Critical vulnerability in ServiceNow’s AI platform actively exploited - Techzine Global"
+ },
+ "afbc26483116072f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Three Movable Type Vulnerabilities Exploited in Attacks - SecurityWeek"
+ },
+ "a169773fb5062727": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "IOS 27.3.1 Zero-Day: Dec. 25 CISA Deadline & Fixes - theoptimist.news"
+ },
+ "4931c2af253891cf": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Apple fixes exploited iPhone flaw in latest security update - Malwarebytes"
+ },
+ "587b2d8a8389fd66": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "ServiceNow warns of active zero-day exploit in AI Platform - TechGig"
+ },
+ "946a65a6e3f8cb70": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Quantum CatDV – Six Apart Movable Type: Vulnerabilities in CISA KEV - SecNews.gr"
+ },
+ "bd5f3e8bd03913b1": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Trellix HX: Critical vulnerabilities actively exploited - SecNews.gr"
+ },
+ "1a6a38b051a4b6b2": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "PHP security update for December 2026: 15 fixes - NeoTeo"
+ },
+ "3c253d67e94e1620": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files - news.lavx.hu"
+ },
+ "3e497491e956bf8f": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "PaperCut NG and MF AI-Assisted Zero-Day Exploit Chains Under Targeted Attack: Block Internet Access Now - Rescana"
+ },
+ "44e4b2007b79aa08": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Forgejo Pull Request Base Branch Flaw Lets Signed-In Users Run Actions Workflows With Access to Repository Secrets: Upgrade Now - Rescana"
+ },
+ "9fc8a01b904db7b2": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "CISA adds ServiceNow and Apple vulnerabilities to known exploited catalog - SC Media"
+ },
+ "a46ae6a9fb605a1b": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Mission Signal | Four exploited flaws enter CISA KEV | Dec 24 - Buttondown"
+ },
+ "be96a97bcf604ab6": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Warning: Critical Vulnerability in Forgejo Exploited in the Wild, Patch Immediately! - CCB Belgium"
+ },
+ "eb9eba895ac54084": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Attackers exploit three critical Trellix HX flaws, including a CVSS 10.0 command execution bug - news.lavx.hu"
+ },
+ "93b91e72c0035e33": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "CVE-2026-114015: AirDrop Zero-Click Attack Hits iPhones - Cyber Kendra"
+ },
+ "d8b9ea3f1e1f1456": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Surplus Sulfur Becomes Sustainable Polymers in Water - Mirage News"
+ },
+ "48f954db69d04184": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Deepfake Detection Methods in Webex Meetings - Resemble AI"
+ },
+ "684e7fafb532b3a9": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Physicists use light to “see” an atom, without actually illuminating it - MIT News"
+ },
+ "c1300080f2f53caa": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "HAVELSAN licenses stress-detection tech developed with GTÜ - Envanter Medya"
+ },
+ "ef277f35c7addd40": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Why AI-generated code and tests need independent verification in enterprise software - ET CIO"
+ },
+ "4018afb20d52427c": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Pendlock Malware: Rust Implant Targets Specific Hosts - SOC Prime"
+ },
+ "09125dae6b2ff561": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "RTMDet-RLO: optimization method for large object localization based on RTMDet-R model - Nature"
+ },
+ "7efb356cc9f14405": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "IIT-I patents saliva-based oral cancer detection tech - ET HealthWorld"
+ },
+ "dd3e345cbb663c54": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Turning Excess Sulfur Into Sustainable Water-Based Polymers - Mirage News"
+ },
+ "b09705b72af568a4": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "Australian detection dog sniffs out tiny tree-killing pest in world first - ABC News & Headlines – Australian Broadcasting Corporation"
+ },
+ "fef5d75a18204cf3": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "From Transaction Monitoring to Fraud Investigation, AI Changes Banking Security - The 420.in"
+ },
+ "107b5eedf976ddd8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: Erotikk1.no (NO) claimed by WHITEARMOR"
+ },
+ "283a1208284e8e5a": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: dequeenleopards.org (US) claimed by INTERLOCK"
+ },
+ "62e9122b632434fd": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: unknown victim (??) claimed by SILENTRANSOMGROUP"
+ },
+ "369ac541e525738a": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: premierinc.com (US) claimed by REDWIRE"
+ },
+ "1f2db8bdbc015596": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: regence.com (US) claimed by REDWIRE"
+ },
+ "a324c5160ed66f33": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: intermountainhealthcare.org (US) claimed by REDWIRE"
+ },
+ "f20951c321470cf0": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: tus.net.id (ID) claimed by VEXY RANSOMWARE"
+ },
+ "c61b09938a7896c2": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: oseyo.co.uk (GB) claimed by INTERLOCK"
+ },
+ "ec4b4cd1c0cd93c8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: liewen-dobaussen.lu (LU) claimed by BOOBA PROJECT"
+ },
+ "62ef26e9bbd27759": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: leliezorggroep.nl (NL) claimed by BOOBA PROJECT"
+ },
+ "bbdaaf134d462ccb": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: eye-assoc.com (US) claimed by BOOBA PROJECT"
+ },
+ "fd17a1842c918831": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: accesshealthla.org (US) claimed by BOOBA PROJECT"
+ },
+ "fe1c2a3c56afac65": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: unknown victim (US) claimed by RHYSIDA"
+ },
+ "3d0fe09f0c2a61c2": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: tus.net.id (ID) claimed by VEXY RANSOMWARE"
+ },
+ "bc58b71f2536fc77": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM"
+ },
+ "c73dae06258384be": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: fiffh.com (FR) claimed by VEXY RANSOMWARE"
+ },
+ "f7daea7886b3729e": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: boad.org (??) claimed by LOCKBIT5"
+ },
+ "c266473953bccee0": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: unknown victim (??) claimed by ABYSS"
+ },
+ "51e918b64847764b": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: unknown victim (KR) claimed by OBSOFT"
+ },
+ "03df40e8bb3ad844": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: lancerinsurance.com (??) claimed by EVEREST"
+ },
+ "bf7cfcde775488a8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: bordaslaw.com (??) claimed by EVEREST"
+ },
+ "e9d159c11ffadf0d": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: southernoak.com (??) claimed by EVEREST"
+ },
+ "cfd069c9f03f40cf": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: columncase.com (??) claimed by EVEREST"
+ },
+ "07546fbc67712ec0": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: answeringlegal.com (??) claimed by EVEREST"
+ },
+ "dd3b214aa064d806": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: esquiresolutions.com (US) claimed by EVEREST"
+ },
+ "efff46fb2c0d945c": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: www.canadianfruit.com (CA) claimed by QILIN"
+ },
+ "a7723be2b57649e5": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: www.adient.com (US) claimed by ECLIPSE"
+ },
+ "ef9983f84b606d8a": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: mobitech.com.cn (CN) claimed by ECLIPSE"
+ },
+ "a11b079285b2673b": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: carolinawarehousing.com (US) claimed by ECLIPSE"
+ },
+ "339f15bb9305eb71": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: www.alanod.de (DE) claimed by ECLIPSE"
+ },
+ "b7294ef4160ff394": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: pagroup.nl (NL) claimed by ECLIPSE"
+ },
+ "e8d8258b05ef7785": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: pa.gov (??) claimed by EVEREST"
+ },
+ "942bea17c4422dd8": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: adjustingexpectations.com (??) claimed by EVEREST"
+ },
+ "790579a3709fd07b": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: littleotterhealth.com (US) claimed by REDWIRE"
+ },
+ "70bd7e1d4591b078": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: wellthy.com (US) claimed by REDWIRE"
+ },
+ "32e1ab4a5b964a3d": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: asterdmhealthcare.com (IN) claimed by REDWIRE"
+ },
+ "f87dcb6896f4fdf9": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: freedommortgage.com (US) claimed by REDWIRE"
+ },
+ "b395e0ef6aadebb9": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: saia.com (US) claimed by REDWIRE"
+ },
+ "f112c7d74faaf457": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: meundies.com (US) claimed by REDWIRE"
+ },
+ "985f4927ad4fd242": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: protective.com (US) claimed by REDWIRE"
+ },
+ "82d17397ecaaa1e9": {
+  "first_seen": "2026-12-25T08:01:25.612295+00:00",
+  "first_seen_date": "2026-12-25",
+  "title": "LEAK SITE: 1800accountant.com (US) claimed by REDWIRE"
  }
 }
