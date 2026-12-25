@@ -1,13 +1,26 @@
 {
- "generated": "2026-12-25T08:01:25.612295+00:00",
+ "generated": "2026-12-25T08:53:16.513451+00:00",
  "date": "2026-12-25",
  "buckets": {
   "ransomware": [
    {
+    "title": "Falcon Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wNFlrN1VZdmM4b0JKSFFuS21jcGJwT3JGaUkxdFhLYjYtcmFsSFNvU0t2Q2tkVk1ROFVpTE50eGx0UDhJZTRnMXZOSVJlS200YXQ1U2lONTNWQlBVYW5PV0hVUEZCdWlPRTBXRkdscFRvSzdBb0pR?oc=5",
+    "summary": "Falcon Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+    "source": "GNews: darkweb",
+    "published": "2026-12-25T07:15:36+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "da2f32c4a8d99c5a",
+    "first_seen": "2026-12-07T08:01:02.031448+00:00",
+    "first_seen_date": "2026-12-07",
+    "age_days": 18.0
+   },
+   {
     "title": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxU3p6Tmw4bkRxX3FTY0I0VzN3RjRVelJtXy1RMFppTVFIaWpzUUJuOTZ4M3BQeVlBRVc2OEtWY19KWndoVFI5Z29iV2l3SkJNZmRNRG5pV2tPTzhIRzk2dnZhUG40RGQ5LWwteWNVaFN6QTQ?oc=5",
     "summary": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
-    "source": "GNews: ransomware",
+    "source": "GNews: darkweb",
     "published": "2026-12-25T04:41:06+00:00",
     "category": "ransomware",
     "origin": "feed",
@@ -17,10 +30,27 @@
     "age_days": 27.0
    },
    {
+    "title": "LEAK SITE: unknown victim (US) claimed by WHITEARMOR",
+    "url": "http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion",
+    "summary": "CSX Corporation is one of North America's largest Class I railroads, running some 20,000 route miles across 23 states, the District of Columbia and two Canadian provinces, ... The following data was compromised : Roughly about 180,154 rows containing employee, visitor, vendor, fleet and payroll records. ... The workforce data covers 30,307 named employees (28,708 with a work email), their worker IDs and contractor flag, plus the SPLAN visitor log: 20,811… | data: size unknown | discovered 2026-12-25 04:29 UTC",
+    "source": "ransomware.live",
+    "published": "2026-12-25T04:29:26.445410+00:00",
+    "category": "ransomware",
+    "origin": "api",
+    "extra": {
+     "group": "WHITEARMOR",
+     "country": "US"
+    },
+    "hash": "de18c14e95cb84c7",
+    "first_seen": "2026-11-27T09:11:02.849817+00:00",
+    "first_seen_date": "2026-11-27",
+    "age_days": 28.0
+   },
+   {
     "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
     "summary": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
-    "source": "GNews: ransomware",
+    "source": "GNews: darkweb",
     "published": "2026-12-25T04:28:31+00:00",
     "category": "ransomware",
     "origin": "feed",
@@ -252,6 +282,19 @@
     },
     "hash": "b7294ef4160ff394",
     "first_seen": "2026-12-25T08:01:25.612295+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "Isautier hacked: data theft confirmed in Réunion - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zbTJWX0hsalZ5S3FacnJUalZ1djZiaVN6VHluc0JGZW9qTUtXWk5jY1d6cEVTTFdqUUFTS2FBNEQ3cTd3dGotRHRETVNyWXF2UUZWdGRteU4xbGk5XzhkWnJ6M1dWSmJuRXZ1bnI3OE8?oc=5",
+    "summary": "Isautier hacked: data theft confirmed in Réunion FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T18:16:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "81b7bc5d09f99dc4",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
     "first_seen_date": "2026-12-25",
     "age_days": 0.0
    },
@@ -512,6 +555,19 @@
     "age_days": 0.0
    },
    {
+    "title": "Experience CRM hacked: hotel bookings exposed - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU9tMWdhanV3VzdXWmxwVDE4OVkwOXA5bkVGLTkyNzNubXd0YUV2UTdBNEcxSC1hNGZPNGd5M29QQVlRQ1RIenNaZWF6RXcxRDVRQkp5X210U2JGTGJBbTNEUmprUFBJNm5UMEJSVHZsRTEyS2tkRWNVNGZWb2tpXzd5ek9ObDk0MjM2aUhaSGVQQXhuR2ZEOFNqa1daQ3plYVFkVlY1cjAzdkNzWldaN0hLcmkxSFNPRmpF?oc=5",
+    "summary": "Experience CRM hacked: hotel bookings exposed FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T13:35:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "375d08e4872f8095",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "LEAK SITE: unknown victim (US) claimed by RHYSIDA",
     "url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=355",
     "summary": "University Hospitals Health System 653,891 files, 362 GB, 8 departments, documents 2011-2026TOP FILES pack: 112 files, 42.2 MBUniversity Hospitals Health System is breached. We gained access to its research, survey and project systems on 21-22 October 2026 and took the complete research archive. For sixty days the hospital called it a 'cybersecurity incident' and would not say that patient data had been taken. On 21 - the 60th day - it mailed its letters.… | data: size unknown | discovered 2026-12-24 13:12 UTC",
@@ -529,6 +585,19 @@
     "age_days": 0.0
    },
    {
+    "title": "Ankama hacked: new data leak at Ankama Shop - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdE9TX0o3RmZMSzRGU3NGOTUxeFBUa1BrbXV5UGZsQXE0X3VnRXExdEJiN1RCeTR0d0QtSVJwSXRlelQwcG5OTnRHdnNxNE9ESWVLQ2JrMWxpVk1EdF9VYlQyR0pfOHpJcFh2a3NaemV6SHVEdmhOUnR3Uk12eGxGTTN3WnJaRFZZREdQWl91dUs4UldYQ1pkNk1EdEZteXN6Qi1oNmNR?oc=5",
+    "summary": "Ankama hacked: new data leak at Ankama Shop FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T11:10:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "4ffc66feafbccfdf",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "LEAK SITE: unknown victim (??) claimed by ABYSS",
     "url": "https://www.ransomware.live/id/Q29tbXVuaXR5IFJlc291cmNlIFByb2plY3RAYWJ5c3M=",
     "summary": "Community Resource Project, Inc. provides essential services to families and individuals in need across Sacramento, San Joaquin, Sutter, and Yuba Counties. Their offerings include health services, utility assistance, and energy efficiency programs aimed at improving the quality of life for low-income residents. | data: size unknown | discovered 2026-12-24 10:27 UTC",
@@ -542,6 +611,19 @@
     },
     "hash": "c266473953bccee0",
     "first_seen": "2026-12-25T08:01:25.612295+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "Ransomware Attacks in Germany - Threat Intelligence - SOCRadar",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2WFpsLXdXUTBmdFN1TUFUZHYyOEJFcXNoSEhaZG10X25sUnlnV3Q1YlRrX2pCaHFWS21WM01mY2s1YjROc3hoVDZoS2R4V0QwdDBibjZJQ3lzZDIzU1JwdTA4amtIRFdubHlaLWduUmhfZGtYaVI3aFBfbUw?oc=5",
+    "summary": "Ransomware Attacks in Germany - Threat Intelligence SOCRadar",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T09:44:22+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "4c5a5924744f9624",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
     "first_seen_date": "2026-12-25",
     "age_days": 0.0
    },
@@ -576,10 +658,49 @@
     "age_days": 0.0
    },
    {
+    "title": "Omaha, Douglas County confirm ransomware attack hit network serving 638,000 residents - CEO Economy",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSllvSGtRbWRjRlJQZGthbG54RzZVOUwzN1lNYTZkQzBNU0ducU1FYXdLRi1jTEhHc2Rac0diblNVRTJ6eHpsM0ZGdmkydXlJRk5VN0hINWk0YmNRVjJUbl9kVENlYzg4VHZKUVNYbGpYU094eWhjdGFIMWxFLVdmaXUyNDJxb0VuaFdYNGZheUNkbm1OclhqZGQtNkM1ZGlLUk4w?oc=5",
+    "summary": "Omaha, Douglas County confirm ransomware attack hit network serving 638,000 residents CEO Economy",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T07:26:26+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "8229180ffd34a5c9",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "Cyberattack at Basware: a global e-invoicing giant used by major French companies hacked - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTN0SXNvSFV1VDRfRGNCTWRCSUY3TVZIQ1htdnVUQ09nNXlTSHlCT3JwLWs1MHpTMkVWLVVDVkVHcmpFQ1JMdXl5NHV2cUxuejhHMENWLXBQUXR2NDVTMjctaU9MdmtWRGNJUVk4VzhnQmZlUVRrYlQxWVVnQXJaSXhZcWFwOWRVSjdkdHpBQm1fbmJoWnNpR1RDaFZaMXhGZEhiZmZvOTloTnYzN20tbEhKTzZnbU1QMjJ2TkRUMA?oc=5",
+    "summary": "Cyberattack at Basware: a global e-invoicing giant used by major French companies hacked FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T05:12:20+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "44fe720c5be4a958",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "Cyberattack at Basware: electronic invoicing giant used by major French companies hacked - French Breaches",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXZxeWpmak8zazJpVnh3UnZ2MXFXZ3o3ZXQ0RXFmZk1fVmtKYzJtdURaVjAwTWtRM1dSTGZRMkRFcVZ1SmJZRUFOTEZlbDRUZ0NvaG1EQVZiR3R5M204ZGVSSVNKakdkdEp0cENZZjQyVVU4cWdac1NrcDE0cEZjdVM1eE5sRV8yTEE?oc=5",
+    "summary": "Cyberattack at Basware: electronic invoicing giant used by major French companies hacked French Breaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T05:12:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "56ad9e58a233f02d",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "Global Secret Group Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEI3YzlabFY2VmVWbGxJdzAtNVBEdXU0WGRTSjRvZ1l6MGE5X3JDaE5KYnZyZHA3ZWhyVTRlLXEwYnZQQWtpa1RTYzQ1ZHlTSUN4NjFfVmFUNkJNZUc3RUlIWVhseFUwNkZjQWgwaXNXQ1U3UEFEWTdmYnJaeFlzOFRJRnFubXNE?oc=5",
     "summary": "Global Secret Group Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
-    "source": "GNews: ransomware",
+    "source": "GNews: darkweb",
     "published": "2026-12-24T03:41:40+00:00",
     "category": "ransomware",
     "origin": "feed",
@@ -861,6 +982,19 @@
     "age_days": 1.0
    },
    {
+    "title": "CloudSEK allegedly hit by cyberattack: WhiteArmor claims theft of 18GB of confidential data days after cybersecurity firm exposed ransomware group - ET Now",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOMXNGWUFwNUdpWUJRaU1UM0RmQXhOWFRPUnN4TC1kRmcwc1NpX1o3V1Njck5oRkM4RnlEbW9IU2NxUklPX2I4UE5icjcza0hfQ1pOUXdmc3RXUGZRNVdjV3VNX3FxMDRpcV8xc0FydEdjalBpbmN0LWNfWWJPOXJGblhKUHMwT2gwUE1Cd3dxTUpWYklQeUUtREc0QUdabTM0Zi14eVIxY2lBVUktcDVYZkI0YklqTFN2T2IybVNUek5TbU1rcXJXQnQxWGlhbkdoNmVZblhZU2VFV3FtTTF5UmpDRk5OWUgtMGhKZDZPOE9aTm0yRHpjX3pzeW4yTDRUT0dkSTYxSWktUjFhcjVUcVpRZ0l3SW4wRl9SMVVERdIBpAJBVV95cUxNcUtzbWhqUUNBWUc0WGNwNUxIVWJXc2gwNXJfVENDTW1uZ1FVa1ZqNmdrM1RVbE0yTGdYbVBMWjA1cTl4UTF4Z2U0U3d3c3JWSXZZaV9FZ3Z3S0ZTSkNxZGttTWM0dldqeENRc0xIMWdlSG1PY0JTZ3BLRGdhVGdoLU5LYmQ3bE5ENWtWWkRVYVdxc0picG43VlFQSHNXSkpGNEJpMlRVMmo2THBobkF0OFhESjBqN3d2bXFCYjZtaHRCTHg4SndPNzhaYnpKc2g2dnpJT253OGNqanlibC1ac29YOGNuOEVuNVhLdXNZN2NaN21YOThkeFJPNWZaUWZCaS1Od1pPVXdidWxVaGZjMU44SnBOdFl3cEE1Y2o3SUx6cHEz?oc=5",
+    "summary": "CloudSEK allegedly hit by cyberattack: WhiteArmor claims theft of 18GB of confidential data days after cybersecurity firm exposed ransomware group ET Now",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T01:08:15+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "35bc3dc570e78382",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "LEAK SITE: www.sunautomation.com (US) claimed by QILIN",
     "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=04484dcf-c2cd-43e2-afa2-a6cc6acba9f5",
     "summary": "N/A | data: size unknown | discovered 2026-12-24 00:46 UTC",
@@ -878,6 +1012,19 @@
     "age_days": 1.0
    },
    {
+    "title": "C3RB3R Ransomware: .L0CK3D Files, Synology NAS, Removal - 2-Spyware",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NY0hIRmM1VUVOOGdKVElFSmpDQTZUTDg2Rk1QTS1YY2VSUmZNN0VELVQxMFNKUW91NDI2OG55RkVaUDlGWGFqWGVYd2p2ZWthX2xQX3ZUNENSY2NDUUlkbERWbUY0Zw?oc=5",
+    "summary": "C3RB3R Ransomware: .L0CK3D Files, Synology NAS, Removal 2-Spyware",
+    "source": "GNews: ransomware",
+    "published": "2026-12-24T00:40:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "3c460c2ff32f9281",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "LEAK SITE: unknown victim (??) claimed by SANGUIS",
     "url": "http://3l6udyjwn7oixuozl4j4m73r7dv4tnlonnwwwztnnfotzfpknyzbioqd.onion/iscc/",
     "summary": "CASE-15. 2,772 customers Â· 4,222 contacts Â· 10,683 phone numbers Â· 4,493 emails Â· 80 maintenance contracts (19 Aramco) Â· 11,137 maintenance records Â· 17,509 service lines Â· 881 persons Â· 197 portal accounts Â· 16,245 files Sector: Contracting / Aramco supply chain. Records: 52,212. Ransom ask: $250,000 (XMR). Status: open. Claimed data: portal: OneApp maintenance contract portal; volume: 52,212 records Â· 16,245 files Â· 247.21 MiB; customers: 2,7… | data: size unknown | discovered 2026-12-23 22:56 UTC",
@@ -893,6 +1040,19 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
+   },
+   {
+    "title": "USPS cyberattack: customer and employee data potentially stolen - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORGtWOVVmamluTkl1UlZyWjdSTmYwbnp2Wmd4UTBmYllZakVEeHlnWHJzMmtaS1l3bzc2SU5GUjlGTGZPVHVZbk82VU1Rem02a1FjWHE4YjZNbnFtY2dnTXljNHNzRHhiXzJJakFVYkQ5Zi0yM2l2LXJUa3ZNeWQ3UldseXJJQQ?oc=5",
+    "summary": "USPS cyberattack: customer and employee data potentially stolen FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T22:12:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "d7bd2f15124b2d10",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "LEAK SITE: learnersdigest.org (US) claimed by DIREWOLF",
@@ -1066,6 +1226,19 @@
     "age_days": 1.0
    },
    {
+    "title": "Cyberattack: Fidelity International, savings and retirement giant, confirms data theft - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU5xa2JXLVdGeVlBbFkxSlJXR19keFBweUJHdXBjQ0hRMi1jU0w4RjIzdzVYVExCbG9xWGdHRDZrVUx0U3ZiMmpJYzh5MjBiZ0NJQ3ZsTVpXTFpINGZESzdLZ3BLb0hMUHBsZWJERkNJVFhhSnZIeVo4Si1TVEZhbG90aHdFWjExMFpXbXFJbXQ?oc=5",
+    "summary": "Cyberattack: Fidelity International, savings and retirement giant, confirms data theft FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T19:22:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "019763e417d06c5c",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "LEAK SITE: None (FR) claimed by VEXY RANSOMWARE",
     "url": "https://www.ransomware.live/id/VW5rbm93biAtIEZyYW5jZUBWZXh5IFJhbnNvbXdhcmU=",
     "summary": "Data that is not linked or affiliated with any company, organization, or entity. | data: 738.7 GB - Only Encrypted | discovered 2026-12-23 19:21 UTC",
@@ -1098,6 +1271,19 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
+   },
+   {
+    "title": "Lyon: a gymnastics club victim of the MonClub hack - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSUw4NVVfTEt0WjAwaXpESlJIeEhqMjZtc0dZcDJWNndKOVZ5VHh6dUlIVFlMOG5aWnBadnZhUTZ1cHVDbktnRDBIdTZrUl9CSm4zTVlwMkJxbXZjZEE0VE5lZkRkRS11WU5OMUF0QlFHX3ZXVmxPNVV2UUVVdW1tblNreW05Z19MRmREUk1PR05KYzN1NUpRUVJubW9QWHRBYm1OVnpQRHlxY1ZCSDBmdXFOcGFUOFZRWExkYnRxdw?oc=5",
+    "summary": "Lyon: a gymnastics club victim of the MonClub hack FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T18:57:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "11aaca54632c9560",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "Healthcare Gets New AI-Focused Playbooks",
@@ -1207,6 +1393,19 @@
     "age_days": 1.0
    },
    {
+    "title": "Vaudoise Assurances hacked: IBANs and customer data stolen - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjkxa2Q1TTJJVTliS3hUYnB2QkVVM240V0ZrYlVJTmJUend0eUUzNWdCeUZteEpicTd6NFVIZXJvYTJyd1hkYkx6eEl3a3ktZG1DWE5nY01yajhGM2dsSHVFNTgwYnRGVVdSRUpRSFRya2wwd0FPekxwVVNKRWowR2ZUR1FzUm8xSGdtZlFZS05JWU05alZfaXZEMmRXMGxQSGZLdjVTNmZzcHhjUWRPRGI2Q3hIOE1qWFE?oc=5",
+    "summary": "Vaudoise Assurances hacked: IBANs and customer data stolen FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T17:44:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "81d3573553e6cac8",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
     "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
@@ -1308,6 +1507,19 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
+   },
+   {
+    "title": "Tourisme Bretagne victim of a personal data leak - FrenchBreaches",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnFJOVJVN2h4UUl0ZWZ5SFJQeUhYUWM2NTZ3UkdubndEN3ZqWklMSjN6ZE1xQzRXR1lGSExjUERXTm0wS2Z4b0RrVVRrT2xBMGh2TG9iaWNSNWZuUWRVSmRGVXhmN3RVc0ltZ0FPaE5jOTlMNnRIdWRUeFZGeUl5UEZYTmtiTjZfcDliajctbVQxbFFuRUQtRkxzSm92RjlPT1pZa2NQQQ?oc=5",
+    "summary": "Tourisme Bretagne victim of a personal data leak FrenchBreaches",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T16:37:00+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "b0e8e795338a7b13",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "Fidelity becomes latest UK investment platform to report data breach",
@@ -1439,6 +1651,32 @@
     "age_days": 1.0
    },
    {
+    "title": "Pension provider Fidelity says customer data stolen in cyber-attack - AOL.ca",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzZvaW1GcklaMkVBaWNXN2lYX05RQ3VPaGt6bk95ZGd0NFl1ZjlESnFjZ01laFY2emZqUUxuenhYcC0tNC1QRC10bGtjSXp5UDVxTUg4SzdCS0hPYUVud1RpSTRvWEFSSTlNUDZCaUc0NUpoa003cWFoal85WnZmMW1qUmVXZUE1dUE?oc=5",
+    "summary": "Pension provider Fidelity says customer data stolen in cyber-attack AOL.ca",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T12:46:59+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "95ee00706ce715cf",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "Labour data hack reveals it’s still holding data on expulsion victims - skwawkbox",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1A0ZUpwS1I1YmRpUkUxWm93djdzV0ZTX01SNTFnc1hGODhBaVloVkp5V0NfNHJrVmdaNmFWemw5ckZjQVBoMHowenZ5alZFQndxWWR2ZEJtZF9wSUdsMFFDNFlGMTkyN3Bkdzd2SENROGRXTkZxcGFKaFhaQ2NpdjVwZGVnaHJtRXl6Z2YwazJja05GSUMxT1hhNnN4Y3p3VGNfSw?oc=5",
+    "summary": "Labour data hack reveals it’s still holding data on expulsion victims skwawkbox",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T12:24:02+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "05b6983c80cfb6b0",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "LEAK SITE: oms-group.com (DE) claimed by QILIN",
     "url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=2d107dec-28d7-43e2-a112-80722ed9503e",
     "summary": "N/A | data: size unknown | discovered 2026-12-23 11:58 UTC",
@@ -1503,6 +1741,32 @@
     "age_days": 1.0
    },
    {
+    "title": "IKEA Data Breach: Review Data Copied in Vendor Cyberattack - The Cyber Express",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wbUx5LXFuaWxoeE91cW1vLXJnVHk0cjRXV3B5eEtZOEx2NVJ5YXQ0RXhHNmR2bUpUeUl5YmVZSEN1bTNnQVBHQlJlMlhIZl9BN19ZakJ0WjdrclhCck1tSzdPYnlaX2U4ZzFVWU5WUdIBb0FVX3lxTE4wbUx5LXFuaWxoeE91cW1vLXJnVHk0cjRXV3B5eEtZOEx2NVJ5YXQ0RXhHNmR2bUpUeUl5YmVZSEN1bTNnQVBHQlJlMlhIZl9BN19ZakJ0WjdrclhCck1tSzdPYnlaX2U4ZzFVWU5WUQ?oc=5",
+    "summary": "IKEA Data Breach: Review Data Copied in Vendor Cyberattack The Cyber Express",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T10:46:42+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "773fbe3a956224e2",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "CloudSEK allegedly hit by cyberattack, hackers claim data theft - tennews.in",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2trY2N6VGpLczhQMnZyVnVCV1I4WnpndWpMUERaYy10Z3RHaG55blpEX25DLWNSYXJuVTI0OHZ1YVlTOC1XVVhRX2lxazdLSzhLRURwd3J3YTFOMElMeXNNd1QtSTdVSzBOYzdjS3lPZDhaMW1zdVVHVWtNTzBSNmsxSWxzTzVmekE?oc=5",
+    "summary": "CloudSEK allegedly hit by cyberattack, hackers claim data theft tennews.in",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T10:43:24+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "8e26d43f5b02bfc3",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "Financial services giant Voya discloses data breach affecting advisors",
     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
     "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
@@ -1542,6 +1806,19 @@
     "age_days": 1.0
    },
    {
+    "title": "Chaos Ransomware: Removal, Recovery and Facts - 2-Spyware",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pUC1vT0xQSzV5X3laZEliTnRCS1p1SVMxWmoxd2NFN2xPQkkwZU5sZjR4RXJGblNXT3hqT3AyQnpIZzJ5ODRmekw4NkF5U0IwN1RoOFQ5cTZpdUZtdzJTX2oyNGM?oc=5",
+    "summary": "Chaos Ransomware: Removal, Recovery and Facts 2-Spyware",
+    "source": "GNews: ransomware",
+    "published": "2026-12-23T09:49:34+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "9e2001ffae9ec1e7",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
     "title": "LEAK SITE: BI Management GmbH (DE) claimed by AURORA",
     "url": "http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/bi-management-gmbh-fe66d7d7",
     "summary": "[it] BA – Gebäude-, Bau- und Immobilienmanagement GmbH (\"GBI\") — a Nürnberg-based property, construction and facility-management company founded in January 2001 as a 100 % subsidiary of the Bundesagentur für Arbeit (German Federal Employment Agency), with its registered office at Lina-Ammon-Straße 9, 90471 Nürnberg (AG Nürnberg HRB 17947, share capital EUR 25,000) and regional Stützpunkte in Berlin, Düsseldorf, Heidelberg and Lüneburg. GBI acted as Bauher… | data: size unknown | discovered 2026-12-23 09:44 UTC",
@@ -1574,6 +1851,19 @@
     "first_seen": "2026-12-20T08:00:35.266452+00:00",
     "first_seen_date": "2026-12-20",
     "age_days": 5.0
+   },
+   {
+    "title": "Play Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU3ROb184bmxGczJMLVlucGppNXNyZ29mREFyaERSWjJPY3FldGNQVjhMVVp2aEV2YmdzQWtNdlpXckFaeHFnQlp3WGZvT1lybEhaS2stWmJzM1JnRzJYdkhNLVdXWGFCU2xqNUZYZ0trNGFpZFFwMUpUX3owN2VkWWh2cw?oc=5",
+    "summary": "Play Ransomware Group: Victims, Leak Site, TTPs & IOCs SOCRadar",
+    "source": "GNews: darkweb",
+    "published": "2026-12-23T09:12:25+00:00",
+    "category": "ransomware",
+    "origin": "feed",
+    "hash": "769c63b35d17727e",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "LEAK SITE: www.acollinslaw.com (AU) claimed by QILIN",
@@ -2019,23 +2309,6 @@
     "age_days": 2.0
    },
    {
-    "title": "LEAK SITE: comarcadelaranda.com (ES) claimed by SAFEPAY",
-    "url": "http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion/blog/post/comarcadelarandacom/",
-    "summary": "Its administrative headquarters are located in Illueca. The organization operates as an intermediate level of local government between individual municipalities … | data: size unknown | discovered 2026-12-22 20:08 UTC",
-    "source": "ransomware.live",
-    "published": "2026-12-22T20:08:47.255002+00:00",
-    "category": "ransomware",
-    "origin": "api",
-    "extra": {
-     "group": "SAFEPAY",
-     "country": "ES"
-    },
-    "hash": "caafaf0dbb03541d",
-    "first_seen": "2026-12-23T08:01:02.185691+00:00",
-    "first_seen_date": "2026-12-23",
-    "age_days": 2.0
-   },
-   {
     "title": "LEAK SITE: grobotics.eu (GR) claimed by SAFEPAY",
     "url": "http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion/blog/post/groboticseu/",
     "summary": "Founded in 2018, the company is headquartered in Schimatari, Viotia, Greece, and operates as part of the broader Gizelis Group, … | data: size unknown | discovered 2026-12-22 20:08 UTC",
@@ -2304,19 +2577,6 @@
     "category": "darkweb",
     "origin": "feed",
     "hash": "5969c8cf53ed6cae",
-    "first_seen": "2026-12-25T08:01:25.612295+00:00",
-    "first_seen_date": "2026-12-25",
-    "age_days": 0.0
-   },
-   {
-    "title": "A 20-year-old hotel management student, A WhatsApp group called 'Spider Shop' and 8,092 stolen foreign cr - The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNMk5EbDBRZ2ViRHZrNU01VXBqSTlFeXFrZUFuN1M5N3RFOGxmZTdlUGgxVXlXckg5NmdnM2tnSXhFMXl6eU9ZZXFBMGtURHhqQXZvdlU0Yks1Q3JWOU1Dc3ZjR1kxNXBLM3l4b1ZlWjNHQ2ZxNUVhRlRReUZPX2N1Y1BhYVQtUjVJRi1ob3RCYWFfZldzS2J1ZE1IYUliYVpod05PZWZZelM3ZVhFYkI4YU1zYkk2WXJtVDE2QkNJbWF5dXFwTDIzX2d1NHl6dXdOSHJOUk5HNzllVTV5SHZCTGJ1c1VFcG9CazRNZndBTXdaWWxEdFBkSFJRRnBISWhtS1puMkxfa3VtYllWcWNHOUdrMGpoLTRVNmVvWFBPZ2NadVJLM3NVc1FiUDZrazlUR1A3UUVhdHdoSF9DbjBxdHBud1NzY056UlpjMWxpQUVadWpwRlJvdHJvbEhDMExGMkw3M2o4d0ZUYnZDYVJ0MXJvR3VnSUktTldOM1dzVHpZeVphbENzc2NUdGQxYmI2eWdJajZMMDd4aDZTeFIwM3FWbU5mM2hpUmZJSWZISmpsUC12OVlUcThpZDLSAbwDQVVfeXFMTTJORGwwUWdlYkR2azVNNVVwakk5RXlxa2VBbjdTOTd0RThsZmU3ZVBoMVV5V3JIOTZnZzNrZ0l4RTF5enlPWWVxQTBrVER4akF2b3ZVNGJLNUNyVjlNQ3N2Y0dZMTVwSzN5eG9WZVozR0NmcTVFYUZUUXlGT19jdWNQYWFULVI1SUYtaG90QmFhX2ZXc0tidWRNSGFJYmFaaHdOT2VmWXpTN2VYRWJCOGFNc2JJNllybVQxNkJDSW1heXVxcEwyM19ndTR5enV3TkhyTlJORzc5ZVU1eUh2QkxidXNVRXBvQms0TWZ3QU13WllsRHRQZEhSUUZwSElobUtabjJMX2t1bWJZVnFjRzlHazBqaC00VTZlb1hQT2djWnVSSzNzVXNRYlA2a2s5VEdQN1FFYXR3aEhfQ24wcXRwbndTc2NOelJaYzFsaUFFWnVqcEZSb3Ryb2xIQzBMRjJMNzNqOHdGVGJ2Q2FSdDFyb0d1Z0lJLU5XTjNXc1R6WXlaYWxDc3NjVHRkMWJiNnlnSWo2TDA3eGg2U3hSMDNxVm1OZjNoaVJmSUlmSEpqbFAtdjlZVHE4aWQy?oc=5",
-    "summary": "A 20-year-old hotel management student, A WhatsApp group called 'Spider Shop' and 8,092 stolen foreign cr The Times of India",
-    "source": "GNews: darkweb",
-    "published": "2026-12-24T15:41:00+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "6599004821d57ae1",
     "first_seen": "2026-12-25T08:01:25.612295+00:00",
     "first_seen_date": "2026-12-25",
     "age_days": 0.0
@@ -2608,19 +2868,6 @@
     "age_days": 0.0
    },
    {
-    "title": "Shefford man one of three ordered to pay back £10.4m in counterfeit drug scam - Biggleswade Today",
-    "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPUVhTYUk5UGgwazNPNVRkUGg4LW1odC1QbkZFeUNMZEYtWVh4OWwwMGZrbUY0Y0VVTjd3dG1wZFh2dW50bHhiNlBYa2pOTkx4V1V0ZW90RWVjc01XVUFQN1NKaHVlZkpFN29hNEpBNFFTSjNWbVlGVmdITjlzM1hVWnp3c0taLTRCb2dZdW5NeGt3OTc5dXZHY0JubXFKcUxJcGdqcVdZeTBKZG8tLTZuOTU0ckJESHhTZ2tsdTlTMFcyUXFGQXFFUEx5aGtIeVM1Mk9JXzlmTHlzdjlpMDg2QXJ3MlBLQ3M3RlBSQVBRTmxxVllvNkVaR1BHOXR4OTRIbVl6b2JUYVpRT1FIVlhMVXBwWVB3VEluUDhuRkU4X25XV1NSczB0M0taQUJrTUJBZzc4U3lwUHNjNHBoV0hwWXBydm5PU0puRnc?oc=5",
-    "summary": "Shefford man one of three ordered to pay back £10.4m in counterfeit drug scam Biggleswade Today",
-    "source": "GNews: darkweb",
-    "published": "2026-12-23T15:00:00+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "d946c6bcb881cd0a",
-    "first_seen": "2026-12-25T08:01:25.612295+00:00",
-    "first_seen_date": "2026-12-25",
-    "age_days": 0.0
-   },
-   {
     "title": "USPS says cyberattack contained as The Cabal’s data-theft claims remain unverified - dukagjini.com",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzFpMTBzLTFxUk95NkZSOXRZMnphYnpJQ2JmWEtWNWZ0WXlfTnhxbGxad215NUx3ZHhjV0VsdldTNHhiNVhlMHJZV0o5TFFKRXZ5WDgyWjNoT2hJTGZMVzEySnNnakJfelhHMjF0Vm5NbnVMNEY0cVVZYUxKV1Y2V0w5RjZiaXlFZlRTZjI1c0theWVvN2lpSjItTzlMZnRUWk5oQWZlZVBlZlU?oc=5",
     "summary": "USPS says cyberattack contained as The Cabal’s data-theft claims remain unverified dukagjini.com",
@@ -2671,6 +2918,19 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
+   },
+   {
+    "title": "Best VPN for FanDuel in 2026: Top 5 and Betting Rules - 01net.com",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6cGJtOTk0SHI0NFpiUzZkdm0xakQ4NHNwbWc1ME9tdGNDay1YVTdwbS1JQkx6LUZBZEFwSzhpQjJ1UllSZC1CY3VkUnBaQQ?oc=5",
+    "summary": "Best VPN for FanDuel in 2026: Top 5 and Betting Rules 01net.com",
+    "source": "GNews: darkweb",
+    "published": "2026-12-23T13:52:25+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "021e8cf3e8e23bc5",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "Trio ordered to pay £10.4m after selling fake Xanax on dark web - Kent Online",
@@ -2726,14 +2986,53 @@
    },
    {
     "title": "Personal data could be sold on the dark web after HMRC cyber attack, taxman admits - The Sun",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VMmp4ZGI3WlB0UnRNZHFzR05jbkUxSzFOUGoxa29Ed21XcVl1UW80M1pHcXM2c21mSE0wZzk0LVZTYkJyVmp5aGZUaGRqS2p3eXJfMGYzbEhKZDVPUkZaVVJuUWFnZy1saGdYOWxGNXUyeUI4S2Z0eFZR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQamctYmRocFhnV2MzaG1yS3FoMkZiRlJWV1BNNUpwTUJBSms3ejBGR3RLVnFnM0RnRTd3eWRNV3dSVGV1TVlSUGVWMmpNcVFTRmlZZm5wQVdZZzJjNnNibzNmWnNxbFdQbEdYeG0zT1p4NVYzY0ZrWVYyYw?oc=5",
     "summary": "Personal data could be sold on the dark web after HMRC cyber attack, taxman admits The Sun",
     "source": "GNews: darkweb",
     "published": "2026-12-23T11:20:00+00:00",
     "category": "darkweb",
     "origin": "feed",
-    "hash": "4a63a49efb604b70",
-    "first_seen": "2026-12-25T08:01:25.612295+00:00",
+    "hash": "43b69683df316a6c",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "Is Pornhub Banned in Arizona? Porn Sites and VPNs in 2026 - Gizmodo",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNzNnLWd5ZGdxcXhXaFNrdzNLUUVESlpETDMtM3RwYkJrWHF5M2p5LXoyZF9Bb0xxT0otMjJaVk9oclRBdk51TjV4dFU1SExLRTU4djh6eXdfcjdFMUF3?oc=5",
+    "summary": "Is Pornhub Banned in Arizona? Porn Sites and VPNs in 2026 Gizmodo",
+    "source": "GNews: darkweb",
+    "published": "2026-12-23T11:11:55+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "a9ce42d367b985ad",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "Nine in Ten Women in Ireland Don’t Feel Safe Walking in Dark - rollercoaster.ie",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0dTbzRlcnFyY2s4THJiemZ1T2l5OWZiWXNoLUx4WXBtaHJDMHU1ZThxa01XaDdINGFNWTBwTzU2YjVqcnlMNUw1dEFPdTNoaG1CZkJDNE0xb2Fua25RREdPQmpLN1Zac2NTR0o3RWpDanF1NnJERm1zV29mWmkxc0ZMcENyNDZJY3d0ZUV1M2w2bm5vc2tndUpRa2JVY3RQSlE?oc=5",
+    "summary": "Nine in Ten Women in Ireland Don’t Feel Safe Walking in Dark rollercoaster.ie",
+    "source": "GNews: darkweb",
+    "published": "2026-12-23T10:46:48+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "9b63bf5343ecc88b",
+    "first_seen": "2026-12-05T08:01:01.615260+00:00",
+    "first_seen_date": "2026-12-05",
+    "age_days": 20.0
+   },
+   {
+    "title": "Best VPN for Tor Browser in 2026: 5 VPNs and Safe Setup - 01net.com",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sNV92NEJqNWV5STVKMDNnRHlyS1pUVGxkSFFMR1pIX3FBWi1xWFJidnkyZkpZT01uZGhISDBMZ1BTSW5CRHktZA?oc=5",
+    "summary": "Best VPN for Tor Browser in 2026: 5 VPNs and Safe Setup 01net.com",
+    "source": "GNews: darkweb",
+    "published": "2026-12-23T09:46:43+00:00",
+    "category": "darkweb",
+    "origin": "feed",
+    "hash": "c3d91dc609e93303",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
     "first_seen_date": "2026-12-25",
     "age_days": 0.0
    },
@@ -2749,19 +3048,6 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
-   },
-   {
-    "title": "Dark Web Cyberattack Threat Rocks Europe: France, Spain, Poland and Italy Face Service Disruptions, 5 Ways To Stay Safe - Dailyhunt",
-    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNdjN2MndHSllZMWFBX0V0bUYzbGxwbWFrS0RwREczTWdDUVZyeHdSaEpVajRIYUkyS2Jfay1Dam5PM2x4ZnRoMlE5UnRIMWYwaThvaW1ZWmxubm01SlZTdWZQcThrTlBuYk42R2NfV3FMWVFPZFlMck9sNGFsUFRpckU2LUdiNEZzRkxkcHRLTUpET2R1NHRjQVZPUlpOQUN1eUdYRUZBRFg4NFVRdWUwRl9tUzVZWHNaMUw2bWEweURYY1p1blRyT3k3cjJTaXN5c3ZXYUk2bFQ4YWR5ZUxMbkVpbHZRSVVsT2hlbzRyZmdGaTE3OUxMT08zeTdqaEhTQlBzWkoxYUpvSUxMdmpxWkxqS1JHaEhoR2NXNmptODlPQ08xb3hESg?oc=5",
-    "summary": "Dark Web Cyberattack Threat Rocks Europe: France, Spain, Poland and Italy Face Service Disruptions, 5 Ways To Stay Safe Dailyhunt",
-    "source": "GNews: darkweb",
-    "published": "2026-12-23T08:27:39+00:00",
-    "category": "darkweb",
-    "origin": "feed",
-    "hash": "115ca362510b4f7d",
-    "first_seen": "2026-12-23T08:01:02.185691+00:00",
-    "first_seen_date": "2026-12-23",
-    "age_days": 2.0
    },
    {
     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -2854,7 +3140,7 @@
     "hash": "235eeeba414ab9e1",
     "first_seen": "2026-12-12T21:47:32.121638+00:00",
     "first_seen_date": "2026-12-12",
-    "age_days": 12.4
+    "age_days": 12.5
    },
    {
     "title": "CVE-2026-114015: AirDrop Zero-Click Attack Hits iPhones - Cyber Kendra",
@@ -3248,16 +3534,16 @@
    },
    {
     "title": "ServiceNow warns of active zero-day exploit in AI Platform - TechGig",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdE5rUE95dHdyQ2dzVWd4Zmp4SUkxQTV3cC14ZG5fTTJZNVVkb3RLWlRjTjNickUtMUF2enpGMkYwR0ZSV1NQSDRZRzgzbVJTSUV5N3NpTGRCSGVjNUctdkxqSy1zaDV0bTFxWVpVV2VqVG9vSjltaWlEcEc2Y2tyN29LcHBjc1lzWUJZZjlBWG43R0dZR0RIRFhlb0dobXVyNTlXalE2enY0TFJyY0Zhd9IBsAFBVV95cUxQdE5rUE95dHdyQ2dzVWd4Zmp4SUkxQTV3cC14ZG5fTTJZNVVkb3RLWlRjTjNickUtMUF2enpGMkYwR0ZSV1NQSDRZRzgzbVJTSUV5N3NpTGRCSGVjNUctdkxqSy1zaDV0bTFxWVpVV2VqVG9vSjltaWlEcEc2Y2tyN29LcHBjc1lzWUJZZjlBWG43R0dZR0RIRFhlb0dobXVyNTlXalE2enY0TFJyY0Zhdw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVJRLXpNYVRhVEc1a0FOWXBKRGhrclFwQUxHZTdUWjI3VnA3c3Rmd1doUUdtMTVieDQ1NHZscm9WSGlYNUhvblJwUWNWM1Q0ekYxYW5NSXhTNWhwMUxHM3VGbU5ZWVZMd3ZkQko5S1FNS1lBdTZEME8xcUhyUlRTeDJoVTNOazBRdW85VUx4a1p2N0tUQUlsUFhmdmIzQ0RpM25hM21QeTdUVDdZeUNoYjMxSUk?oc=5",
     "summary": "ServiceNow warns of active zero-day exploit in AI Platform TechGig",
     "source": "GNews: exploits",
-    "published": "2026-12-23T23:25:23+00:00",
+    "published": "2026-12-24T00:00:00+00:00",
     "category": "exploits",
     "origin": "feed",
-    "hash": "587b2d8a8389fd66",
-    "first_seen": "2026-12-25T08:01:25.612295+00:00",
-    "first_seen_date": "2026-12-25",
-    "age_days": 0.0
+    "hash": "a175684a51023732",
+    "first_seen": "2026-12-24T08:01:14.490199+00:00",
+    "first_seen_date": "2026-12-24",
+    "age_days": 1.0
    },
    {
     "title": "Warning: Actively Exploited Vulnerability in Apple iOS and iPadOS and Certificate Validation Flaw with Public PoC, Patch Immediately! - CCB Belgium",
@@ -3344,6 +3630,19 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
+   },
+   {
+    "title": "Holiday Hampers Bring Personalized Support to Students - Castlegar Source",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjdtLTJxb0lXQXpxQTY1RE1jLWRXeVlPbGRaQmtIOGwyTERoVWZpa0dDUHc3SzJ4UkdqVTgyMEUxaDF5djA4MEQzaXdDMi16c2IzMFoxZW5sXzQyTTZTRFd3djlSaXRnWFhrc1RSTHlodTBSTGNZaFRES09OZk5yTkFTZDJxRzY3Vm5reWFvMmR1NGYyM3p2UGtR?oc=5",
+    "summary": "Holiday Hampers Bring Personalized Support to Students Castlegar Source",
+    "source": "GNews: darkweb",
+    "published": "2026-12-23T16:29:45+00:00",
+    "category": "exploits",
+    "origin": "feed",
+    "hash": "b2cf798bed56a72e",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -3748,19 +4047,6 @@
     "category": "exploits",
     "origin": "feed",
     "hash": "44a3b9cfc8bac84b",
-    "first_seen": "2026-12-24T08:01:14.490199+00:00",
-    "first_seen_date": "2026-12-24",
-    "age_days": 1.0
-   },
-   {
-    "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog - Security Affairs",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmVsa2NWX0JyNU93YnBtdlZia2I3bWx3c0R3SzRWcDFTbDJRZk9nTTAwbDBMbmhiQ29LS3NOanAySVI3RXZKMV81eTl1YmZ3OTA0RFp4Z3c2Z21WR0pNUV9xS1NBQVZKaVFqQW00U2lUZnIwN3NwWDBBaFJYRTczOHcwc1UtY1lzQmhSZ1dfM0p6NDNZa05lWTEydGNGVjBIS2RwQ1dkSU5nOFduUlkwd1JWRU1zWEttUGxBZWU4Ni1kMTRuck1zc2FHNlo0emt10gHWAUFVX3lxTFBTVFg2MVIwSURxb0gwanZGdlY4M3VBd01DTkJJd3RnUV94cVdKWEpQS1pxOEEyem1tODkzZFltcnRqY2V3S1B2Nl84UXZTQ2FXWXhVM09jWHJTazFVWnBVZzdrdm4xVFlBTjF1dFNidW9TLXFKdEtiNGROUlNJN3FLZ2wtVG1Md0U1UU1zTzhuV084eWsyeHpaTzdMQXV6aEc0V0RpSHFrT0F4N2RzYXAwbnp5NFJkMXg0bzh4dHNzTXg5LWNQNE1IN2doRjFTa2lhNG5sUFE?oc=5",
-    "summary": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog Security Affairs",
-    "source": "GNews: exploits",
-    "published": "2026-12-23T08:13:14+00:00",
-    "category": "exploits",
-    "origin": "feed",
-    "hash": "68842f2595a4eb5c",
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
@@ -4724,7 +5010,7 @@
     "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
     "summary": "",
     "source": "Dark Reading",
-    "published": "2026-12-25T08:01:25.612295+00:00",
+    "published": "2026-12-25T08:53:16.513451+00:00",
     "category": "redteam",
     "origin": "feed",
     "hash": "10e30fbd96855169",
@@ -4742,6 +5028,19 @@
     "origin": "feed",
     "hash": "538eef247bd7addf",
     "first_seen": "2026-12-25T08:01:25.612295+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
+   },
+   {
+    "title": "WhatsApp Post-Quantum Encryption Reaches One-to-One Chats - SOCRadar",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzU0MFBJbEEtYlAwcDd0bUp6QWV6RW9VdWNNYVVmVW5YdkozNFp4Tk9XbVh1WFh0X2VVYTNMQlFqcGViRUp6MDVZSjQ3eWgyUG1kMHE0bGtzcTlxU3RVQVRNZ0lFd3dSb3dFZnpaVnBTU21mcURmaURaM3NQS3BwRw?oc=5",
+    "summary": "WhatsApp Post-Quantum Encryption Reaches One-to-One Chats SOCRadar",
+    "source": "GNews: darkweb",
+    "published": "2026-12-24T13:27:52+00:00",
+    "category": "redteam",
+    "origin": "feed",
+    "hash": "54b35325fdcd1fdd",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
     "first_seen_date": "2026-12-25",
     "age_days": 0.0
    },
@@ -4770,6 +5069,19 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
+   },
+   {
+    "title": "Simulations Link Gamma-Secretase Recognition to Transient Molecular Contacts - Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTFabVZPUjJVeVVzSnE0amd2b3Rhel9aQW1nYklCQVFBX1dxLTltLUVaWWZLRm1OWWhUQ1F0SW5wcDc2ZFlkLTZnRFVpODhTekxlSkhNREItdTRMcTAxWGx5RTY1eVFHYzk2Ni0xOWFBTjB4TDhOUG1Ma1MxYnJFN1RyM29haFVBeDhlTmhwWHhjd0N1X1NtZWFsYVVMbjAyaWd3?oc=5",
+    "summary": "Simulations Link Gamma-Secretase Recognition to Transient Molecular Contacts Bioengineer.org",
+    "source": "GNews: redteam",
+    "published": "2026-12-24T05:55:37+00:00",
+    "category": "redteam",
+    "origin": "feed",
+    "hash": "03d3f6ceceb24748",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "Mobile phishing on employee devices is up 380%",
@@ -4835,6 +5147,19 @@
     "first_seen": "2026-12-24T08:01:14.490199+00:00",
     "first_seen_date": "2026-12-24",
     "age_days": 1.0
+   },
+   {
+    "title": "Computer Model Suggests the Womb Is Not Completely Dark, With Red Light Reaching the Fetus - SSBCrack",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHhNYUhvNDYzOHZfendnRFc5WDVrdVN4RWJBaHMwNWJzQWVNZ3dZMDVYdnpfUGNwRGFLUlh6TFBSZ3NLZGNiVVpMc19abUl1eXAwdWVuMkYwWWdkUmd0YmhnQV9QUU9TQ1lqcG1udEhUTGEyR3dUaVczNGdDdklYOGZhX2l0NDFjdk5jOHFwVVBST2h6X21yOWNUZ2lCT19VclczVDRwT3dsc3RpR3BqVUtldkJTM00?oc=5",
+    "summary": "Computer Model Suggests the Womb Is Not Completely Dark, With Red Light Reaching the Fetus SSBCrack",
+    "source": "GNews: redteam",
+    "published": "2026-12-23T18:10:14+00:00",
+    "category": "redteam",
+    "origin": "feed",
+    "hash": "b1aaad99fbfe7a8f",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
+    "first_seen_date": "2026-12-25",
+    "age_days": 0.0
    },
    {
     "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
@@ -5727,15 +6052,15 @@
     "age_days": 0.0
    },
    {
-    "title": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says - WESH",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVY5Nnh2Z29jaGVzdXRFaHVGRnJBbmtWcTFsTjNkdllPanRPNmF2S2JJU1NIWHFCT3VyQXE0SVc3c1VBdXdHdEptNXNEVGRFZkZKZTV1Q2tKLU4wdnR1LW9OTnJkNlNSOEhfZ0gwUWdkWGxNU052U255RHdaVFRwN1J2VFRfMFdvTzNnT214MVRGWUE?oc=5",
-    "summary": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says WESH",
-    "source": "GNews: darkweb",
-    "published": "2026-12-25T04:30:00+00:00",
+    "title": "Apple Releases iOS 27.3.1 Security Patch - TechnoSports Media Group",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xaUl0SjNNVjJEVW4xUWY0dDB4T2xVZEVYNWh2UGZ0bWVsdmpCQzVYR2JuMmllWjJ0d18wN1QyaHBDdGVjUFBITWVWZXV6cWFKV3A5Yk1fTDhfdUJrenpQRTQwLWlpaVRZbkZqSE1RRVRZTTBqZmN6LVZVMjQ5RnM?oc=5",
+    "summary": "Apple Releases iOS 27.3.1 Security Patch TechnoSports Media Group",
+    "source": "GNews: exploits",
+    "published": "2026-12-24T10:44:05+00:00",
     "category": "tooling",
     "origin": "feed",
-    "hash": "95ae480d9266dfa8",
-    "first_seen": "2026-12-25T08:01:25.612295+00:00",
+    "hash": "31235986314e43e5",
+    "first_seen": "2026-12-25T08:53:16.513451+00:00",
     "first_seen_date": "2026-12-25",
     "age_days": 0.0
    },
@@ -5915,8 +6240,8 @@
    "blurb": "New toys for the rack, the red cell and the basement."
   }
  ],
- "new_count": 143,
- "returning_count": 263,
- "total": 406,
+ "new_count": 167,
+ "returning_count": 264,
+ "total": 431,
  "errors": []
 }
