@@ -26528,5 +26528,490 @@
   "first_seen": "2026-12-25T08:53:16.513451+00:00",
   "first_seen_date": "2026-12-25",
   "title": "Apple Releases iOS 27.3.1 Security Patch - TechnoSports Media Group"
+ },
+ "a77c06880bbba021": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
+ },
+ "0f644d4b43a60a6c": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data"
+ },
+ "294976e368344804": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects"
+ },
+ "cd96f717e932675d": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites"
+ },
+ "a8ebbb4c82d59373": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds"
+ },
+ "b7913bf623104e81": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version"
+ },
+ "5df7671659237714": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords"
+ },
+ "ee6c724778df7499": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
+ },
+ "918d1ca8890a1ec3": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron"
+ },
+ "f2be347de53ba5b4": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million"
+ },
+ "be0801d3fe0f08c2": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "From the Russian Business Network to Modern Cybercrime Empires"
+ },
+ "82c2b4377a789753": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs"
+ },
+ "80446eb265596b1f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers"
+ },
+ "0c36b27df4148f3f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data - South China Morning Post"
+ },
+ "160a31cd5c41e816": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Icarus Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "dd524217421bddff": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Hackers wanted to extort money by hacking govt website: Experts warn of weak portal security and risk of da... - Bhaskar English"
+ },
+ "b053c0448050b12b": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "China Merchants Bank denies data leak after reports of 230 million customer records for sale on dark web - 联合早报"
+ },
+ "62383d53b92448a4": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "His Parents Say He Asked the Chatbot at 2 A.M. and Nobody Told Them. - Buttondown"
+ },
+ "9470cc636dad9bad": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Settra Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "a60659ef1cb001bb": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "D1r Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "7bf5ed4616eccfad": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "AIA denies dark web data sale claims and reports incident to police - TVB"
+ },
+ "551cd9b2b4beb40a": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday - Livemint"
+ },
+ "f3abfbe1958a2680": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "The Cabal Targets Comcast in Major Ransomware Attack - DeXpose"
+ },
+ "5c99af591ff63343": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories - The Hacker News"
+ },
+ "9782fce082a66afd": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Hackers Hacked: A Notorious Cybercrime Forum Sees Over 165,000 Accounts Exposed - FrenchBreaches"
+ },
+ "54c8e6e626352803": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Customers hit Chicago bank with class action over data breach - Courthouse News"
+ },
+ "69ad6da1dba65ad5": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "The 5 biggest data breaches banks faced in 2026 - American Banker"
+ },
+ "d0e4d516b7c686b1": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "IKEA and other major brands confirm data breach via third-party provider Yotpo - SC Media"
+ },
+ "062ee7e34834303f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "DC | Museum closed December 25 - Smithsonian"
+ },
+ "a3a7b655fffb3bcb": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Colorado Rockies After Dark: Revisiting Sam’s first article - Purple Row"
+ },
+ "1b4c5afc6066efe8": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "A 1A Deep Dive Into Soup : 1A - NPR"
+ },
+ "215a942ae283b349": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Amendes.gouv.fr hacked: 2.7 million fines exposed - FrenchBreaches"
+ },
+ "6a34c94b02f4d71a": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Read the conversations between hackers and AI agents as they execute cyberattacks - Business Insider Africa"
+ },
+ "94bc4c81925b5476": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "I ditched Chrome for this 5MB browser; it launches instantly and blocks ads - Android Police"
+ },
+ "755f4325e6fec02f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Over 331,000 visitors to Hong Kong in first 2 days of Christmas holiday - South China Morning Post"
+ },
+ "60948c973eac1580": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Merry Christmas from TAPinto Raritan Bay - TAPinto"
+ },
+ "7685e3678a15fa74": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Child rapist sentenced after eight-year campaign of abuse - National Crime Agency"
+ },
+ "2ea0b23baa5062da": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com By Investing.com - Investing.com"
+ },
+ "a8adcef47a1e8cc8": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus - Hypebeast"
+ },
+ "40f37ec457a14d5e": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "China threatens retaliation over new US chip export controls law - Around Prague"
+ },
+ "16545a49b4a3ffb6": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Opinion | John McEntee is well-positioned to make JD Vance’s life very hard - MS NOW"
+ },
+ "104645be8a3679ab": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Were Electrolux and Westinghouse websites hacked? A card skimmer was found on five Australian stores - Nacionale"
+ },
+ "9568b0fa250bb5cc": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "“Dark Patterns”: How Design Shapes Consumer Behavior (Video) - Legal 500"
+ },
+ "7a37499271b752d3": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "'In the dark ages' - or is rugby finally letting stars shine? - BBC"
+ },
+ "f1b87c55cef4454b": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Nvidia Chips Found in Iranian Drones. Trump Says They Can’t Be Very Good - Around Prague"
+ },
+ "a5344e0baea90951": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Balaji Telefilms office firing accused shot in leg after ‘attacking’ cops in moving jeep in bid to escape - The Times of India"
+ },
+ "d7ed3cc14ca040d9": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "China Merchants Bank denies 230 million customer records were leaked, calling dark-web listing fake - Social News XYZ"
+ },
+ "087a385e96954f4c": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Rajasthan Government Websites Stay Down After Cyberattack - Urban Acres"
+ },
+ "85f0a3dd5af4e4fa": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Rajasthan Government Websites Remain Down After Cyberattack - Urban Acres"
+ },
+ "b47c8e55e5a82679": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Hacker Group \"Kn0tt\" Allegedly Claims 1.3 TB Stolen From City of Alamogordo, Taunts City's LifeLock Deal - 2nd Life Media Alamogordo Town News"
+ },
+ "4207dbd0f0e0bcce": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Crédit Agricole: its subsidiary Credibom victim of a cyberattack - FrenchBreaches"
+ },
+ "ed036d77f83f8705": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "CloudSEK CEO Alleges AI Attack: 18GB Claim, 143 Services - shattered.io"
+ },
+ "62dd174af1432c95": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Notre Dame Team Develops Constant-Cost Generative Monte Carlo Sampling - Quantum Zeitgeist"
+ },
+ "c1c6865124175e7d": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "New Apple Gifts Need iOS 27.3.1: 1 Exploited CVE - shattered.io"
+ },
+ "ee6b37f039830722": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "PaperCut Zero-Days Exploited: 2 Fixes Land Dec. 28 - shattered.io"
+ },
+ "8c43eb84722bbeaf": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers - The Hacker News"
+ },
+ "404f4dd949ff6905": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Trellix HX Zero-Days: When the Security Console Becomes the Breach Path - Cloud Security Alliance (CSA)"
+ },
+ "39bfd0bcddcb81aa": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Mitel MiCollab and MiVoice Business SVI Unauthenticated Command Injection: Patch Now - Rescana"
+ },
+ "b4dcd7e4cc49f890": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "CISA KEV: 4 Exploited Flaws in Movable Type, CatDV - shattered.io"
+ },
+ "f7203f77d65e3996": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Microsoft Windows SMB Signing Flaw Lets Attackers Forge Signed Traffic: Mitigate Now - Rescana"
+ },
+ "28e695c5b56175d8": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "anacron Upstream Supply-Chain Backdoor Runs Attacker Code as Root: Upgrade Now - Rescana"
+ },
+ "6a34e1b3014ff15f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "NemesIIS Worm Exploits CVE-2026-142748: Patch .NET Framework and Investigate IIS Servers - Windows Forum"
+ },
+ "03c4e01c6c85d7d1": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Patchwork – Thursday 24 December - mspbusiness.com"
+ },
+ "e261ad68471d678c": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "PHP Fixes 15 Flaws As Actively Exploited Bug Raises Alarm - Dataconomy"
+ },
+ "aff1b77ac8844fdd": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Why Did Apple Release an Urgent Security Update? - inkl"
+ },
+ "13bf6bbc7ae90098": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "CVE-2026-129289: PHP-FPM Request Smuggling Enables Remote Code Execution - Howl.link"
+ },
+ "0fee473fac8b7d63": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "CISA Warns of Two Actively Exploited Quantum CatDV Server Flaws and Calls for Urgent Security Patching - KarloBag.eu"
+ },
+ "9705797a3e11a819": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Apple Releases Fix for iPhone Zero Day Exploited in Targeted Attacks - gadget.qoo10.co.id"
+ },
+ "5ff973493e8d8de3": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Microsoft Warns Windows 11 and Server Users About a Serious SMB Security Flaw - WinCentral"
+ },
+ "005cbaab06c9cfe2": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Update Your iPhone Now: iOS 27.3.1 Fixes a Flaw That May Have Been Exploited - RM Update"
+ },
+ "7b719efc1d105ecd": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Quantum trick lets physicists detect an atom without shining light directly on it - Yahoo Tech"
+ },
+ "a36489718b76d81d": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "Director of Department XI Nguyen Manh Cuong: Innovating inspection methods from data analysis to tracing violations. - Vietnam.vn"
+ },
+ "d4e507f59b7ce212": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (US) claimed by EVEREST"
+ },
+ "192ce4436f3b465e": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: kryptonchemists.com (??) claimed by RHYSIDA"
+ },
+ "12abe83e96c20bc3": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM"
+ },
+ "6f2d2b3887563db5": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (US) claimed by RHYSIDA"
+ },
+ "5d4bf2b3f335629e": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (US) claimed by INCRANSOM"
+ },
+ "f0a6917d949caae6": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (??) claimed by DOOMMAGEDDON"
+ },
+ "3ade4699d1fe433a": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (AU) claimed by INCRANSOM"
+ },
+ "80abcde530c86433": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (US) claimed by EMPERADOR"
+ },
+ "be8f5d9c94b7cfa2": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: esmt.com.tw (TW) claimed by QILIN"
+ },
+ "9b712892e1eefa75": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: www.psalm.gov.ph (PH) claimed by QILIN"
+ },
+ "5201f4e5859863e2": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: www.cul.com.pl (PL) claimed by QILIN"
+ },
+ "f445c79072a1253d": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: albl.com (US) claimed by QILIN"
+ },
+ "40d83ae515468c5f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: avantialabs.com (US) claimed by QILIN"
+ },
+ "958f969ac8d80263": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: gskit.com.tw (TW) claimed by QILIN"
+ },
+ "42687843cd2d26c7": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: unknown victim (US) claimed by THECABAL"
+ },
+ "d402fa24126f609f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: dnasllc.com (US) claimed by THEGENTLEMEN"
+ },
+ "25f90037618bc2cd": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: rexelusa.com (US) claimed by THEGENTLEMEN"
+ },
+ "0e0bc79aff6af38a": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: oakwoodcommunitiesinc.com (US) claimed by THEGENTLEMEN"
+ },
+ "cdacd829b804df9f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: santehealth.net (US) claimed by THEGENTLEMEN"
+ },
+ "452bd239f01e183f": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: carient.com (US) claimed by THEGENTLEMEN"
+ },
+ "942b149f714378ab": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: opk-info.de (DE) claimed by THEGENTLEMEN"
+ },
+ "f7a87349e5830279": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: neurologie-psychiatrie-velbert.de (DE) claimed by THEGENTLEMEN"
+ },
+ "3ff38c09140b47d7": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: biz.binfinite.com.my (MY) claimed by THEGENTLEMEN"
+ },
+ "d5055626f7593218": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: airswift.com (SG) claimed by THEGENTLEMEN"
+ },
+ "9bd644497e75cd98": {
+  "first_seen": "2026-12-26T08:01:07.201244+00:00",
+  "first_seen_date": "2026-12-26",
+  "title": "LEAK SITE: imlgroup.co.uk (GB) claimed by THEGENTLEMEN"
  }
 }

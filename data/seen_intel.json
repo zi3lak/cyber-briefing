@@ -3298,5 +3298,109 @@
  "fe0bbc99521d2335": {
   "first_seen": "2026-12-25T08:27:34.115638+00:00",
   "title": "JAVASCRIPT SPIES ACROSS BROWSER TABS VIA GPU"
+ },
+ "7af42368f9123c5b": {
+  "first_seen": "2026-12-26T08:16:44.803735+00:00",
+  "title": "ORLANDO HEALTH SUED OVER VORTEX CLAIM"
+ },
+ "e51a1d8ef8fa34d8": {
+  "first_seen": "2026-12-26T08:16:44.856044+00:00",
+  "title": "RHYSIDA STRIKES ND CREDIT UNION"
+ },
+ "2dd396655d13fe90": {
+  "first_seen": "2026-12-26T08:16:45.464181+00:00",
+  "title": "EVEREST MASS-LISTS US LAW FIRMS"
+ },
+ "4f9035a54bcd3edd": {
+  "first_seen": "2026-12-26T08:16:45.557561+00:00",
+  "title": "REDWIRE'S PITT OHIO ULTIMATUM"
+ },
+ "180e84b232039e44": {
+  "first_seen": "2026-12-26T08:16:45.627583+00:00",
+  "title": "CARDCHECKING-AS-A-SERVICE BACKEND LEFT WIDE OPEN"
+ },
+ "65a1bb4c221acb99": {
+  "first_seen": "2026-12-26T08:16:45.738293+00:00",
+  "title": "AI AGENTS TEST 182K STOLEN LOGINS AT SCALE"
+ },
+ "9198dd71fc5d16d2": {
+  "first_seen": "2026-12-26T08:16:46.063377+00:00",
+  "title": "RUSSIAN DRUG MARKET MOVED $480M IN BITCOIN"
+ },
+ "2ea839cc4361a7fb": {
+  "first_seen": "2026-12-26T08:16:46.522139+00:00",
+  "title": "BKA SINKS TEEN'S AI-BUILT DRUG MARKET"
+ },
+ "498af864cd9a3664": {
+  "first_seen": "2026-12-26T08:16:46.935756+00:00",
+  "title": "PHISHING-AS-A-SERVICE KIT SELLS SESSION THEFT"
+ },
+ "5cbcdf0f5fbc5218": {
+  "first_seen": "2026-12-26T08:16:47.576099+00:00",
+  "title": "MICROSOFT SMB SIGNING BYPASS UNPATCHED, WORKAROUNDS ONLY"
+ },
+ "62151f9074d8ac62": {
+  "first_seen": "2026-12-26T08:16:48.257867+00:00",
+  "title": "MALTRAIL 4.0-RC5: RETRO-HUNT, INTEGRATIONS, GTP-U TAPS"
+ },
+ "2db44be9453735f6": {
+  "first_seen": "2026-12-26T08:16:49.162570+00:00",
+  "title": "WIFIT3 V0.9.0 CRACKS WPA3-SAE 27X FASTER VIA SAENGUINE"
+ },
+ "32e4eb499600e561": {
+  "first_seen": "2026-12-26T08:16:50.105751+00:00",
+  "title": "VPHONE-CLI 3.4.6 RUNS IOS 27.3.1 AS A PATCHED VM"
+ },
+ "56576aeca971556a": {
+  "first_seen": "2026-12-26T08:16:50.712039+00:00",
+  "title": "YAKIT V1.4.10-1225: ALL-IN-ONE OFFENSIVE SUITE UPDATE"
+ },
+ "420d15a927ae73ce": {
+  "first_seen": "2026-12-26T08:16:51.442502+00:00",
+  "title": "SMOLVM V1.45.13: MICRO-VM BRIG FOR YOUR AI AGENTS"
+ },
+ "90d87c2a1c6fcb0a": {
+  "first_seen": "2026-12-26T08:16:51.708008+00:00",
+  "title": "LAZARUS REWRITES BLINDINGCAN BACKDOOR"
+ },
+ "8b4aab75a5f1d9f7": {
+  "first_seen": "2026-12-26T08:16:51.828966+00:00",
+  "title": "LINUX BACKDOOR HIDES IN ANACRON"
+ },
+ "d3203c0d2fecda86": {
+  "first_seen": "2026-12-26T08:16:51.922302+00:00",
+  "title": "LEAKED SIGNING KEY TAMPERED TEMURIN LISTING"
+ },
+ "beeff7383e06e744": {
+  "first_seen": "2026-12-26T08:16:51.995425+00:00",
+  "title": "WORDPRESS ATTACK LAUNDERED VIA UNIVERSITY FIREWALL"
+ },
+ "1bf772370ee89fcd": {
+  "first_seen": "2026-12-26T08:16:52.101325+00:00",
+  "title": "ATTACKER RETURNS VIA DELETED JENKINS KEYS"
+ },
+ "f4a046348eaae161": {
+  "first_seen": "2026-12-26T08:16:52.211777+00:00",
+  "title": "AI AGENTS PROBE AEROSPACE SUPPLIERS"
+ },
+ "04f87591be9d1eca": {
+  "first_seen": "2026-12-26T08:16:52.278354+00:00",
+  "title": "AI CHAINS HIT PAPERCUT"
+ },
+ "8662e3caf961fa5a": {
+  "first_seen": "2026-12-26T08:16:52.374838+00:00",
+  "title": "CATDV ZERO-DAYS JOIN KEV"
+ },
+ "5ee62e5f2b345afc": {
+  "first_seen": "2026-12-26T08:16:54.230325+00:00",
+  "title": "MOVABLE TYPE RCE EXPLOITED"
+ },
+ "a7169424ee50461f": {
+  "first_seen": "2026-12-26T08:16:54.373992+00:00",
+  "title": "REMOTE TCP EXPLOIT CHAIN PUBLISHED"
+ },
+ "65eb476ef5124a83": {
+  "first_seen": "2026-12-26T08:16:57.433954+00:00",
+  "title": "DARKSWORD WATERING HOLES EXPOSED"
  }
 }

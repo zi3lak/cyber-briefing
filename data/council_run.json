@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T08:26:11.021212+00:00",
+ "at": "2026-12-26T08:16:43.124433+00:00",
  "results": [
   {
    "agent": "athena",
@@ -9,17 +9,17 @@
   {
    "agent": "iris",
    "ok": true,
-   "findings": 6
+   "findings": 7
   },
   {
    "agent": "orion",
    "ok": true,
-   "findings": 9
+   "findings": 7
   },
   {
    "agent": "prometheus",
    "ok": true,
-   "findings": 8
+   "findings": 9
   },
   {
    "agent": "vulcan",
