@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-26T08:01:07.201244+00:00",
- "date": "2026-12-26",
- "total": 351,
- "new": 97,
- "returning": 254,
+ "generated": "2026-12-27T08:00:21.968850+00:00",
+ "date": "2026-12-27",
+ "total": 261,
+ "new": 99,
+ "returning": 162,
  "per_category": {
-  "ransomware": 133,
+  "ransomware": 127,
   "darkweb": 42,
-  "exploits": 110,
-  "redteam": 26,
-  "actors": 14,
-  "defense": 15,
-  "tooling": 11
+  "exploits": 49,
+  "redteam": 21,
+  "actors": 11,
+  "defense": 6,
+  "tooling": 5
  },
  "errors": [
   "Kaspersky Securelist: HTTPError HTTP Error 403: Forbidden"
  ],
- "history_size": 5403
+ "history_size": 5502
 }
