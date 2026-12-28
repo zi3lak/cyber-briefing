@@ -27508,5 +27508,590 @@
   "first_seen": "2026-12-27T08:00:21.968850+00:00",
   "first_seen_date": "2026-12-27",
   "title": "LEAK SITE: pjbc.gob.mx (MX) claimed by EXODUS"
+ },
+ "1b8c657b5c270732": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Vodafone data breach exposes banking details of some UK customers"
+ },
+ "9da8f7ade20c0d05": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Rogers warns of data breach impacting internet and TV customers"
+ },
+ "7cc094fa2f89a235": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups"
+ },
+ "b12076baa0676867": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+ },
+ "2f30e5a02ae03d11": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled"
+ },
+ "a962dc674c7679f4": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public"
+ },
+ "e62bf5fa70dfb69d": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks"
+ },
+ "eef67cd49c9bc916": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack"
+ },
+ "a05296079b406af4": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 14"
+ },
+ "b20d6536d2f221b8": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Russia Suspected of GPS Spoofing Against Thousands of British Flights"
+ },
+ "2a0ac86e7b820a59": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128"
+ },
+ "11037942c9cbef37": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Security Affairs newsletter Round 610 by Pierluigi Paganini – INTERNATIONAL EDITION"
+ },
+ "960da57929d6505a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage"
+ },
+ "313c60d5a928c3c7": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Free open-source scanner finds AWS roles that can make themselves admin"
+ },
+ "c0298cc415add59d": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Companies give AI agents human-level access, often without a key security control"
+ },
+ "95b8c8dfa3ff70df": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go"
+ },
+ "0b98baa4e3b9eb37": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "The old data you delete today could be what AI needs tomorrow"
+ },
+ "4785390d628c8e29": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Dark Web Monitoring: 5 Services Left After Google Quit - shattered.io"
+ },
+ "5c55ff3412e2186c": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Kaspersky flags rising AI crime tools, hacktivist extortion and vendor leaks for 2027 - Newswav"
+ },
+ "8197599ca0ea7442": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks - Firstpost"
+ },
+ "82202031209f93b5": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Thai bank BAAC denies data leak after dark web listing - The Tech Revolutionist"
+ },
+ "4253e5ce1643dfdf": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Top 5 Dental Practice Management Stories of 2026 - DrBicuspid.com"
+ },
+ "24c673154695d64e": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Ecuador Registry Breach, eBay Data Sale & iBUYPOWER Leak - SOCRadar"
+ },
+ "8a303333e545de42": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "MopsStealer Malware: Poisoned AI Coding Skills Turn Developer Access into Supply Chain Risk - Cyberint"
+ },
+ "2f9ac769c9c17c39": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Can AI bridge the gap between the internet's dark population and meaningful connectivity? - The Business Standard"
+ },
+ "77ce461842cda02d": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "2026 Rewind: Rise of advanced AI unleashes hacking, personal data leak crisis across Japan - 毎日新聞"
+ },
+ "f1ca103cdead25f7": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Over 630 million personal data records may have been leaked in Japan in 2026 - Japan Today"
+ },
+ "37867241efdd09ae": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Springer Nature Outage: 1,000+ Journals, No Restore Date - shattered.io"
+ },
+ "3761991ab0a0dcfd": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Purple Row After Dark: Revisiting Evan’s first article - Purple Row"
+ },
+ "8dc87947040c6042": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Self-hosting a password manager is one exception to my self-hosting obsession - MakeUseOf"
+ },
+ "9cce7ed9b293fd5a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Howard's 40-yard deep ball to Bernard gives Steelers red-zone access against Carolina - NFL.com"
+ },
+ "9e7e832f5bc56a9c": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Norton vs McAfee: $49.99 Jumps to $149.99 at Renewal - shattered.io"
+ },
+ "faa4e3c60c480cd5": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Blackwater Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "f7eb65ab9d6a63d0": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Top 10 XAUUSD Brokers in 2027: A Security Comparison - shattered.io"
+ },
+ "2e2ecb74ce5be980": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "GC Biopharma confirms document leak after cyberattack - Chosunbiz"
+ },
+ "bc06dc0ae1288536": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026 - Fortune India"
+ },
+ "c71518df7f4a6d36": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Poinsettias After Dark draws a crowd to Botanical Gardens - WGRZ"
+ },
+ "82645b79d0ddd144": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Blackboard says the outage helped 'limit the impact' of an intrusion - The Next Web"
+ },
+ "f4d26dde95ce8c70": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "The Nike Dunk Low Retro \"Deep Royal Blue/Ceramic\" Was Made To Be Worn Out - Hypebeast"
+ },
+ "d8223bc66fd59af1": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Black Clover Final Season Anime Production Announced - Crunchyroll"
+ },
+ "00adb45538b314b4": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "A Closer Look at the Nike Air Flightposite 3 in “Black/Royal Blue” - Hypebeast"
+ },
+ "6ecd6236ab7b9072": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Calibre's new web app turned my phone into an offline book library, even in airplane mode - How-To Geek"
+ },
+ "eb03b1b04103b42c": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Cyberattacks, AI threats and deepfakes: How India's digital defences were tested in 2026 - The Times of India"
+ },
+ "ca93102e269269f4": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "South Korea's Korea Exchange Overhauls Data Portal KDM, Consolidating Quotes and Index Information in One Place - BigGo Finance"
+ },
+ "c69b62ce305780eb": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Cyber crisis deepens in banking sector as Axis Bank joins list - The Uttam Hindu"
+ },
+ "9c0509da113bb8c1": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Rising cyber incidents put banks' digital defences under scrutiny - Business Standard"
+ },
+ "dbecb41ea27b05d4": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "OnlineNIC Data Breach: 9.4M Records Allegedly for Sale - Howl.link"
+ },
+ "80175cf078f24257": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "PrestaShop Admin Access Sale Claim: Spanish Store for $800 - Howl.link"
+ },
+ "e891937f05f3ad54": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Saraswat Bank customers locked out of digital banking after cyber incident; bank responds - The Financial Express"
+ },
+ "377c17799c669620": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "IANS Year Ender: India battles rising cyber threats as AI reshapes digital security landscape - tennews.in"
+ },
+ "fbdeac0bf989fb99": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Saraswat Bank suspends digital banking services after cyber incident - Mathrubhumi English"
+ },
+ "2cbe6ca073d96714": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Cyberattack fears? UP Gramin Bank mobile banking services temporarily unavailable; bank cites maintenance - Mathrubhumi English"
+ },
+ "f19642b44797e192": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Free Watercolor Brushes for Photoshop: 21 Sets to Download - Designmodo"
+ },
+ "bfeb10e7bdfbc355": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Axis Bank detects cybersecurity incident, says banking services remain unaffected - Big News Network.com"
+ },
+ "b46463834701aaa9": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "In 2026, Cyber Attacks Increased with AI Assistance, Government Tightened Regulations - Loktej English"
+ },
+ "4ae62b0ab3dde89a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Saraswat Bank Cyber Incident: Net Banking Shut - Bharat Fast"
+ },
+ "65152bb040ebcaed": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Axis Bank, Saraswat Bank Hit by Cyber Incidents - The Cliff News"
+ },
+ "d52d8fb876b7d1e2": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Major Data Breaches reported at Vodafone, Quest Diagnostics and Nexi - Cybersecurity Insiders"
+ },
+ "1335682fb77c9e3b": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Orlando Health ARTEX Attack: The Vortex Listing Dated 19 November - OrcaRouter"
+ },
+ "653accfa39564862": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Coinbase hacked: over $80 million allegedly stolen from the crypto giant - French Breaches"
+ },
+ "68765e220bd9a5bd": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Ransomware as a Business Model: Inside the Cybercrime Economy - IT Voice Media"
+ },
+ "428467cf1971049b": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Public Terminus Exploit Gives Apps Kernel Access on iOS 27 Through Apple Neural Engine Flaw - Howl.link"
+ },
+ "c91bd4bb318ca016": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Eight Flaws, All Exploited: Inside the Mitel MiCollab Attacks Hackers Are Already Using - Cybersecurity Insiders"
+ },
+ "7f68e6f0d06d347f": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Apple Flaw Being Actively Exploited, Says CERT-In; Second High-Severity Alert In A Week - ETV Bharat"
+ },
+ "bdee367b9c79ee41": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV - CyberSecurityNews"
+ },
+ "1ef587614d10654e": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "iOS 27.3.1: Exploited Flaw CVE-2026-145459 Fixed - Howl.link"
+ },
+ "a210e288fc61c24c": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "UAC-0184 Replaces Remcos RAT With New Rust-Based ZR Agent Malware in December Campaigns - Howl.link"
+ },
+ "eae088e3cd67362f": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases - Science Daily"
+ },
+ "07b55b5445cff14e": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO｜Latent Space - BigGo Finance"
+ },
+ "c0907ff3bfdebde0": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "Stool test detects 90% of colorectal cancers using gut bacteria subspecies - news.lavx.hu"
+ },
+ "f63b4265b8af759a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "b170c1aa7ac35598": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "ae833c5563614f70": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "f788aa1f61f80ffe": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "d53cfb095318e09c": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "4500e4c0eb788fa9": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "ea5163b4e905cbbc": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (US) claimed by N0N"
+ },
+ "58da10e477650304": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (KR) claimed by INCRANSOM"
+ },
+ "ce6b0546e5257d5f": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.allkidsdentalgroup.com (US) claimed by BRAVOX"
+ },
+ "1025abaf7432e643": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: bedfordswanhotel.co.uk (GB) claimed by RHYSIDA"
+ },
+ "9b4fdefdef15380a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (NG) claimed by EMPERADOR"
+ },
+ "1807082fbce4cd4f": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: aeonsemi.com (US) claimed by M3RX"
+ },
+ "ae372ef776ab0205": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: carlisleindians.org (US) claimed by RHYSIDA"
+ },
+ "712c70024e2e3510": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: aliribio.com (??) claimed by EVERSTAKE"
+ },
+ "6ca7045846b7ddb2": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.venturasecurities.com (IN) claimed by AMMIT"
+ },
+ "8dd4571f05be92d9": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: careernet.co.kr (KR) claimed by GUNRA"
+ },
+ "f92c859225b26d4e": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: lucinova.com (KR) claimed by GUNRA"
+ },
+ "37ad822f0cc6700a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: winnitex.com (HK) claimed by GUNRA"
+ },
+ "7e3f811646886bdf": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (KR) claimed by GUNRA"
+ },
+ "88b8e06ba0224f2f": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: teuto-tueren.de (DE) claimed by GUNRA"
+ },
+ "117d572672bdf6b0": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: bloklandcoldstores.com (NL) claimed by GUNRA"
+ },
+ "81683f897731267f": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: ambassadortours.in (IN) claimed by GUNRA"
+ },
+ "05a73b6ea2c58b2b": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: wnbtech.com (TW) claimed by GUNRA"
+ },
+ "6280925025ebc615": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: st-cecelia.org (US) claimed by RHYSIDA"
+ },
+ "7db2eec73440cf2e": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: cbngllc.com (US) claimed by ANUBIS"
+ },
+ "6762a68b494de0c9": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: darrois.com (FR) claimed by ANUBIS"
+ },
+ "c220c131f0cb8474": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: unknown victim (??) claimed by PARADOX"
+ },
+ "6be720fde1ea9fa2": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.ilsole24ore.com (IT) claimed by WASP"
+ },
+ "cb2103340722596c": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.tnaqua.org (US) claimed by WASP"
+ },
+ "4e60a0d621cd4ae8": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.wcb.mb.ca (CA) claimed by WASP"
+ },
+ "c7befeef41860cb5": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.ppink.org (US) claimed by WASP"
+ },
+ "a41341b1d6e1f979": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.lausanne.ch (CH) claimed by WASP"
+ },
+ "f6e7247c693cb1c2": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.onefield.io (??) claimed by QILIN"
+ },
+ "f492cb735aba29fc": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.premier-stoneworks.com (US) claimed by QILIN"
+ },
+ "81c287ff72301876": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.xefi.fr (FR) claimed by WASP"
+ },
+ "b0bee8bd5533417a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.montcopa.org (US) claimed by WASP"
+ },
+ "238bd3beb7b8ba49": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.circlehealthgroup.co.uk (GB) claimed by WASP"
+ },
+ "ec8f5b559925cfbd": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: tangramint.com (US) claimed by MEMORY HOLE"
+ },
+ "5d1ae7e6ec4e95de": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: agerit.cz (CZ) claimed by MEMORY HOLE"
+ },
+ "2acbeb05d251f4e8": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: lyondellbasell.com (NL) claimed by WHITEARMOR"
+ },
+ "64c50ee97f0ee575": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: melimu.com (US) claimed by THEGENTLEMEN"
+ },
+ "39662fe5ca065ef2": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.craighospital.org (US) claimed by WASP"
+ },
+ "09b297a49e1b3743": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: spectruminsgroup.com (US) claimed by WASP"
+ },
+ "d3971f1c41e9c433": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.carenewengland.org (US) claimed by WASP"
+ },
+ "03dc149309228aa1": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.fcmcclerk.com (US) claimed by WASP"
+ },
+ "be97537b330fa30a": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.waterloo.ca (CA) claimed by WASP"
+ },
+ "0c7379f6e0324e64": {
+  "first_seen": "2026-12-28T08:56:52.449107+00:00",
+  "first_seen_date": "2026-12-28",
+  "title": "LEAK SITE: www.washoecounty.gov (US) claimed by WASP"
  }
 }
