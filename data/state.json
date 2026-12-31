@@ -1,20 +1,21 @@
 {
- "generated": "2026-12-30T08:00:46.363765+00:00",
- "date": "2026-12-30",
- "total": 337,
- "new": 202,
- "returning": 135,
+ "generated": "2026-12-31T08:01:03.293392+00:00",
+ "date": "2026-12-31",
+ "total": 319,
+ "new": 138,
+ "returning": 181,
  "per_category": {
-  "ransomware": 135,
-  "darkweb": 41,
-  "exploits": 102,
-  "redteam": 28,
-  "actors": 5,
-  "defense": 14,
-  "tooling": 12
+  "ransomware": 115,
+  "darkweb": 15,
+  "exploits": 127,
+  "redteam": 27,
+  "actors": 9,
+  "defense": 20,
+  "tooling": 6
  },
  "errors": [
-  "Kaspersky Securelist: HTTPError HTTP Error 403: Forbidden"
+  "Kaspersky Securelist: HTTPError HTTP Error 403: Forbidden",
+  "GNews: darkweb: HTTPError HTTP Error 429: Too Many Requests"
  ],
- "history_size": 5966
+ "history_size": 6104
 }
