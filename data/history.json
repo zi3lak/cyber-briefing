@@ -30518,5 +30518,680 @@
   "first_seen": "2026-12-31T08:01:03.293392+00:00",
   "first_seen_date": "2026-12-31",
   "title": "LEAK SITE: unknown victim (??) claimed by RED JOHN"
+ },
+ "c3e4f5d07fd64233": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks"
+ },
+ "ea4d632830942b63": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach"
+ },
+ "290a1f5df5db8b8f": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Vail Resorts data breach exposed personal info of 8.9 million guests"
+ },
+ "8b82c1581d70d626": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Zoho confirms data breach after hackers compromise employee accounts"
+ },
+ "c9a94a0461e1cda2": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "New Vim flaw allows Linux, macOS command execution when opening files"
+ },
+ "e2fff2256e26538f": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+ },
+ "d5ae0216ff706e50": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
+ },
+ "ba9334a3afc809ed": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation"
+ },
+ "194a17a1e5df07a7": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+ },
+ "1fb34696fd34f1f5": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+ },
+ "8f9f58ee424f184f": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions"
+ },
+ "8700f912b0fbff71": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+ },
+ "0b2e66fad3b60b8e": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+ },
+ "9d9541b9623a0476": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices"
+ },
+ "85fc365c9aea6b6f": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security"
+ },
+ "ec1034bc16bd3271": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "The Good News: Cybersecurity's Bright Spots in 2026"
+ },
+ "7007c0ad46ecb965": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand"
+ },
+ "44cd81a413c9d164": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks"
+ },
+ "aa07476e5f300af1": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window"
+ },
+ "03f3f1d5636967d9": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "European banks shut off online services as cyberattacks surge"
+ },
+ "892af7f602102352": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+ },
+ "6f4216289de991f5": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion"
+ },
+ "f646dd76fe67a160": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog"
+ },
+ "354214a9e075256e": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "US Warns of New AI-Driven Risks to Encryption and Urges Faster Post-Quantum Migration"
+ },
+ "d6ebf66b69d55f1d": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns"
+ },
+ "de6487910ce40a73": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Qualys Leads the Inaugural Frost Radar™ for Exposure Assessment and Prioritization"
+ },
+ "fbf6f3ef2b5632ad": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CVE-2026-127507"
+ },
+ "8b097f931db482e7": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Can You Remove Your Information From the Dark Web in 2027? - Cybernews"
+ },
+ "8fcdc0498aee0336": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Dark Web Prices Show How Stolen Data Turns into Lasting Fraud Risk - Briefs Finance"
+ },
+ "35a2dc0aa64542d4": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Data stolen, sold on dark web: S’pore Counselling Centre hit by cyberbreach, ransom demand - The Straits Times"
+ },
+ "fc041fb92a7f6a30": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Delta data breach leads to class action lawsuit over negligence claims - Top Class Actions"
+ },
+ "22cc7a79ba27bedd": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "When Hackers Email You Directly: What to Do If Criminals Say They Leaked Your Data - Security Boulevard"
+ },
+ "c96f738b0f7c5d9d": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Ava Protect Review 2026: Is Cheap ID Theft Protection Enough? - All About Cookies"
+ },
+ "ded97dce914f49f1": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "HKTVmall dismisses dark web sale of 2 million customer records as ‘fabricated’ - South China Morning Post"
+ },
+ "3d909eae5f6757c2": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Portland I-84 tunnel goes dark after copper wire theft. Again - Oregon Public Broadcasting - OPB"
+ },
+ "9a99c7fb2ea4a2d6": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack - BBC"
+ },
+ "fc6206e5e4f3f9c1": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Pakistani Mother Confesses to Killing, Mutilating 5-Year-Old Son at Online Acquaintance’s Urging, Police Say - The Media Line"
+ },
+ "efe3aada4559304f": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "The journey of an attack drone: How Russia and Iran move weapons around the world - The i Paper"
+ },
+ "0306f614080906c9": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Silent Ransom Group / LeakedData Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "6f8bc2121f8ed978": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Silent Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "013e5cdb374c2cf9": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Devman Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar"
+ },
+ "4dd84bade4ef6ea7": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Ransomware-as-a-Service (RaaS): How It Works - Cyble"
+ },
+ "1211aaf3efe87a83": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Parcoursup hacked once again: over two million records posted online - Entrevue.fr"
+ },
+ "fbd23f0c6dabb1d0": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "France suspends ID and passport website following data breach - Global News"
+ },
+ "6a628093ea324e73": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "A college season to wine about: Kippy & Buffy uncork a year of Virginia football - WTOP News"
+ },
+ "169003d7fb5937ea": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "2 Ga. deaths linked to super-potent synthetic opioid - WRDW"
+ },
+ "864f46108617c44e": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Springer Nature Outage: 1,000+ Journals, Nature Back Dec. 29 - shattered.io"
+ },
+ "be1b00a0fd9fc9f8": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Pakistani woman arrested for killing 5-year-old son; police probe dark web game link - The Indian Express"
+ },
+ "bf1bdd990085835b": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "National Assembly hit by hack: confidential data for sale on the dark web - Entrevue.fr"
+ },
+ "ba042d935314ee24": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "The Palmer Williams Group: Black Out Bash - Fox 10 News"
+ },
+ "3f88e61888a76c55": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LLM Poisoning: How Attackers Manipulate AI Answers - Cyble"
+ },
+ "d16c1641c963d06b": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Trellix HX and vCenter Flaws Exploited: What to Patch - SOCRadar"
+ },
+ "af2b5dd404b1ae2c": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Be alert for deer on the road on New Year’s after dark - KALB | News Channel 5"
+ },
+ "00ed3b3e95c94c1b": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "HexStrike AI: From Pentest Tool to Attacker Toolkit - SOCRadar"
+ },
+ "cd6c61ab3d891bd5": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Security issue hits recycling centre bookings in the West Midlands - BBC"
+ },
+ "b14c1bab805b003b": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "1921 Tulsa Race Massacre Site Declared A National Monument By Trump - Black America Web"
+ },
+ "b00c5a25b458fba3": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "▶️ Video Scene from Dark Web Ep 1 - IMDb"
+ },
+ "bc7804ba8350a21d": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Kane's Furniture Data Breach Lawsuit Investigation - Claim Depot"
+ },
+ "7951bd1a036079c8": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Thief: The Dark Project Remastered – Impressions - Lords of Gaming"
+ },
+ "044fbde034473cd1": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "France's ANTS ID agency hit by cyberattack, services suspended - Geo News"
+ },
+ "919d902423f39374": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Two More Credit Unions Announce Data Breaches Exposing Member Information - Credit Union Daily"
+ },
+ "bface60019a263fb": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Income Insurance says external vendor hit by cyberbreach, but no indication own systems compromised - The Business Times"
+ },
+ "9dfe8f6770dc8d81": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "France’s passport and ID portal goes dark after hackers breach system, steal personal data - Malay Mail"
+ },
+ "1b4e6725e58ce31b": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Creator of Viral Execution-Joke Website ‘Gosrasstrel’ Leaves Kazakhstan After Receiving Threats - The Moscow Times"
+ },
+ "2d3556b24c63e655": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "WhiteArmor Launches Ransomware Attack on Thrustmaster - DeXpose"
+ },
+ "cc7f7e6d3e4a92fb": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Income Insurance and MSIG policyholders’ data may have been exposed in healthcare provider breach - 联合早报"
+ },
+ "41fc81f32ae5dc35": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "17 people booked for disparaging comments against former TDB chairman K Jayakumar - The New Indian Express"
+ },
+ "b0e5c887944ecd10": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "External vendor of Income Insurance, MSIG Singapore hit by cyberbreach - The Straits Times"
+ },
+ "735d69a8614ea97f": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Was my data stolen in the Chemist Warehouse breach? About 4,300 customers hit, no health data taken - Nacionale"
+ },
+ "89f98d12a50a48f5": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Dubai Free Zone DMCC Data Breach Allegedly Exposes 7.6 Million Records - Howl.Link"
+ },
+ "28ddc2090cc87618": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Pink Power Ranger hacker fills hidden-camera site with videos of herself on the toilet - Dexerto"
+ },
+ "7909ec10a5ac2800": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Boo’s Who? Jersey City Popup Film Festival Gets a Fright - Film Daily"
+ },
+ "9912ff4af7de8104": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Mother Arrested After Five-Year-Old Killed on Alleged Dark Web Instructions - ProPakistani"
+ },
+ "d53bda117b6aa27a": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Dark Web Link Probed After Boy, 5, Is Killed in Sargodha - TechJuice"
+ },
+ "2c8e91e1e86cb431": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Sargodha Woman kills 5-Year-Old Son in Dark Web Game Challenge - Daily Pakistan"
+ },
+ "f7eca702935b5cb0": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Cyberattack on Singapore Insurer’s Healthcare Partner, Customers’ Banking and Medical Data at Risk of Exposure - The 420.in"
+ },
+ "3ee877e879a664d3": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "A website associated with Bollywood actor Shah Rukh Khan's - theopenpress.in"
+ },
+ "7c1849d359eba251": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "dark web link probed after killing of boy in sargodha - NewzTodays"
+ },
+ "705707352ac869a4": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Alleged cyberattack on TDK: 315 GB of data stolen, Bosch and Continental cited - FrenchBreaches"
+ },
+ "74d9a90000f564eb": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Zoho, the software giant with 150 million users, confirms a cyberattack - FrenchBreaches"
+ },
+ "9c09677ee313be31": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Football: Spanish federation hacked, its licensing management system affected - FrenchBreaches"
+ },
+ "c1cab3c23a989421": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "New Caledonia: government confirms cyberattack - FrenchBreaches"
+ },
+ "b74865ab55b66660": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "RBI Orders Indian Banks to Conduct AI-Powered Cyberattack Simulations Amid Rising Security Threats - Cyber Press"
+ },
+ "a2c7caac662bfdde": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Bee Swarm Simulator Tier List (2027): All 46 Bees Ranked - GamsGo"
+ },
+ "9f42938398cc1b64": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns - Unit 42"
+ },
+ "818f90f6ae4c3069": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Top 32 APT groups list: names, countries, targets and techniques - cyfirma"
+ },
+ "44db95bf010225e3": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Zoho Confirms Data Breach After Social Engineering Attack Compromises Employee Accounts - Cyber Press"
+ },
+ "e39844861dda1363": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CVE-2026-19490: NetScaler SAML Bypass Exploited at Scale - Cloud Security Alliance (CSA)"
+ },
+ "48f8db3bbe3a97c6": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut - The Hacker News"
+ },
+ "d47e846765e13a2c": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months - SecurityWeek"
+ },
+ "c3db2f88884baac1": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Flags Actively Exploited HaloPSA Authentication Bypass CVE-2026-160777: Patch Self-Hosted Servers - Windows Forum"
+ },
+ "77de3e8de2a32878": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog - Security Affairs"
+ },
+ "5bdd4d5605d8e97c": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA flags actively exploited VMware vCenter and Trellix flaws, sets January patch deadline - CEO Economy"
+ },
+ "3093a67b84f200a0": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut - GBHackers News"
+ },
+ "b4de20829e0f2ac8": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Warning: Actively Exploited Command Injection Vulnerability in VMware vCenter, Patch Immediately! - CCB Belgium"
+ },
+ "d51f6a282554b967": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews"
+ },
+ "34397cb261133605": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA adds eight actively exploited flaws to KEV Catalog - NeoTeo"
+ },
+ "bcd25c5bf7571e08": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Adds Eight Actively Exploited Flaws to KEV, Sets January Fix Deadlines - news.lavx.hu"
+ },
+ "3b370d7e3db17e81": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Halo2Shell: AI hackers exploited HaloPSA 24 days ago - SecNews.gr"
+ },
+ "8fbcaf59b3ca578a": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA orders federal agencies to patch actively exploited HaloPSA flaw by January 3, 2027 - Cryptonews.net"
+ },
+ "b0550b654d361a25": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Citrix says hackers breached cloud service via known flaw, stole customer credentials - CEO Economy"
+ },
+ "d1b3788dfa3bde6b": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Trellix HX under attack, CISA orders patch by January 2 - Pasquale Pillitteri"
+ },
+ "333944b9f47b5cde": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "GeoServer Exploit Chain Hits CISA KEV: Patching CVE-2026-120705 and CVE-2026-129243 Across Linux, Windows, and Cloud + Video - Howl.Link"
+ },
+ "f482fabcb234b8c9": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Citrix NetScaler under attack, 94 logins without a password in 8 seconds - Pasquale Pillitteri"
+ },
+ "2542770df25f9620": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA orders 3-day patch for 8 VMware vCenter, Trellix and PaperCut bugs - MLQ.ai"
+ },
+ "59cc5a44ed0bce58": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA Sets Jan. 3 Deadline to Patch Actively Exploited HaloPSA Flaw - news.lavx.hu"
+ },
+ "5b86f197e636164e": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CVE-2026-154397 Puts Apache mod_perl Diagnostics at Risk of Code Execution - news.lavx.hu"
+ },
+ "fd98ad996084d5fb": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "CISA KEV: Active exploitation of 8 Trellix, PaperCut and VMware vCenter vulnerabilities - SecNews.gr"
+ },
+ "49cae5b0e65679dd": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "AI-Assisted Attackers Probed HaloPSA Before Halo2Shell Disclosure as Hackers Exploited Multiple Software Flaws - SSBCrack"
+ },
+ "8ee8dff5d58a553b": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "iPhone Zero-Day: NCERT Urges Pakistanis to Install iOS 27.3.1 - TechJuice"
+ },
+ "c1a344d0c28716cc": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Fortinet stock faces exploited flaw in December security updates - AD HOC NEWS"
+ },
+ "85b3d5ce662f128a": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "The SOC’s biggest vulnerability is turning out to be its operating model - SC Media"
+ },
+ "0144d941cc745783": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "5 Best Endpoint Detection & Response Solutions - TechRepublic"
+ },
+ "80451eefc8816b06": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Top 7 must-read transportation innovation stories of 2026 - Interesting Engineering"
+ },
+ "4b0cabc8e393cf81": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "ForenEvolve Image Detection Tests Agentic Search - remio"
+ },
+ "5500146229732018": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "How to test endpoint detection tools on a spare PC before you rely on them - Tech Critter"
+ },
+ "57f040d7bec98809": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Scientists Explore New Ways to Detect Alien Life - Sada Elbalad English"
+ },
+ "deb5e147de54685e": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Apple granted patent for ‘Methods And Systems For Disabling Sleep Alarm Based On Automated Wake Detection’ - Apple World Today"
+ },
+ "591be63238c68f53": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Controversy Over User Detection in AI Coding Tools: Technical Insights and Compliance Analysis - Baidu AI Cloud"
+ },
+ "d5206cfecd02e127": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "15 Latest Cyber Threat Trends Shaping Cybersecurity in 2026 - CloudSEK"
+ },
+ "37c5211551775b25": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "Automated phishing prevention: How it works and which tools to use - NordVPN"
+ },
+ "162aa700130e75fd": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "KEV: CVE-2026-160777 — Halo Service Solutions HaloPSA"
+ },
+ "ca48ad5eb3a6548d": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "KEV: CVE-2026-94182 — PaperCut PaperCut NG/MF"
+ },
+ "896e876d63698bc6": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "KEV: CVE-2026-160616 — PaperCut PaperCut NG/MF"
+ },
+ "c587ed48ca998875": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: unknown victim (US) claimed by PARADOX"
+ },
+ "1da43b9e53c5bda7": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: unknown victim (US) claimed by OSIRIS"
+ },
+ "c22bcac5154c05f3": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: unknown victim (ES) claimed by OSIRIS"
+ },
+ "0197526efd4a855e": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: www.volvocarretailsolutions.com (SE) claimed by WASP"
+ },
+ "9e8d46759c0e09c2": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: www.cabrini.com.au (AU) claimed by WASP"
+ },
+ "2e0ce2fc73d14e98": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: unknown victim (US) claimed by IAH6477"
+ },
+ "723d584450fcf83f": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: medsimple.com (BR) claimed by KODOT"
+ },
+ "abeaa5d1a66122e5": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: unknown victim (??) claimed by SPIRALS"
+ },
+ "fc22fe917891f9bc": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: profileproducts.com.au (AU) claimed by M3RX"
+ },
+ "790d41f47b4505cb": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: tdk.com (JP) claimed by BRAINCIPHER"
+ },
+ "af22e38bdd228154": {
+  "first_seen": "2027-01-01T09:39:57.241436+00:00",
+  "first_seen_date": "2027-01-01",
+  "title": "LEAK SITE: misterhiwashdry.com (??) claimed by EVEREST"
  }
 }
