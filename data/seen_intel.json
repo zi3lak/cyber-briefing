@@ -4074,5 +4074,93 @@
  "2d51b60db7279cd0": {
   "first_seen": "2027-01-01T09:59:01.138415+00:00",
   "title": "SIGNED MACOS STEALER ADDS HVNC"
+ },
+ "76770fe4e2e31971": {
+  "first_seen": "2027-01-02T08:41:48.370646+00:00",
+  "title": "WHITEARMOR CLAIMS CLAYTON HOMES"
+ },
+ "bd759b60bfe6ea0f": {
+  "first_seen": "2027-01-02T08:41:48.454854+00:00",
+  "title": "STRYKER LISTED BY WHITEARMOR"
+ },
+ "90a7d79d0bb08b48": {
+  "first_seen": "2027-01-02T08:41:50.069707+00:00",
+  "title": "WASP SPREE HITS AXA SIGORTA, VOLVO ARM"
+ },
+ "ee8de047fef81efd": {
+  "first_seen": "2027-01-02T08:41:50.411287+00:00",
+  "title": "INC RANSOM LISTS MAINE CLINICS"
+ },
+ "7977b860f9a0172a": {
+  "first_seen": "2027-01-02T08:41:50.519337+00:00",
+  "title": "WASP FLAGS PALM BEACH COUNTY"
+ },
+ "4f2122c66682e36e": {
+  "first_seen": "2027-01-02T08:41:50.652971+00:00",
+  "title": "FRESHEDGE FOODS CLAIMED, 350 GIB"
+ },
+ "9f3f2c99cd9c1a49": {
+  "first_seen": "2027-01-02T08:41:50.953126+00:00",
+  "title": "SUPERYACHT FLEET UNDER EXTORTION"
+ },
+ "9307be4dff435b13": {
+  "first_seen": "2027-01-02T08:41:51.142099+00:00",
+  "title": "DECEMBER LEAK CLAIMS UP 73 PCT"
+ },
+ "4b56249f7b0d93b0": {
+  "first_seen": "2027-01-02T08:41:51.223555+00:00",
+  "title": "CRACKING FORUM PILLAGED"
+ },
+ "f1ce9469450c6946": {
+  "first_seen": "2027-01-02T08:41:51.314557+00:00",
+  "title": "EXTORTION SHELVES OVERFLOWING"
+ },
+ "ea0f81bd5f821849": {
+  "first_seen": "2027-01-02T08:41:51.617898+00:00",
+  "title": "NUCLEI-ACTION BACKDOORED VIA STOLEN TOKEN"
+ },
+ "294062534bb80f46": {
+  "first_seen": "2027-01-02T08:41:52.472650+00:00",
+  "title": "NUCLEI v3.12.0 KILLS EXPOSED SIGNING KEY"
+ },
+ "1457af10e2188092": {
+  "first_seen": "2027-01-02T08:41:52.765473+00:00",
+  "title": "NETSCALER SESSION HIJACK STRIKES 94 GATEWAYS"
+ },
+ "4996eb8d463ea2e4": {
+  "first_seen": "2027-01-02T08:41:53.093579+00:00",
+  "title": "ASUS TOUCHPAD DRIVER LPE, NO PATCH COMING"
+ },
+ "25b0ff467ee01b5e": {
+  "first_seen": "2027-01-02T08:41:53.406871+00:00",
+  "title": "UNIFI OS PATCHES TEN FLAWS, THREE CRITICAL"
+ },
+ "a75a2ba7dd3d9386": {
+  "first_seen": "2027-01-02T08:41:53.656088+00:00",
+  "title": "GROUP-IB EXPOSES AI-AGENT RAID ON UZBEKISTAN"
+ },
+ "dd477f8a6d5a5718": {
+  "first_seen": "2027-01-02T08:41:53.727377+00:00",
+  "title": "TURKISH-SPEAKING CREW HIJACKS IOS 27 VIA HACKED SITES"
+ },
+ "af7187fe8147b8bf": {
+  "first_seen": "2027-01-02T08:41:54.093881+00:00",
+  "title": "D0WNPOUR KIT HITS LIVE SITES"
+ },
+ "afaf99c8351e671c": {
+  "first_seen": "2027-01-02T08:41:54.247519+00:00",
+  "title": "HALOPSA RCE ACTIVELY EXPLOITED"
+ },
+ "a8c02d5a59f698e9": {
+  "first_seen": "2027-01-02T08:41:54.751871+00:00",
+  "title": "FOUR EXPLOITED FLAWS JOIN KEV"
+ },
+ "980a6c7ba1abdc61": {
+  "first_seen": "2027-01-02T08:41:54.810184+00:00",
+  "title": "THREE HX CONSOLE FLAWS JOIN KEV"
+ },
+ "fe4358d6b936b52e": {
+  "first_seen": "2027-01-02T08:41:54.865044+00:00",
+  "title": "COMMAND INJECTION ENTERS KEV"
  }
 }
